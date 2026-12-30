@@ -7,29 +7,19 @@
     "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
     "mode": "artlist",
     "format": "json",
-    "default_timespan": "24h",
-    "max_records_per_query": 50,
-    "min_request_interval_seconds": 6.5,
+    "default_timespan": "7d",
+    "max_records_per_query": 250,
+    "min_request_interval_seconds": 12.0,
     "queries": [
       {
         "id": "gdelt_ai_cyberattack",
-        "label": "AI Cyberattacks & Ransomware",
-        "query": "(\"AI\" OR \"artificial intelligence\" OR \"deepfake\") (cyberattack OR ransomware OR \"data breach\") sourcelang:english"
+        "label": "AI Cyberattacks, Deepfakes & Model Theft",
+        "query": "(\"AI\" OR \"artificial intelligence\" OR \"deepfake\" OR \"LLM\") (cyberattack OR ransomware OR \"data breach\" OR \"model code\" OR \"voice cloning\" OR \"prompt injection\") sourcelang:english"
       },
       {
-        "id": "gdelt_deepfake_fraud",
-        "label": "Deepfake Impersonation Fraud",
-        "query": "(deepfake OR \"voice cloning\") (fraud OR impersonation OR heist OR transfer OR scam) sourcelang:english"
-      },
-      {
-        "id": "gdelt_llm_security",
-        "label": "LLM & AI Infrastructure Attacks",
-        "query": "(\"prompt injection\" OR \"model poisoning\" OR \"AI model theft\" OR \"LLM\" vulnerability) (attack OR breach OR exploit OR compromised) sourcelang:english"
-      },
-      {
-        "id": "gdelt_ai_phishing_bec",
-        "label": "AI-Enabled Phishing & BEC",
-        "query": "(\"AI-generated\" OR \"AI-powered\" OR \"AI-assisted\") (phishing OR \"business email compromise\" OR malware OR exploit) sourcelang:english"
+        "id": "gdelt_ai_fraud_phishing",
+        "label": "AI-Enabled Fraud, Phishing & Exploits",
+        "query": "(\"AI-generated\" OR \"AI-powered\" OR \"AI-assisted\" OR deepfake) (phishing OR fraud OR impersonation OR malware OR exploit OR heist) sourcelang:english"
       }
     ]
   },
@@ -76,13 +66,13 @@
     },
     {
       "id": "enisa_news",
-      "name": "ENISA News Wires",
-      "url": "https://www.enisa.europa.eu/media/news-items/news-wires/RSS",
+      "name": "ENISA News Wires (feed retired)",
+      "url": null,
       "category": "authoritative",
       "source_type": "government_advisory",
       "credibility_score": 93,
-      "enabled": true,
-      "notes": "European Union Agency for Cybersecurity news wires."
+      "enabled": false,
+      "notes": "ENISA legacy RSS URLs currently return HTTP 404. Disabled until an official public RSS endpoint is restored."
     },
     {
       "id": "bleepingcomputer",
@@ -175,34 +165,104 @@
       "notes": "Business and financial impact coverage of major corporate cyberattacks."
     },
     {
+      "id": "economic_times_banking",
+      "name": "The Economic Times Banking",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rssfeeds/13358319.cms",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian banking, RBI regulatory actions, and financial cyber incident reporting."
+    },
+    {
+      "id": "economic_times_tech",
+      "name": "The Economic Times Tech",
+      "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian technology, AI security, and enterprise breach coverage."
+    },
+    {
+      "id": "livemint_tech",
+      "name": "Mint Technology",
+      "url": "https://www.livemint.com/rss/technology",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Business and technology reporting covering India and global markets."
+    },
+    {
+      "id": "thehindu_business",
+      "name": "The Hindu Business",
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 86,
+      "enabled": true,
+      "notes": "National Indian business, banking, and regulatory news."
+    },
+    {
+      "id": "gnews_ai_cyber_global",
+      "name": "Google News: Global AI Cyberattacks",
+      "url": "https://news.google.com/rss/search?q=(%22AI%22+OR+deepfake+OR+%22artificial+intelligence%22)+(cyberattack+OR+%22data+breach%22+OR+ransomware+OR+%22model+code%22)+when:90d&hl=en-US&gl=US&ceid=US:en",
+      "category": "aggregator",
+      "source_type": "news_publication",
+      "credibility_score": 78,
+      "enabled": true,
+      "notes": "Keyless 90-day global discovery feed resolving original publisher names for each article."
+    },
+    {
+      "id": "gnews_india_bank_cyber",
+      "name": "Google News: India Banking & AI Cyber",
+      "url": "https://news.google.com/rss/search?q=(India+OR+Indian+OR+RBI)+(bank+OR+banking)+(cyberattack+OR+%22cyber+attack%22+OR+breach+OR+fraud+OR+bot+OR+AI)+when:90d&hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "aggregator",
+      "source_type": "news_publication",
+      "credibility_score": 78,
+      "enabled": true,
+      "notes": "Keyless 90-day India banking & cyber incident discovery feed resolving original publisher names."
+    },
+    {
+      "id": "gnews_ai_financial_fraud",
+      "name": "Google News: Global AI Financial Fraud",
+      "url": "https://news.google.com/rss/search?q=(bank+OR+banking+OR+fintech)+(deepfake+OR+%22AI-powered%22+OR+%22AI+fraud%22+OR+%22automated+bot%22)+when:90d&hl=en-US&gl=US&ceid=US:en",
+      "category": "aggregator",
+      "source_type": "news_publication",
+      "credibility_score": 78,
+      "enabled": true,
+      "notes": "Keyless 90-day global financial-sector AI fraud and botnet discovery feed."
+    },
+    {
       "id": "reuters_note",
-      "name": "Reuters (via GDELT only)",
+      "name": "Reuters (via GDELT & Google News)",
       "url": null,
       "category": "general_news",
       "source_type": "news_publication",
       "credibility_score": 92,
       "enabled": false,
-      "notes": "Reuters discontinued direct public RSS feeds. Articles from Reuters are discovered via the keyless GDELT DOC 2.0 API instead."
+      "notes": "Reuters discontinued direct public RSS feeds. Articles from Reuters are discovered via GDELT DOC 2.0 and Google News RSS."
     },
     {
       "id": "ap_note",
-      "name": "Associated Press (via GDELT only)",
+      "name": "Associated Press (via GDELT & Google News)",
       "url": null,
       "category": "general_news",
       "source_type": "news_publication",
       "credibility_score": 91,
       "enabled": false,
-      "notes": "AP does not maintain an official public RSS feed for open ingestion. Covered via GDELT DOC 2.0 API."
+      "notes": "AP does not maintain an official public RSS feed for open ingestion. Covered via GDELT DOC 2.0 and Google News RSS."
     },
     {
       "id": "bloomberg_note",
-      "name": "Bloomberg (via GDELT only)",
+      "name": "Bloomberg (via GDELT & Google News)",
       "url": null,
       "category": "general_news",
       "source_type": "news_publication",
       "credibility_score": 90,
       "enabled": false,
-      "notes": "Bloomberg content is paywalled and not scraped. Public headlines and links may appear via GDELT DOC 2.0 discovery."
+      "notes": "Bloomberg content is paywalled and not scraped. Public headlines and links may appear via GDELT DOC 2.0 and Google News RSS."
     }
   ]
 }

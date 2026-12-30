@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import sys
 import time
 import urllib.error
@@ -23,6 +24,49 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+REPUTABLE_DOMAIN_SCORES: dict[str, int] = {
+    "reuters.com": 92,
+    "apnews.com": 91,
+    "bloomberg.com": 90,
+    "ft.com": 90,
+    "wsj.com": 90,
+    "bbc.com": 88,
+    "bbc.co.uk": 88,
+    "cnbc.com": 86,
+    "theguardian.com": 86,
+    "nytimes.com": 88,
+    "washingtonpost.com": 87,
+    "bleepingcomputer.com": 88,
+    "thehackernews.com": 86,
+    "securityweek.com": 86,
+    "darkreading.com": 85,
+    "cyberscoop.com": 86,
+    "krebsonsecurity.com": 90,
+    "techcrunch.com": 84,
+    "therecord.media": 86,
+    "indianexpress.com": 86,
+    "economictimes.indiatimes.com": 85,
+    "timesofindia.indiatimes.com": 83,
+    "thehindu.com": 86,
+    "livemint.com": 85,
+    "business-standard.com": 85,
+    "moneycontrol.com": 84,
+    "fortuneindia.com": 85,
+    "ndtv.com": 83,
+    "thefederal.com": 82,
+    "forbes.com": 84,
+    "zdnet.com": 84,
+    "arstechnica.com": 86,
+}
+
+
+def _score_domain(domain: str) -> int:
+    clean = (domain or "").strip().lower().removeprefix("www.")
+    for key, score in REPUTABLE_DOMAIN_SCORES.items():
+        if clean == key or clean.endswith("." + key):
+            return score
+    return 78
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SOURCES_FILE = REPO_ROOT / "data" / "sources.json"
@@ -43,8 +87,21 @@ def _parse_gdelt_date(raw: str | None) -> str | None:
     return None
 
 
-def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[str, Any]:
-    """Fetch JSON with retry and exponential backoff on 429 / 5xx errors."""
+def _retry_delay(attempt: int, retry_after: str | None = None) -> float:
+    if retry_after:
+        try:
+            parsed = float(retry_after.strip())
+            if 1 <= parsed <= 60:
+                return parsed + random.uniform(1.0, 3.0)
+        except ValueError:
+            pass
+    schedule = [12.0, 24.0, 40.0, 55.0]
+    base = schedule[min(attempt - 1, len(schedule) - 1)]
+    return base + random.uniform(1.0, 4.5)
+
+
+def _http_get_json(url: str, timeout: int = 25, max_retries: int = 4) -> dict[str, Any]:
+    """Fetch JSON with Retry-After and jittered exponential backoff on 429 / 5xx errors."""
     last_error: Exception | None = None
     for attempt in range(1, max_retries + 1):
         try:
@@ -63,7 +120,7 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
                     raise ValueError(f"GDELT returned HTML/XML instead of JSON: {body[:120]}")
                 lower_body = body.lower()
                 if "please limit requests" in lower_body or "one every 5 seconds" in lower_body:
-                    wait_seconds = 6.5 * attempt
+                    wait_seconds = _retry_delay(attempt)
                     last_error = ValueError(f"GDELT rate limit banner received: {body[:140]}")
                     print(
                         f"[GDELT] Plain-text rate limit notice (attempt {attempt}/{max_retries}). "
@@ -76,7 +133,8 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
         except urllib.error.HTTPError as exc:
             last_error = exc
             if exc.code == 429:
-                wait_seconds = 6.5 * attempt
+                retry_hdr = exc.headers.get("Retry-After") if exc.headers else None
+                wait_seconds = _retry_delay(attempt, retry_hdr)
                 print(
                     f"[GDELT] HTTP 429 rate limit hit (attempt {attempt}/{max_retries}). "
                     f"Waiting {wait_seconds:.1f}s...",
@@ -85,7 +143,7 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
                 time.sleep(wait_seconds)
                 continue
             if 500 <= exc.code < 600:
-                wait_seconds = 3.5 * attempt
+                wait_seconds = 5.0 * attempt + random.uniform(0.5, 2.0)
                 print(
                     f"[GDELT] Server error {exc.code} (attempt {attempt}/{max_retries}). "
                     f"Waiting {wait_seconds:.1f}s...",
@@ -96,7 +154,7 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
             raise
         except Exception as exc:  # noqa: BLE001
             last_error = exc
-            wait_seconds = 6.5 * attempt
+            wait_seconds = _retry_delay(attempt)
             print(
                 f"[GDELT] Request error on attempt {attempt}/{max_retries}: {exc}. "
                 f"Retrying in {wait_seconds:.1f}s...",
@@ -181,16 +239,17 @@ def fetch_gdelt_articles(
                 if article_url in seen_urls:
                     continue
                 seen_urls.add(article_url)
+                domain_name = (art.get("domain") or "GDELT Discovered Publisher").strip()
                 collected.append(
                     {
                         "title": title,
                         "url": article_url,
                         "description": "",
                         "published_at": _parse_gdelt_date(art.get("seendate")),
-                        "publisher": (art.get("domain") or "GDELT Discovered Publisher").strip(),
+                        "publisher": domain_name,
                         "source_country_hint": (art.get("sourcecountry") or "").strip() or None,
                         "source_type": "news_publication",
-                        "credibility_score": 78,
+                        "credibility_score": _score_domain(domain_name),
                         "discovery_channel": "gdelt_doc_2_0",
                         "query_id": q_id,
                     }

@@ -132,9 +132,8 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
   }
 
   const ageMinutes = (Date.now() - lastMs) / 60_000;
-  const interval = metadata.expected_interval_minutes || 15;
 
-  if (metadata.last_run_status === 'failed' || ageMinutes > interval * 8) {
+  if (metadata.last_run_status === 'failed' || ageMinutes > 240) {
     return {
       label: 'STALE',
       colorClass: 'text-[#FF4D5A]',
@@ -143,7 +142,7 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
     };
   }
 
-  if (ageMinutes > interval * 2.5) {
+  if (ageMinutes > 90) {
     return {
       label: 'DELAYED',
       colorClass: 'text-[#F5C451]',

@@ -5,7 +5,7 @@
       "id": "banking_finance",
       "name": "Banking and Financial Services",
       "short_name": "Banking & Finance",
-      "keywords": ["bank", "banking", "financial", "fintech", "credit union", "payment", "crypto", "exchange", "insurance", "insurer", "investment", "asset management", "brokerage", "wire transfer", "treasury", "cfo", "trading"]
+      "keywords": ["bank", "banking", "financial", "fintech", "credit union", "payment", "payment portal", "internet banking", "mobile banking", "net banking", "lender", "co-operative bank", "cooperative bank", "rbi", "upi", "npci", "mahapay", "crore", "crypto", "exchange", "insurance", "insurer", "investment", "asset management", "brokerage", "wire transfer", "treasury", "cfo", "trading"]
     },
     {
       "id": "healthcare_pharma",
@@ -23,7 +23,7 @@
       "id": "technology_software",
       "name": "Technology and Software",
       "short_name": "Tech & Software",
-      "keywords": ["software", "cloud", "saas", "openai", "anthropic", "google", "microsoft", "meta", "nvidia", "hugging face", "ai platform", "developer", "github", "semiconductor", "chipmaker", "startup", "cybersecurity firm", "tech giant", "it provider", "managed service"]
+      "keywords": ["software", "cloud", "saas", "openai", "anthropic", "google", "alphabet", "gemini", "mistral", "microsoft", "meta", "nvidia", "hugging face", "ai platform", "ai company", "ai model", "artificial intelligence", "foundation model", "llm", "developer", "github", "semiconductor", "chipmaker", "startup", "cybersecurity firm", "tech giant", "it provider", "managed service", "sandbox"]
     },
     {
       "id": "telecommunications",

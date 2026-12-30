@@ -35,6 +35,73 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 SOURCES_FILE = REPO_ROOT / "data" / "sources.json"
 USER_AGENT = "GlobalAICyberWatch/1.0 (+https://github.com/; public RSS aggregator)"
 
+REPUTABLE_PUBLISHERS: dict[str, int] = {
+    "reuters": 92,
+    "associated press": 91,
+    "ap news": 91,
+    "bloomberg": 90,
+    "financial times": 90,
+    "wall street journal": 90,
+    "bbc": 88,
+    "cnbc": 86,
+    "the guardian": 86,
+    "new york times": 88,
+    "washington post": 87,
+    "bleepingcomputer": 88,
+    "the hacker news": 86,
+    "securityweek": 86,
+    "dark reading": 85,
+    "cyberscoop": 86,
+    "krebsonsecurity": 90,
+    "the record": 86,
+    "techcrunch": 84,
+    "ars technica": 86,
+    "the indian express": 86,
+    "indian express": 86,
+    "the economic times": 85,
+    "economic times": 85,
+    "economictimes": 85,
+    "times of india": 83,
+    "the times of india": 83,
+    "the hindu": 86,
+    "businessline": 84,
+    "livemint": 85,
+    "mint": 85,
+    "business standard": 85,
+    "moneycontrol": 84,
+    "fortune india": 85,
+    "ndtv": 83,
+    "india today": 83,
+    "firstpost": 82,
+    "al jazeera": 86,
+    "dw.com": 87,
+    "the federal": 82,
+    "forbes": 84,
+    "zdnet": 84,
+    "hindustan times": 83,
+    "cnbctv18": 84,
+    "cnbc tv18": 84,
+    "press trust of india": 88,
+    "pti": 88,
+}
+
+
+def _score_publisher(publisher: str, default_score: int) -> int:
+    lower = (publisher or "").strip().lower()
+    for key, score in REPUTABLE_PUBLISHERS.items():
+        if key in lower:
+            return score
+    return default_score
+
+
+def _clean_aggregator_title(title: str, source_name: str) -> str:
+    if not source_name:
+        return title
+    suffix = f" - {source_name}"
+    if title.endswith(suffix):
+        return title[: -len(suffix)].strip()
+    return title
+
 
 def _strip_html(text: str | None) -> str:
     if not text:
@@ -83,6 +150,7 @@ def _parse_xml_stdlib(raw_bytes: bytes) -> list[dict[str, Any]]:
         link = ""
         summary = ""
         pub_date = None
+        source_name = ""
 
         for child in elem:
             ctag = _local_name(child.tag)
@@ -99,6 +167,8 @@ def _parse_xml_stdlib(raw_bytes: bytes) -> list[dict[str, Any]]:
                 summary = _strip_html(text)
             elif ctag in ("pubdate", "published", "updated", "date") and not pub_date:
                 pub_date = _parse_date(text)
+            elif ctag == "source" and not source_name:
+                source_name = _strip_html(text)
 
         if title and link:
             entries.append(
@@ -107,6 +177,7 @@ def _parse_xml_stdlib(raw_bytes: bytes) -> list[dict[str, Any]]:
                     "url": link,
                     "description": summary,
                     "published_at": pub_date,
+                    "source_name": source_name,
                 }
             )
     return entries
@@ -135,6 +206,10 @@ def _fetch_single_feed(feed: dict[str, Any], timeout: int = 20) -> list[dict[str
             link = (entry.get("link") or "").strip()
             summary = _strip_html(entry.get("summary") or entry.get("description") or "")
             pub_raw = entry.get("published") or entry.get("updated") or None
+            source_obj = entry.get("source")
+            source_name = ""
+            if isinstance(source_obj, dict):
+                source_name = _strip_html(source_obj.get("title", ""))
             if title and link:
                 items.append(
                     {
@@ -142,6 +217,7 @@ def _fetch_single_feed(feed: dict[str, Any], timeout: int = 20) -> list[dict[str
                         "url": link,
                         "description": summary,
                         "published_at": _parse_date(pub_raw),
+                        "source_name": source_name,
                     }
                 )
         if items:
@@ -184,17 +260,26 @@ def fetch_all_rss(
         try:
             items = _fetch_single_feed(feed)[:max_items_per_feed]
             succeeded += 1
+            is_aggregator = feed.get("category") == "aggregator"
+            base_cred = int(feed.get("credibility_score", 80))
             for item in items:
+                resolved_source = (item.get("source_name") or "").strip() if is_aggregator else ""
+                publisher_name = resolved_source or fname
+                item_title = _clean_aggregator_title(item["title"], resolved_source) if is_aggregator else item["title"]
+                desc = item["description"]
+                if is_aggregator and desc and item_title[:40].lower() in desc.lower():
+                    desc = ""
+                cred_score = _score_publisher(publisher_name, base_cred) if is_aggregator else base_cred
                 articles.append(
                     {
-                        "title": item["title"],
+                        "title": item_title,
                         "url": item["url"],
-                        "description": item["description"],
+                        "description": desc,
                         "published_at": item["published_at"],
-                        "publisher": fname,
+                        "publisher": publisher_name,
                         "source_country_hint": None,
                         "source_type": feed.get("source_type", "news_publication"),
-                        "credibility_score": int(feed.get("credibility_score", 80)),
+                        "credibility_score": cred_score,
                         "discovery_channel": f"rss:{fid}",
                         "query_id": fid,
                     }

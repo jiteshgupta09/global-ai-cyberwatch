@@ -57,7 +57,7 @@ export function TopBar({
         {/* Desktop Navigation */}
         <nav
           aria-label="Primary navigation"
-          className="hidden xl:flex items-center gap-1 overflow-x-auto"
+          className="hidden xl:flex items-center gap-1"
         >
           {NAV_ITEMS.map(({id, label}) => {
             const isActive = activePage === id;

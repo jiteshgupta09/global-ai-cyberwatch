@@ -3,10 +3,11 @@
 classify_incidents.py — Deterministic, rule-based AI cyberattack classifier.
 
 NOTE: This module does NOT use any LLM or external AI verification API.
-It applies transparent keyword, evidence, source-credibility, and financial
-extraction rules so that:
-  - Only incidents meeting BOTH Condition A (credible AI link) AND Condition B
+It applies transparent keyword, regex, evidence, source-credibility, and
+financial extraction rules so that:
+  - Incidents meeting BOTH Condition A (credible AI link) AND Condition B
     (material significance) qualify for the primary dashboard.
+  - Non-incident opinion/stock/roundup posts are excluded.
   - Uncertain reports are placed into the isolated 'watchlist' rather than
     inflating headline KPIs.
   - Unknown fields stay null (or "Undisclosed Organisation" for victim names).
@@ -33,25 +34,31 @@ AI_ENABLED_RULES: list[tuple[str, list[str]]] = [
     ("AI-Generated Phishing", ["ai-generated phishing", "ai phishing", "chatgpt phishing", "wormgpt", "fraudgpt", "ai-powered phishing", "ai-written phishing", "llm phishing"]),
     ("AI-Assisted Ransomware", ["ai ransomware", "ai-assisted ransomware", "ai-powered ransomware", "ai-driven ransomware"]),
     ("AI-Assisted Malware", ["ai-generated malware", "ai malware", "ai-assisted malware", "polymorphic ai", "llm malware", "ai-written malware"]),
-    ("AI-Automated Vulnerability Exploitation", ["ai exploit", "autonomous exploit", "ai-assisted exploit", "ai-driven exploit", "ai vulnerability exploitation", "ai hacking agent"]),
+    ("AI-Automated Vulnerability Exploitation", ["ai exploit", "autonomous exploit", "ai-assisted exploit", "ai-driven exploit", "ai vulnerability exploitation", "ai hacking agent", "ai-based cyberattack", "ai attack tools", "ai agents-led hacking", "ai agent hacking", "automated bot", "bot-based", "machine-speed", "ai and automated"]),
     ("AI-Assisted Credential Theft", ["ai credential", "ai-assisted credential", "ai-powered infostealer", "ai password cracking"]),
     ("AI-Enabled Financial Fraud", ["ai fraud", "ai scam", "ai-enabled fraud", "ai-powered scam", "ai impersonation scam"]),
     ("AI-Powered Social Engineering", ["ai social engineering", "ai impersonation", "ai-powered social engineering", "chatbot scam"]),
 ]
 
-# Condition A: Attacks Targeting AI Systems subtype rules
+# Condition A: Attacks Targeting AI Systems subtype rules (phrases + regex)
 AI_TARGETED_RULES: list[tuple[str, list[str]]] = [
     ("Prompt Injection", ["prompt injection", "jailbreak attack", "indirect prompt injection", "system prompt leak"]),
     ("AI Model Poisoning", ["model poisoning", "data poisoning", "training data poisoning", "backdoored model"]),
-    ("AI Model Theft", ["model theft", "model extraction", "stole ai model", "stolen model weights", "exfiltrated weights"]),
+    ("AI Model Theft", ["model theft", "model extraction", "stole ai model", "stolen model weights", "exfiltrated weights", "ai model code", "ai code stolen", "stole code from two of its", "stole code of gemini"]),
     ("Adversarial Machine Learning", ["adversarial attack", "adversarial machine learning", "evasion attack", "adversarial example"]),
     ("AI Training Data Compromise", ["training data breach", "training data leak", "training data compromise", "dataset breach"]),
     ("Data Extraction from AI Systems", ["llm data leak", "chatbot data leak", "ai data extraction", "exfiltrate from ai", "leaked user chats"]),
-    ("AI Infrastructure Compromise", ["ai infrastructure", "gpu cluster", "mlops", "hugging face breach", "ollama", "ray cluster", "triton server", "vllm", "ai server breach"]),
-    ("AI Platform Compromise", ["openai breach", "anthropic breach", "llm platform breach", "ai platform hacked", "compromised ai platform", "ai api keys stolen"]),
+    ("AI Infrastructure Compromise", ["ai infrastructure", "gpu cluster", "mlops", "hugging face breach", "ollama", "ray cluster", "triton server", "vllm", "ai server breach", "vibe sandbox"]),
+    ("AI Platform Compromise", ["openai breach", "anthropic breach", "llm platform breach", "ai platform hacked", "compromised ai platform", "ai api keys stolen", "mistral ai discloses", "mistral ai urges", "ai company mistral", "ai breach"]),
 ]
 
-# Exclusion cues: general product/opinion articles that are NOT cyberattack incidents
+AI_TARGETED_REGEX_RULES: list[tuple[str, str, str]] = [
+    ("AI Model Theft", r"\b(stole|stolen|theft|steal)\b.{0,40}\b(ai|gemini|llm|foundation)\b.{0,25}\b(model|code|weights)\b", "AI model or code theft explicitly reported"),
+    ("AI Model Theft", r"\b(ai|gemini|llm|model)\b.{0,25}\b(code|weights)\b.{0,20}\b(stolen|leaked|exfiltrated)\b", "AI model code exfiltration explicitly reported"),
+    ("AI Platform Compromise", r"\b(artificial intelligence|ai)\b.{0,25}\b(company|lab|platform|startup)\b.{0,45}\b(breach|hacked|intruder|compromised)\b", "Compromise of an AI company or platform reported"),
+]
+
+# Exclusion cues: general product/opinion/roundup/stock articles (NOT single incidents)
 EXCLUSION_PATTERNS: list[str] = [
     "how to protect",
     "best practices",
@@ -71,7 +78,17 @@ EXCLUSION_PATTERNS: list[str] = [
     "whitepaper",
     "hiring",
     "stock price",
+    "cyber stocks",
+    "investing club",
+    "morning meeting",
     "quarterly earnings",
+    "recap:",
+    "what we missed",
+    "biggest breaches of",
+    "insurers debate",
+    "dos and donts",
+    "do's and don'ts",
+    "up for debate",
 ]
 
 # Condition B: Material significance cues
@@ -84,20 +101,33 @@ MATERIAL_IMPACT_RULES: list[tuple[str, str, int]] = [
     ("federal", "Federal agency impact", 25),
     ("central bank", "Major financial institution impact", 30),
     ("bank", "Financial institution compromise", 22),
-    ("data breach", "Substantial corporate data breach", 20),
+    ("data breach", "Substantial corporate data breach", 22),
+    ("security breach", "Material security breach disclosed", 24),
     ("ransomware", "Ransomware disruption", 22),
     ("million", "Multi-million scale impact reported", 24),
     ("billion", "Billion-scale exposure or impact reported", 28),
     ("shutdown", "Service or operational shutdown", 20),
     ("outage", "Major operational outage", 18),
-    ("stolen", "Confirmed theft or exfiltration reported", 18),
+    ("stolen", "Confirmed theft or exfiltration reported", 22),
+    ("stole code", "Proprietary AI model code exfiltration", 26),
+    ("ai model code", "Proprietary AI model code targeted", 24),
+    ("siphoned", "Unauthorized funds siphoned", 26),
+    ("unauthorized transaction", "Unauthorized banking transactions reported", 24),
+    ("suspended online", "Online banking services temporarily suspended", 24),
+    ("suspended mobile", "Mobile banking services temporarily suspended", 24),
+    ("internet banking", "Internet banking platform impacted", 18),
+    ("payment portal", "Payment portal targeted", 20),
+    ("crore", "Multi-crore financial impact reported", 24),
+    ("rotate credentials", "Customer credential exposure requiring rotation", 22),
+    ("source code", "Customer or proprietary source code exposure", 22),
     ("drained", "Direct financial drain reported", 24),
     ("scammed", "Financial fraud reported", 18),
     ("widespread", "Widespread multi-organization campaign", 20),
     ("zero-day", "Zero-day exploitation reported", 20),
-    ("compromised", "System compromise reported", 16),
-    ("hacked", "Unauthorized intrusion reported", 15),
-    ("breach", "Security breach reported", 16),
+    ("compromised", "System compromise reported", 18),
+    ("hacked", "Unauthorized intrusion reported", 16),
+    ("breach", "Security breach reported", 18),
+    ("cyberattack", "Active cyberattack reported", 18),
     ("attack", "Active cyberattack reported", 12),
     ("fraud", "Financial fraud reported", 16),
     ("loss", "Reported financial loss", 18),
@@ -105,10 +135,14 @@ MATERIAL_IMPACT_RULES: list[tuple[str, str, int]] = [
 
 CONFIRMATION_TERMS = [
     "confirmed",
+    "confirms",
     "official statement",
     "disclosed",
+    "discloses",
+    "in a filing",
     "sec filing",
     "8-k",
+    "notified customers",
     "law enforcement",
     "fbi",
     "cisa",
@@ -117,6 +151,8 @@ CONFIRMATION_TERMS = [
     "indictment",
     "advisory",
     "investigation found",
+    "says attacker",
+    "says cutting-edge",
 ]
 
 SUSPECTED_TERMS = [
@@ -137,7 +173,45 @@ GENERIC_NON_COMPANIES = {
     "Hackers", "Attackers", "Researchers", "Experts", "Analysts", "Police",
     "Officials", "Scammers", "Threat", "Cyber", "Ransomware", "Deepfake",
     "Phishing", "Malware", "Security", "Alert", "Warning", "Exclusive",
+    "Rogue", "Chinese", "Russian", "Paris-based",
 }
+
+# Verified global HQ reference used only when articles omit the victim's country.
+# Listed longest-name-first so e.g. 'State Bank of India' matches before 'Bank of India'.
+KNOWN_COMPANY_HQ: list[tuple[str, str, str, str]] = [
+    ("saraswat co-operative bank", "Saraswat Co-operative Bank", "India", "IN"),
+    ("saraswat cooperative bank", "Saraswat Co-operative Bank", "India", "IN"),
+    ("punjab national bank", "Punjab National Bank", "India", "IN"),
+    ("punjab & sind bank", "Punjab & Sind Bank", "India", "IN"),
+    ("bank of maharashtra", "Bank of Maharashtra", "India", "IN"),
+    ("kotak mahindra bank", "Kotak Mahindra Bank", "India", "IN"),
+    ("state bank of india", "State Bank of India", "India", "IN"),
+    ("bank of baroda", "Bank of Baroda", "India", "IN"),
+    ("idfc first bank", "IDFC First Bank", "India", "IN"),
+    ("bank of india", "Bank of India", "India", "IN"),
+    ("saraswat bank", "Saraswat Co-operative Bank", "India", "IN"),
+    ("indusind bank", "IndusInd Bank", "India", "IN"),
+    ("canara bank", "Canara Bank", "India", "IN"),
+    ("indian bank", "Indian Bank", "India", "IN"),
+    ("hdfc bank", "HDFC Bank", "India", "IN"),
+    ("icici bank", "ICICI Bank", "India", "IN"),
+    ("axis bank", "Axis Bank", "India", "IN"),
+    ("bandhan bank", "Bandhan Bank", "India", "IN"),
+    ("csb bank", "CSB Bank", "India", "IN"),
+    ("yes bank", "Yes Bank", "India", "IN"),
+    ("mistral ai", "Mistral AI", "France", "FR"),
+    ("openai", "OpenAI", "United States", "US"),
+    ("anthropic", "Anthropic", "United States", "US"),
+    ("google", "Google", "United States", "US"),
+    ("alphabet", "Alphabet", "United States", "US"),
+    ("microsoft", "Microsoft", "United States", "US"),
+    ("meta", "Meta", "United States", "US"),
+    ("nvidia", "NVIDIA", "United States", "US"),
+    ("hashicorp", "HashiCorp", "United States", "US"),
+    ("coinbase", "Coinbase", "United States", "US"),
+    ("hugging face", "Hugging Face", "United States", "US"),
+    ("deepseek", "DeepSeek", "China", "CN"),
+]
 
 CURRENCY_SYMBOLS = {
     "$": "USD",
@@ -156,6 +230,8 @@ CURRENCY_SYMBOLS = {
     "s$": "SGD",
     "sgd": "SGD",
     "₹": "INR",
+    "rs.": "INR",
+    "rs": "INR",
     "inr": "INR",
     "¥": "JPY",
     "jpy": "JPY",
@@ -179,6 +255,11 @@ def _extract_attack_classification(text_lower: str) -> tuple[str | None, str | N
                 matched_evidence.append(f"Matched '{kw}' (AI system targeted)")
                 return "Attack Targeting AI System", attack_type, matched_evidence
 
+    for attack_type, pattern, explanation in AI_TARGETED_REGEX_RULES:
+        if re.search(pattern, text_lower):
+            matched_evidence.append(explanation)
+            return "Attack Targeting AI System", attack_type, matched_evidence
+
     for attack_type, keywords in AI_ENABLED_RULES:
         for kw in keywords:
             if kw in text_lower:
@@ -195,11 +276,25 @@ def _extract_attack_classification(text_lower: str) -> tuple[str | None, str | N
     return None, None, []
 
 
-def _extract_country(text_lower: str, hint: str | None, countries: list[dict[str, Any]]) -> tuple[str | None, str | None]:
+def _extract_known_company(text_lower: str) -> tuple[str, str, str] | None:
+    for needle, canonical, country, code in KNOWN_COMPANY_HQ:
+        if re.search(rf"\b{re.escape(needle)}\b", text_lower):
+            return canonical, country, code
+    return None
+
+
+def _extract_country(
+    text_lower: str,
+    hint: str | None,
+    countries: list[dict[str, Any]],
+    known_hq: tuple[str, str, str] | None = None,
+) -> tuple[str | None, str | None]:
     for c in countries:
         for alias in c.get("aliases", []):
             if re.search(rf"\b{re.escape(alias)}\b", text_lower):
                 return c["name"], c["code"]
+    if known_hq:
+        return known_hq[1], known_hq[2]
     if hint:
         hint_lower = hint.strip().lower()
         for c in countries:
@@ -219,14 +314,17 @@ def _extract_industry(text_lower: str, industries: list[dict[str, Any]]) -> str:
     return best_name
 
 
-def _extract_company_name(title: str, description: str) -> str:
+def _extract_company_name(title: str, description: str, known_hq: tuple[str, str, str] | None = None) -> str:
     """
     Conservative rule-based entity extractor.
     Returns 'Undisclosed Organisation' rather than inventing a victim name.
     """
+    if known_hq:
+        return known_hq[0]
+
     patterns = [
         r"(?:hackers?|attackers?|scammers?|breach|ransomware)\s+(?:target|targets|targeted|hit|hits|breach|breached|hack|hacked|strike|strikes|struck|defraud|defrauded|drain|drained|attack|attacked)\s+([A-Z][A-Za-z0-9&.\-]{2,}(?:\s+[A-Z][A-Za-z0-9&.\-]{1,}){0,2})",
-        r"^([A-Z][A-Za-z0-9&.\-]{2,}(?:\s+[A-Z][A-Za-z0-9&.\-]{1,}){0,2})\s+(?:suffers?|confirms?|discloses?|reports?|hit by|breached|hacked|loses?|targeted by|warns of)",
+        r"^([A-Z][A-Za-z0-9&.\-]{2,}(?:\s+[A-Z][A-Za-z0-9&.\-]{1,}){0,2})\s+(?:says?|suffers?|confirms?|discloses?|reports?|hit by|breached|hacked|loses?|targeted by|warns of|urges)",
     ]
     for source_text in (title, description):
         if not source_text:
@@ -250,14 +348,10 @@ def _extract_financial(
     fx_rates: dict[str, float],
     fx_date: str,
 ) -> dict[str, Any]:
-    """
-    Extract monetary figures with strict 5-way classification.
-    Never combines ransom demands or potential exposure with actual losses.
-    """
     pattern = re.compile(
-        r"(US\$|HK\$|S\$|C\$|A\$|\$|€|£|₹|USD|EUR|GBP|CAD|AUD|HKD|SGD|INR|CHF)\s*"
+        r"(US\$|HK\$|S\$|C\$|A\$|\$|€|£|₹|Rs\.?|USD|EUR|GBP|CAD|AUD|HKD|SGD|INR|CHF)\s*"
         r"(\d{1,4}(?:[.,]\d{1,3})?)\s*"
-        r"(billion|bn|million|m|thousand|k)?\b",
+        r"(billion|bn|million|m|crores?|cr|lakhs?|lacs?|thousand|k)?\b",
         re.IGNORECASE,
     )
     match = pattern.search(text)
@@ -290,10 +384,13 @@ def _extract_financial(
         multiplier = 1_000_000_000.0
     elif unit in ("million", "m"):
         multiplier = 1_000_000.0
+    elif unit in ("crore", "crores", "cr"):
+        multiplier = 10_000_000.0
+    elif unit in ("lakh", "lakhs", "lac", "lacs"):
+        multiplier = 100_000.0
     elif unit in ("thousand", "k"):
         multiplier = 1_000.0
 
-    # Ignore tiny incidental figures (< $50,000) unless explicitly tied to a loss unit
     amount = round(value * multiplier, 2)
     if amount < 50_000:
         return {
@@ -313,7 +410,7 @@ def _extract_financial(
     elif any(w in context for w in ("potential", "up to", "could cost", "at risk", "exposure", "fine up to")):
         classification = "potential_exposure"
     elif (
-        any(w in context for w in ("confirmed loss", "lost ", "stolen", "drained", "wired", "paid out", "direct loss"))
+        any(w in context for w in ("confirmed loss", "lost ", "stolen", "drained", "siphoned", "wired", "paid out", "direct loss"))
         or (any(c in context for c in ("confirmed", "confirms")) and any(l in context for l in ("loss", "fraud", "theft", "heist")))
     ):
         classification = "confirmed_direct_loss"
@@ -346,13 +443,13 @@ def _compute_severity(impact_score: int, financial: dict[str, Any], attack_categ
         elif loss_usd >= 500_000:
             score += 12
     if attack_category == "Attack Targeting AI System":
-        score += 8
+        score += 10
 
-    if score >= 55:
+    if score >= 52:
         return "critical"
-    if score >= 38:
+    if score >= 36:
         return "high"
-    if score >= 24:
+    if score >= 22:
         return "medium"
     return "low"
 
@@ -363,11 +460,6 @@ def _make_incident_id(url: str, title: str) -> str:
 
 
 def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """
-    Classify raw discovered articles into:
-      1. qualified_incidents (Confirmed / Reported major AI cyberattacks)
-      2. watchlist_reports   (Suspected / Unverified / needs manual review)
-    """
     countries, industries, meta = load_reference_data()
     fx_rates: dict[str, float] = meta.get("exchange_rates_to_usd", {"USD": 1.0})
     fx_date: str = meta.get("exchange_rate_date", datetime.now(timezone.utc).strftime("%Y-%m-%d"))
@@ -383,18 +475,25 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
         if not title or not url:
             continue
 
+        title_lower = title.lower()
         combined = f"{title}. {desc}".strip()
         combined_lower = combined.lower()
 
-        # Skip obvious non-incident editorial/marketing content
-        if any(excl in title.lower() for excl in EXCLUSION_PATTERNS):
+        if any(excl in title_lower or excl in desc.lower()[:120] for excl in EXCLUSION_PATTERNS):
             continue
 
         attack_category, attack_type, ai_evidence = _extract_attack_classification(combined_lower)
         if not attack_category or not attack_type:
             continue
 
-        # Condition B: material significance
+        # Safety gate: reject pure business/deal/funding articles that mention AI
+        # infrastructure or large dollar figures without an actual cyber incident.
+        if not re.search(
+            r"\b(cyberattack|cyber[- ]attack|breach(?:ed|es)?|hack(?:ed|er|ers|ing)?|ransomware|malware|phishing|fraud|scam(?:med|mer|mers)?|exploit(?:ed|ation|s)?|stole|stolen|theft|exfiltrat\w*|compromis\w*|siphon(?:ed|ing)?|drained|deepfake|voice clon\w*|prompt injection|model poison\w*|zero-day|bot-based|automated bot\w*|malicious traffic|data leak|leaked|unauthorized|suspended online|suspended mobile|ddos|intrusion|outage)\b",
+            combined_lower,
+        ):
+            continue
+
         impact_score = 0
         impact_reasons: list[str] = []
         for cue, reason, weight in MATERIAL_IMPACT_RULES:
@@ -404,13 +503,11 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
                     impact_reasons.append(reason)
 
         if impact_score < 16:
-            # Too minor or purely commentary
             continue
 
         credibility = int(art.get("credibility_score", 78))
         source_type = art.get("source_type", "news_publication")
 
-        # Determine AI involvement verification status conservatively
         is_suspected_text = any(term in combined_lower for term in SUSPECTED_TERMS)
         is_confirmed_text = any(term in combined_lower for term in CONFIRMATION_TERMS)
         is_explicit_ai_subtype = attack_type != "Unclassified AI-Related Cyber Incident"
@@ -419,11 +516,11 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
             ai_status = "Suspected"
             qualification_status = "watchlist_unverified"
             confidence_level = "low"
-        elif is_explicit_ai_subtype and (source_type == "government_advisory" or (is_confirmed_text and credibility >= 85)):
+        elif is_explicit_ai_subtype and (source_type == "government_advisory" or (is_confirmed_text and credibility >= 84)):
             ai_status = "Confirmed"
             qualification_status = "qualified_major"
             confidence_level = "high"
-        elif is_explicit_ai_subtype and credibility >= 80 and impact_score >= 22:
+        elif is_explicit_ai_subtype and credibility >= 80 and impact_score >= 18:
             ai_status = "Reported"
             qualification_status = "qualified_major"
             confidence_level = "medium"
@@ -432,9 +529,10 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
             qualification_status = "watchlist_unverified"
             confidence_level = "low"
 
-        country_name, country_code = _extract_country(combined_lower, art.get("source_country_hint"), countries)
+        known_hq = _extract_known_company(title_lower) or _extract_known_company(desc.lower()[:200])
+        country_name, country_code = _extract_country(combined_lower, art.get("source_country_hint"), countries, known_hq)
         industry = _extract_industry(combined_lower, industries)
-        company_name = _extract_company_name(title, desc)
+        company_name = _extract_company_name(title, desc, known_hq)
         financial = _extract_financial(combined, fx_rates, fx_date)
         severity = _compute_severity(impact_score, financial, attack_category)
         pub_date = art.get("published_at") or now_iso
@@ -461,7 +559,7 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
             "industry": industry,
             "attack_type": attack_type,
             "attack_category": attack_category,
-            "incident_description": desc[:420] if desc else f"Publicly reported {attack_type.lower()} incident: {title}",
+            "incident_description": desc[:420].replace("[...]", "").strip() if desc else f"Publicly reported {attack_type.lower()} incident: {title}",
             "ai_involvement_status": ai_status,
             "ai_involvement_evidence": "; ".join(ai_evidence),
             "severity": severity,

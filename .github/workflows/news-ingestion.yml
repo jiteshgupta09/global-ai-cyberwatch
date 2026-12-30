@@ -16,7 +16,7 @@ on:
         description: "GDELT lookback window (e.g. 24h, 7d, 30d)"
         required: false
         type: string
-        default: "24h"
+        default: "7d"
 
 # Required so the workflow can commit updated JSON files back to this repository.
 # Zero external API keys or secrets are required.
@@ -61,7 +61,7 @@ jobs:
             echo "Running manual TEST MODE (dry-run, no files will be committed)."
             python scripts/update_dataset.py --test --dry-run --timespan "${{ inputs.timespan || '7d' }}"
           else
-            python scripts/update_dataset.py --timespan "${{ inputs.timespan || '24h' }}"
+            python scripts/update_dataset.py --timespan "${{ inputs.timespan || '7d' }}"
           fi
 
       - name: Validate updated JSON dataset
@@ -74,7 +74,6 @@ jobs:
           git config user.name "Global AI CyberWatch Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Stage only data files that actually changed
           INCIDENTS_CHANGED=$(git diff --name-only data/incidents.json)
           METADATA_CHANGED=$(git diff --name-only data/metadata.json)
 
@@ -87,10 +86,8 @@ jobs:
           git add data/incidents.json data/metadata.json
 
           if [ -n "$INCIDENTS_CHANGED" ]; then
-            # New or updated incidents trigger a fresh Cloudflare Pages deployment
             git commit -m "chore(data): update AI cyberattack incidents (${TIMESTAMP})"
           else
-            # Metadata-only heartbeat keeps repo fresh while avoiding unnecessary Cloudflare builds
             git commit -m "chore(data): record ingestion check (${TIMESTAMP}) [skip ci]"
           fi
 

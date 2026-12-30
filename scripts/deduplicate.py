@@ -161,7 +161,10 @@ def merge_incidents(
                 inc_company
                 and inc_company != "undisclosed organisation"
                 and inc_company == ex_company
-                and inc.get("attack_type") == ex.get("attack_type")
+                and (
+                    inc.get("attack_type") == ex.get("attack_type")
+                    or inc.get("attack_category") == ex.get("attack_category")
+                )
                 and inc_date
                 and ex_date
                 and inc_date[:7] == ex_date[:7]
