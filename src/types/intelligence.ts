@@ -187,7 +187,7 @@ export interface MetadataDataset {
   recent_runs: PipelineRunLog[];
 }
 
-export type FreshnessLabel = 'LIVE' | 'DELAYED' | 'STALE' | 'AWAITING INGESTION';
+export type FreshnessLabel = 'LIVE' | 'DELAYED' | 'STALE' | 'AWAITING UPDATE';
 
 export interface CyberWatchBundle {
   incidents: IncidentsDataset;

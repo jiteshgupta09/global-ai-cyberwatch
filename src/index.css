@@ -12,12 +12,12 @@
   --color-cw-medium: #f5c451;
   --color-cw-low: #36c99a;
   --color-cw-text: #f3f6fa;
-  --color-cw-muted: #9aaabd;
+  --color-cw-muted: #aab9cc;
   --color-cw-border: #26364b;
 
-  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
-  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
 }
 
 :root {
@@ -32,7 +32,7 @@
   --cw-medium: #f5c451;
   --cw-low: #36c99a;
   --cw-text: #f3f6fa;
-  --cw-muted: #9aaabd;
+  --cw-muted: #aab9cc;
   --cw-border: #26364b;
 }
 
@@ -43,7 +43,11 @@ body,
   background-color: var(--cw-bg);
   color: var(--cw-text);
   font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 h1,
@@ -56,7 +60,12 @@ h4,
 }
 
 .tabular-nums {
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.font-mono {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 /* Custom restrained dark scrollbars */
@@ -85,6 +94,10 @@ h4,
   outline: none;
 }
 
+.cw-dark-tiles {
+  filter: invert(100%) hue-rotate(192deg) brightness(0.72) contrast(1.16) saturate(0.4);
+}
+
 .leaflet-control-zoom {
   border: 1px solid #26364b !important;
   border-radius: 6px !important;
@@ -96,9 +109,9 @@ h4,
   background-color: #0e1726 !important;
   color: #f3f6fa !important;
   border-bottom: 1px solid #26364b !important;
-  width: 32px !important;
-  height: 32px !important;
-  line-height: 30px !important;
+  width: 34px !important;
+  height: 34px !important;
+  line-height: 32px !important;
   font-size: 16px !important;
 }
 
@@ -113,7 +126,7 @@ h4,
 
 .leaflet-control-attribution {
   background: rgba(8, 13, 24, 0.85) !important;
-  color: #9aaabd !important;
+  color: #aab9cc !important;
   font-size: 10px !important;
   border-top: 1px solid #26364b;
   border-left: 1px solid #26364b;
@@ -129,10 +142,10 @@ h4,
   border: 1px solid #26364b !important;
   color: #f3f6fa !important;
   border-radius: 6px !important;
-  padding: 8px 10px !important;
+  padding: 9px 12px !important;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
   font-family: var(--font-sans) !important;
-  font-size: 12px !important;
+  font-size: 12.5px !important;
 }
 
 .cw-tooltip::before {

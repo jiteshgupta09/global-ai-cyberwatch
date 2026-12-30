@@ -27,7 +27,9 @@ export function NewsIntelligencePage({
   onNavigate,
   onRefresh,
 }: NewsIntelligencePageProps) {
-  const [activeTab, setActiveTab] = useState<'feed' | 'watchlist' | 'sources'>('feed');
+  const [activeTab, setActiveTab] = useState<'feed' | 'watchlist' | 'sources'>(
+    qualified.length === 0 && watchlist.length > 0 ? 'watchlist' : 'feed',
+  );
   const [windowDays, setWindowDays] = useState<number | 'all' | 'custom'>('all');
   const [customFrom, setCustomFrom] = useState('');
   const [customTo, setCustomTo] = useState('');
@@ -51,11 +53,11 @@ export function NewsIntelligencePage({
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="font-display text-xl font-semibold text-[#F3F6FA]">
-          Latest Major AI Cyber Incidents & Source Registry
-        </h2>
-        <p className="mt-1 text-sm text-[#9AAABD]">
-          Keyless intelligence discovery powered by GDELT DOC 2.0 and verified public RSS feeds.
+        <h1 className="font-display text-2xl font-bold text-[#F3F6FA]">
+          Latest AI Cyber Incidents & Sources
+        </h1>
+        <p className="mt-1 text-sm text-[#AAB9CC]">
+          Verified major incidents, pending watchlist reports, and publicly monitored news sources.
         </p>
       </div>
 
@@ -64,8 +66,8 @@ export function NewsIntelligencePage({
         <button
           type="button"
           onClick={() => setActiveTab('feed')}
-          className={`px-3 py-1.5 text-xs font-medium rounded whitespace-nowrap ${
-            activeTab === 'feed' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#9AAABD] hover:text-[#F3F6FA]'
+          className={`px-3.5 py-2 text-xs font-semibold rounded whitespace-nowrap ${
+            activeTab === 'feed' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#AAB9CC] hover:text-[#F3F6FA]'
           }`}
         >
           Major Incidents ({qualified.length})
@@ -73,8 +75,8 @@ export function NewsIntelligencePage({
         <button
           type="button"
           onClick={() => setActiveTab('watchlist')}
-          className={`px-3 py-1.5 text-xs font-medium rounded whitespace-nowrap ${
-            activeTab === 'watchlist' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#9AAABD] hover:text-[#F3F6FA]'
+          className={`px-3.5 py-2 text-xs font-semibold rounded whitespace-nowrap ${
+            activeTab === 'watchlist' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#AAB9CC] hover:text-[#F3F6FA]'
           }`}
         >
           Suspected Watchlist ({watchlist.length})
@@ -82,11 +84,11 @@ export function NewsIntelligencePage({
         <button
           type="button"
           onClick={() => setActiveTab('sources')}
-          className={`px-3 py-1.5 text-xs font-medium rounded whitespace-nowrap ${
-            activeTab === 'sources' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#9AAABD] hover:text-[#F3F6FA]'
+          className={`px-3.5 py-2 text-xs font-semibold rounded whitespace-nowrap ${
+            activeTab === 'sources' ? 'bg-[#19283C] text-[#F3F6FA]' : 'text-[#AAB9CC] hover:text-[#F3F6FA]'
           }`}
         >
-          Configured Sources ({bundle.sources.rss_feeds.length + 1})
+          Monitored Sources ({bundle.sources.rss_feeds.filter((f) => f.enabled).length})
         </button>
       </div>
 
@@ -108,7 +110,7 @@ export function NewsIntelligencePage({
                 className={`px-3 py-1.5 text-xs font-medium rounded border transition-colors whitespace-nowrap ${
                   windowDays === val
                     ? 'bg-[#19283C] border-[#36A3FF]/60 text-[#F3F6FA]'
-                    : 'bg-[#0E1726] border-[#26364B] text-[#9AAABD] hover:text-[#F3F6FA]'
+                    : 'bg-[#0E1726] border-[#26364B] text-[#AAB9CC] hover:text-[#F3F6FA]'
                 }`}
               >
                 {label}
@@ -124,7 +126,7 @@ export function NewsIntelligencePage({
                   onChange={(e) => setCustomFrom(e.target.value)}
                   className="bg-[#121E30] border border-[#26364B] rounded px-2.5 py-1.5 text-[#F3F6FA]"
                 />
-                <span className="text-[#9AAABD]">to</span>
+                <span className="text-[#AAB9CC]">to</span>
                 <input
                   type="date"
                   aria-label="End date"
@@ -155,10 +157,10 @@ export function NewsIntelligencePage({
                 >
                   <div className="space-y-2">
                     <div className="flex items-center justify-between gap-2 text-xs">
-                      <span className="text-[#9AAABD]">
+                      <span className="text-[#AAB9CC]">
                         {inc.country || 'Undisclosed country'} · {inc.industry}
                       </span>
-                      <span className={`font-medium capitalize ${severityTextClass(inc.severity)}`}>
+                      <span className={`font-semibold capitalize ${severityTextClass(inc.severity)}`}>
                         {inc.severity}
                       </span>
                     </div>
@@ -167,33 +169,33 @@ export function NewsIntelligencePage({
                       onClick={() => onSelectIncident(inc)}
                       className="text-left group"
                     >
-                      <h3 className="font-display text-sm font-semibold text-[#F3F6FA] group-hover:text-[#36A3FF] leading-snug">
+                      <h2 className="font-display text-base font-semibold text-[#F3F6FA] group-hover:text-[#36A3FF] leading-snug">
                         {inc.company_name}: {inc.primary_source.headline}
-                      </h3>
+                      </h2>
                     </button>
-                    <p className="text-xs text-[#9AAABD] tabular-nums">
+                    <p className="text-xs text-[#AAB9CC] tabular-nums">
                       {inc.attack_type} · {inc.ai_involvement_status} ·{' '}
                       {formatFinancialRecord(inc)}
                     </p>
                   </div>
 
-                  <div className="pt-2 border-t border-[#26364B] flex flex-wrap items-center justify-between gap-2 text-xs">
-                    <span className="font-mono text-[#9AAABD] tabular-nums">
+                  <div className="pt-2.5 border-t border-[#26364B] flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span className="text-[#AAB9CC] tabular-nums">
                       {inc.primary_source.publisher} · {formatDateShort(inc.publication_date)}
                     </span>
                     <div className="flex items-center gap-3">
                       <button
                         type="button"
                         onClick={() => onSelectIncident(inc)}
-                        className="text-[#9AAABD] hover:text-[#F3F6FA]"
+                        className="text-[#AAB9CC] hover:text-[#F3F6FA] font-medium"
                       >
-                        Drill down
+                        Details
                       </button>
                       <a
                         href={inc.primary_source.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 font-medium text-[#36A3FF] hover:underline"
+                        className="inline-flex items-center gap-1 font-semibold text-[#36A3FF] hover:underline"
                       >
                         <span>READ ORIGINAL ARTICLE</span>
                         <ArrowRight className="h-3 w-3" />
@@ -207,51 +209,25 @@ export function NewsIntelligencePage({
         </>
       ) : (
         <div className="space-y-6">
-          {/* GDELT DOC 2.0 Config */}
           <section className="bg-[#121E30] border border-[#26364B] rounded overflow-hidden">
-            <div className="px-5 py-3.5 border-b border-[#26364B] bg-[#0E1726] flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h3 className="font-display text-sm font-semibold text-[#F3F6FA]">
-                  GDELT DOC 2.0 API (Keyless Global Discovery)
-                </h3>
-                <p className="text-[11px] font-mono text-[#9AAABD] mt-0.5">
-                  {bundle.sources.gdelt.endpoint}
-                </p>
-              </div>
-              <span className="font-mono text-xs text-[#36C99A]">
-                {bundle.sources.gdelt.enabled ? 'ENABLED' : 'DISABLED'} · status:{' '}
-                {bundle.metadata.gdelt_status}
-              </span>
-            </div>
-            <div className="divide-y divide-[#26364B]">
-              {bundle.sources.gdelt.queries.map((q) => (
-                <div key={q.id} className="px-5 py-3 space-y-1 text-xs">
-                  <p className="font-medium text-[#F3F6FA]">{q.label}</p>
-                  <p className="font-mono text-[11px] text-[#9AAABD] break-all">{q.query}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* RSS Feeds Table */}
-          <section className="bg-[#121E30] border border-[#26364B] rounded overflow-hidden">
-            <div className="px-5 py-3.5 border-b border-[#26364B] bg-[#0E1726]">
-              <h3 className="font-display text-sm font-semibold text-[#F3F6FA]">
-                Configured RSS Sources (/data/sources.json)
-              </h3>
-              <p className="text-[11px] text-[#9AAABD] mt-0.5">
-                Add, disable, or update feeds directly inside <code className="font-mono">/data/sources.json</code> without editing core application code.
+            <div className="px-5 py-4 border-b border-[#26364B] bg-[#0E1726]">
+              <h2 className="font-display text-sm font-semibold text-[#F3F6FA]">
+                Monitored Public News & Advisory Publishers
+              </h2>
+              <p className="text-xs text-[#AAB9CC] mt-0.5">
+                Every incident links directly back to the original reporting publisher. Paywalled
+                content is never bypassed.
               </p>
             </div>
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs min-w-[780px]">
-                <thead className="border-b border-[#26364B] bg-[#0E1726]/60 text-[#9AAABD]">
+              <table className="w-full text-left text-xs min-w-[680px]">
+                <thead className="border-b border-[#26364B] bg-[#0E1726]/60 text-[#AAB9CC]">
                   <tr>
-                    <th className="py-2.5 px-4 font-medium">Publisher</th>
-                    <th className="py-2.5 px-3 font-medium">Category</th>
-                    <th className="py-2.5 px-3 font-medium">Feed Status</th>
-                    <th className="py-2.5 px-3 font-medium">Last Check</th>
-                    <th className="py-2.5 px-4 font-medium">Feed URL / Notes</th>
+                    <th className="py-3 px-4 font-medium">Publisher</th>
+                    <th className="py-3 px-3 font-medium">Category</th>
+                    <th className="py-3 px-3 font-medium">Status</th>
+                    <th className="py-3 px-3 font-medium">Last Checked</th>
+                    <th className="py-3 px-4 font-medium">Coverage Notes</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#26364B]">
@@ -259,37 +235,26 @@ export function NewsIntelligencePage({
                     const health = bundle.metadata.source_health?.[feed.id];
                     return (
                       <tr key={feed.id}>
-                        <td className="py-3 px-4 font-medium text-[#F3F6FA]">{feed.name}</td>
-                        <td className="py-3 px-3 text-[#9AAABD] capitalize">
+                        <td className="py-3 px-4 font-semibold text-[#F3F6FA]">{feed.name}</td>
+                        <td className="py-3 px-3 text-[#AAB9CC] capitalize">
                           {feed.category.replace('_', ' ')}
                         </td>
-                        <td className="py-3 px-3 font-mono">
+                        <td className="py-3 px-3 font-medium">
                           {!feed.enabled ? (
-                            <span className="text-[#9AAABD]">GDELT only</span>
+                            <span className="text-[#AAB9CC]">Indirect coverage</span>
                           ) : !health ? (
-                            <span className="text-[#F5C451]">Pending run</span>
+                            <span className="text-[#F5C451]">Scheduled</span>
                           ) : health.status === 'ok' ? (
-                            <span className="text-[#36C99A]">OK ({health.items_fetched})</span>
+                            <span className="text-[#36C99A]">Active</span>
                           ) : (
-                            <span className="text-[#FF4D5A]">Error</span>
+                            <span className="text-[#FF4D5A]">Temporarily unavailable</span>
                           )}
                         </td>
-                        <td className="py-3 px-3 font-mono text-[#9AAABD] tabular-nums">
+                        <td className="py-3 px-3 text-[#AAB9CC] tabular-nums">
                           {health ? formatDateTimeUtc(health.last_checked_at) : '—'}
                         </td>
-                        <td className="py-3 px-4 text-[#9AAABD] max-w-[320px]">
-                          {feed.url ? (
-                            <a
-                              href={feed.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="font-mono text-[11px] text-[#36A3FF] hover:underline break-all"
-                            >
-                              {feed.url}
-                            </a>
-                          ) : (
-                            <span className="text-[11px]">{feed.notes}</span>
-                          )}
+                        <td className="py-3 px-4 text-[#AAB9CC] max-w-[340px]">
+                          {feed.notes}
                         </td>
                       </tr>
                     );

@@ -13,17 +13,29 @@ interface GlobalThreatMapProps {
   countriesRef: CountriesDataset;
   heightClass?: string;
   showControls?: boolean;
+  externalMode?: 'markers' | 'clusters' | 'heatmap';
+  externalDays?: number | 'all';
+  namedOnly?: boolean;
+  financialOnly?: boolean;
+  activeFilterLabel?: string | null;
+  onClearExternalFilter?: () => void;
   onSelectCountry: (country: CountrySummary) => void;
   onSelectIncident: (incident: IncidentRecord) => void;
 }
 
-const DARK_TILE_URL = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
+const KEYLESS_OSM_TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
 export function GlobalThreatMap({
   incidents,
   countriesRef,
-  heightClass = 'h-[460px]',
+  heightClass = 'h-[520px]',
   showControls = true,
+  externalMode,
+  externalDays,
+  namedOnly = false,
+  financialOnly = false,
+  activeFilterLabel = null,
+  onClearExternalFilter,
   onSelectCountry,
   onSelectIncident,
 }: GlobalThreatMapProps) {
@@ -36,6 +48,14 @@ export function GlobalThreatMap({
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [viewMode, setViewMode] = useState<'markers' | 'clusters' | 'heatmap'>('clusters');
 
+  useEffect(() => {
+    if (externalMode) setViewMode(externalMode);
+  }, [externalMode]);
+
+  useEffect(() => {
+    if (externalDays !== undefined) setDaysFilter(externalDays);
+  }, [externalDays]);
+
   const availableIndustries = useMemo(
     () => Array.from(new Set(incidents.map((i) => i.industry))).sort(),
     [incidents],
@@ -45,8 +65,19 @@ export function GlobalThreatMap({
     let list = filterByDays(incidents, daysFilter);
     if (industryFilter !== 'all') list = list.filter((i) => i.industry === industryFilter);
     if (categoryFilter !== 'all') list = list.filter((i) => i.attack_category === categoryFilter);
+    if (namedOnly) {
+      list = list.filter((i) => i.company_name && i.company_name !== 'Undisclosed Organisation');
+    }
+    if (financialOnly) {
+      list = list.filter(
+        (i) =>
+          i.financial_loss_usd !== null &&
+          (i.financial_loss_classification === 'confirmed_direct_loss' ||
+            i.financial_loss_classification === 'estimated_loss'),
+      );
+    }
     return list;
-  }, [incidents, daysFilter, industryFilter, categoryFilter]);
+  }, [incidents, daysFilter, industryFilter, categoryFilter, namedOnly, financialOnly]);
 
   const countrySummaries = useMemo(
     () => computeCountrySummaries(filteredIncidents, countriesRef),
@@ -67,10 +98,10 @@ export function GlobalThreatMap({
       attributionControl: true,
     });
 
-    L.tileLayer(DARK_TILE_URL, {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
-      subdomains: 'abcd',
-      maxZoom: 18,
+    L.tileLayer(KEYLESS_OSM_TILE_URL, {
+      attribution: '&copy; OpenStreetMap contributors',
+      maxZoom: 19,
+      className: 'cw-dark-tiles',
     }).addTo(map);
 
     const group = L.layerGroup().addTo(map);
@@ -189,6 +220,20 @@ export function GlobalThreatMap({
       {showControls && (
         <div className="px-4 py-3 border-b border-[#26364B] bg-[#0E1726] flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
+            {activeFilterLabel && onClearExternalFilter && (
+              <button
+                type="button"
+                onClick={() => {
+                  setDaysFilter('all');
+                  setIndustryFilter('all');
+                  setCategoryFilter('all');
+                  onClearExternalFilter();
+                }}
+                className="px-2.5 py-1.5 text-xs font-semibold rounded bg-[#19283C] border border-[#36A3FF]/70 text-[#36A3FF] hover:bg-[#36A3FF] hover:text-[#080D18] transition-colors whitespace-nowrap"
+              >
+                {activeFilterLabel} ×
+              </button>
+            )}
             <select
               aria-label="Filter map by time range"
               value={String(daysFilter)}
@@ -196,6 +241,7 @@ export function GlobalThreatMap({
               className="bg-[#121E30] border border-[#26364B] rounded px-2.5 py-1.5 text-xs text-[#F3F6FA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF]"
             >
               <option value="all">All Time</option>
+              <option value="1">Last 24 Hours</option>
               <option value="7">Last 7 Days</option>
               <option value="30">Last 30 Days</option>
               <option value="90">Last 90 Days</option>

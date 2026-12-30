@@ -177,7 +177,7 @@ export function RiskRadarPage({
       {qualified.length === 0 ? (
         <EmptyDatasetState
           title="Risk radar trends await historical incident collection"
-          description="As GitHub Actions collects and retains verified incidents over time, this radar will compute transparent directional indicators across industries, countries, and emerging AI attack techniques."
+          description="As verified incidents accumulate over time, this radar computes transparent directional indicators across industries, countries, and emerging AI attack techniques."
           onNavigate={onNavigate}
           onRefresh={onRefresh}
         />

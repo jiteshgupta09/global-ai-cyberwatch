@@ -114,10 +114,10 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
 } {
   if (!metadata || !metadata.last_successful_ingestion) {
     return {
-      label: 'AWAITING INGESTION',
-      colorClass: 'text-[#9AAABD]',
-      dotClass: 'bg-[#9AAABD]',
-      detail: 'Pipeline ready — awaiting first scheduled GitHub Actions run.',
+      label: 'AWAITING UPDATE',
+      colorClass: 'text-[#AAB9CC]',
+      dotClass: 'bg-[#AAB9CC]',
+      detail: 'Monitoring ready — awaiting the first scheduled update.',
     };
   }
 
@@ -127,7 +127,7 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
       label: 'STALE',
       colorClass: 'text-[#FF4D5A]',
       dotClass: 'bg-[#FF4D5A]',
-      detail: 'Last ingestion timestamp could not be parsed.',
+      detail: 'Last update timestamp could not be read.',
     };
   }
 
@@ -139,7 +139,7 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
       label: 'STALE',
       colorClass: 'text-[#FF4D5A]',
       dotClass: 'bg-[#FF4D5A]',
-      detail: `Last successful ingestion was ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
+      detail: `Last successful update was ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
     };
   }
 
@@ -148,7 +148,7 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
       label: 'DELAYED',
       colorClass: 'text-[#F5C451]',
       dotClass: 'bg-[#F5C451]',
-      detail: `Expected every ${interval}m; last completed ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
+      detail: `Last completed ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
     };
   }
 
@@ -156,7 +156,7 @@ export function computeFreshnessStatus(metadata: MetadataDataset | null | undefi
     label: 'LIVE',
     colorClass: 'text-[#36C99A]',
     dotClass: 'bg-[#36C99A]',
-    detail: `Automated ingestion operational · updated ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
+    detail: `Updated ${formatRelativeTime(metadata.last_successful_ingestion)}.`,
   };
 }
 

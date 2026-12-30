@@ -3,20 +3,18 @@ import {computeFreshnessStatus, formatDateTimeUtc} from '../utils/formatters';
 
 interface DataFreshnessBannerProps {
   metadata: MetadataDataset;
-  enabledRssCount: number;
-  gdeltQueryCount: number;
+  monitoredSourceCount: number;
 }
 
 export function DataFreshnessBanner({
   metadata,
-  enabledRssCount,
-  gdeltQueryCount,
+  monitoredSourceCount,
 }: DataFreshnessBannerProps) {
   const status = computeFreshnessStatus(metadata);
 
   return (
-    <div className="bg-[#0E1726] border border-[#26364B] rounded px-4 py-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
-      <div className="flex items-center gap-2 font-mono font-medium">
+    <div className="bg-[#0E1726] border border-[#26364B] rounded px-4 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[12.5px]">
+      <div className="flex items-center gap-2 font-semibold">
         <span className={`inline-block h-2 w-2 rounded-full ${status.dotClass}`} aria-hidden="true" />
         <span className={status.colorClass}>{status.label}</span>
       </div>
@@ -25,10 +23,10 @@ export function DataFreshnessBanner({
         |
       </span>
 
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[#9AAABD] tabular-nums">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[#AAB9CC] tabular-nums">
         <span>
-          Last ingestion:{' '}
-          <strong className="font-mono font-medium text-[#F3F6FA]">
+          Last updated:{' '}
+          <strong className="font-semibold text-[#F3F6FA]">
             {formatDateTimeUtc(metadata.last_successful_ingestion)}
           </strong>
         </span>
@@ -36,17 +34,8 @@ export function DataFreshnessBanner({
           ·
         </span>
         <span>
-          Last publication:{' '}
-          <strong className="font-mono font-medium text-[#F3F6FA]">
-            {formatDateTimeUtc(metadata.last_successful_publication)}
-          </strong>
-        </span>
-        <span aria-hidden="true" className="text-[#26364B]">
-          ·
-        </span>
-        <span>
-          New in latest run:{' '}
-          <strong className="font-mono font-medium text-[#F3F6FA]">
+          New in latest check:{' '}
+          <strong className="font-semibold text-[#F3F6FA]">
             {metadata.new_incidents_last_run}
           </strong>
         </span>
@@ -54,10 +43,8 @@ export function DataFreshnessBanner({
           ·
         </span>
         <span>
-          Configured sources:{' '}
-          <strong className="font-mono font-medium text-[#F3F6FA]">
-            {gdeltQueryCount} GDELT queries, {enabledRssCount} RSS feeds
-          </strong>
+          Active news sources:{' '}
+          <strong className="font-semibold text-[#F3F6FA]">{monitoredSourceCount}</strong>
         </span>
       </div>
     </div>
