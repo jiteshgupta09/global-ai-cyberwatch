@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "pipeline_status": "awaiting_first_run",
-  "last_successful_ingestion": null,
-  "last_successful_publication": null,
-  "last_run_at": null,
-  "last_run_status": "never_run",
+  "pipeline_status": "operational",
+  "last_successful_ingestion": "2026-12-30T04:37:39Z",
+  "last_successful_publication": "2026-12-30T04:37:39Z",
+  "last_run_at": "2026-12-30T04:37:39Z",
+  "last_run_status": "partial",
   "new_incidents_last_run": 0,
-  "new_watchlist_last_run": 0,
-  "articles_scanned_last_run": 0,
-  "duplicates_skipped_last_run": 0,
-  "sources_checked": 0,
-  "sources_succeeded": 0,
-  "sources_failed": 0,
-  "gdelt_status": "not_run",
-  "rss_status": "not_run",
+  "new_watchlist_last_run": 12,
+  "articles_scanned_last_run": 328,
+  "duplicates_skipped_last_run": 1,
+  "sources_checked": 18,
+  "sources_succeeded": 14,
+  "sources_failed": 4,
+  "gdelt_status": "partial",
+  "rss_status": "partial",
   "expected_interval_minutes": 15,
   "exchange_rate_date": "2026-12-29",
   "exchange_rates_note": "Reference static FX rates used by the offline deterministic ingestion script when normalizing non-USD amounts. Original currency and amount are always preserved alongside any USD conversion.",
@@ -31,6 +31,117 @@
     "KRW": 0.00072,
     "CNY": 0.138
   },
-  "source_health": {},
-  "recent_runs": []
+  "source_health": {
+    "cisa_all": {
+      "name": "CISA Cybersecurity Advisories",
+      "status": "ok",
+      "items_fetched": 30,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "cisa_alerts": {
+      "name": "CISA Alerts",
+      "status": "ok",
+      "items_fetched": 30,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "fbi_ic3_csa": {
+      "name": "FBI IC3 Industry Alerts",
+      "status": "ok",
+      "items_fetched": 5,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "fbi_ic3_psa": {
+      "name": "FBI IC3 Public Service Announcements",
+      "status": "ok",
+      "items_fetched": 5,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "enisa_news": {
+      "name": "ENISA News Wires",
+      "status": "error",
+      "items_fetched": 0,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "bleepingcomputer": {
+      "name": "BleepingComputer",
+      "status": "ok",
+      "items_fetched": 15,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "thehackernews": {
+      "name": "The Hacker News",
+      "status": "ok",
+      "items_fetched": 40,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "securityweek": {
+      "name": "SecurityWeek",
+      "status": "ok",
+      "items_fetched": 10,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "darkreading": {
+      "name": "Dark Reading",
+      "status": "ok",
+      "items_fetched": 40,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "cyberscoop": {
+      "name": "CyberScoop",
+      "status": "ok",
+      "items_fetched": 10,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "krebsonsecurity": {
+      "name": "KrebsOnSecurity",
+      "status": "ok",
+      "items_fetched": 10,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "bbc_tech": {
+      "name": "BBC News Technology",
+      "status": "ok",
+      "items_fetched": 21,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "guardian_tech": {
+      "name": "The Guardian Technology",
+      "status": "ok",
+      "items_fetched": 32,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    },
+    "cnbc_tech": {
+      "name": "CNBC Technology",
+      "status": "ok",
+      "items_fetched": 30,
+      "last_checked_at": "2026-12-30T04:41:58Z",
+      "error": null
+    }
+  },
+  "recent_runs": [
+    {
+      "timestamp": "2026-12-30T04:37:39Z",
+      "status": "partial",
+      "articles_scanned": 328,
+      "new_incidents": 0,
+      "new_watchlist": 12,
+      "duplicates_skipped": 1,
+      "sources_succeeded": 14,
+      "sources_failed": 4,
+      "dataset_changed": true
+    }
+  ]
 }
