@@ -4,7 +4,7 @@
 
 Global AI CyberWatch is an open-architecture, zero-database, zero-API-key cyber threat intelligence platform that monitors **major AI-related cyberattacks**, affected organizations, industry exposure, and publicly reported financial losses.
 
-## Architecture (Free-Tier First)
+## Architecture
 
 1. **Discovery**: Keyless **GDELT DOC 2.0 API** + verified public RSS feeds configured in `/data/sources.json`.
 2. **Automation**: Scheduled **GitHub Actions** workflow (`/.github/workflows/news-ingestion.yml`) running every 15 minutes.
