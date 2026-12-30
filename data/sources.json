@@ -9,7 +9,7 @@
     "format": "json",
     "default_timespan": "24h",
     "max_records_per_query": 50,
-    "min_request_interval_seconds": 5.5,
+    "min_request_interval_seconds": 6.5,
     "queries": [
       {
         "id": "gdelt_ai_cyberattack",

@@ -61,11 +61,22 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
                     return {"articles": []}
                 if body.startswith("<"):
                     raise ValueError(f"GDELT returned HTML/XML instead of JSON: {body[:120]}")
+                lower_body = body.lower()
+                if "please limit requests" in lower_body or "one every 5 seconds" in lower_body:
+                    wait_seconds = 6.5 * attempt
+                    last_error = ValueError(f"GDELT rate limit banner received: {body[:140]}")
+                    print(
+                        f"[GDELT] Plain-text rate limit notice (attempt {attempt}/{max_retries}). "
+                        f"Waiting {wait_seconds:.1f}s...",
+                        file=sys.stderr,
+                    )
+                    time.sleep(wait_seconds)
+                    continue
                 return json.loads(body)
         except urllib.error.HTTPError as exc:
             last_error = exc
             if exc.code == 429:
-                wait_seconds = 6.0 * attempt
+                wait_seconds = 6.5 * attempt
                 print(
                     f"[GDELT] HTTP 429 rate limit hit (attempt {attempt}/{max_retries}). "
                     f"Waiting {wait_seconds:.1f}s...",
@@ -74,7 +85,7 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
                 time.sleep(wait_seconds)
                 continue
             if 500 <= exc.code < 600:
-                wait_seconds = 3.0 * attempt
+                wait_seconds = 3.5 * attempt
                 print(
                     f"[GDELT] Server error {exc.code} (attempt {attempt}/{max_retries}). "
                     f"Waiting {wait_seconds:.1f}s...",
@@ -85,7 +96,7 @@ def _http_get_json(url: str, timeout: int = 25, max_retries: int = 3) -> dict[st
             raise
         except Exception as exc:  # noqa: BLE001
             last_error = exc
-            wait_seconds = 2.5 * attempt
+            wait_seconds = 6.5 * attempt
             print(
                 f"[GDELT] Request error on attempt {attempt}/{max_retries}: {exc}. "
                 f"Retrying in {wait_seconds:.1f}s...",
