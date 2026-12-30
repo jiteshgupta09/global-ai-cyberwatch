@@ -17,7 +17,7 @@ import {computeFreshnessStatus} from './utils/formatters';
 
 export default function App() {
   const {data, loading, refreshing, error, refresh} = useCyberWatchData();
-  const [activePage, setActivePage] = useState<PageId>('overview');
+  const [activePage, setActivePage] = useState<PageId>('map');
   const [selectedIncident, setSelectedIncident] = useState<IncidentRecord | null>(null);
   const [selectedCountry, setSelectedCountry] = useState<CountrySummary | null>(null);
 

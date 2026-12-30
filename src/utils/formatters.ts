@@ -90,6 +90,22 @@ export function formatDateTimeUtc(iso: string | null | undefined): string {
   return `${d.toISOString().slice(0, 16).replace('T', ' ')} UTC`;
 }
 
+export function formatDateTimeIst(iso: string | null | undefined): string {
+  if (!iso) return 'Not yet recorded';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  const formatted = new Intl.DateTimeFormat('en-IN', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: true,
+    timeZone: 'Asia/Kolkata',
+  }).format(d);
+  return `${formatted.replace(/\bam\b/i, 'AM').replace(/\bpm\b/i, 'PM')} IST`;
+}
+
 export function formatRelativeTime(iso: string | null | undefined): string {
   if (!iso) return 'Never';
   const d = new Date(iso);

@@ -12,8 +12,8 @@ interface TopBarProps {
 }
 
 const NAV_ITEMS: Array<{id: PageId; label: string}> = [
-  {id: 'overview', label: 'Overview'},
   {id: 'map', label: 'Global Map'},
+  {id: 'overview', label: 'Overview'},
   {id: 'industries', label: 'Industries'},
   {id: 'victims', label: 'Victims'},
   {id: 'financial', label: 'Financials'},
@@ -43,7 +43,7 @@ export function TopBar({
         {/* Brand */}
         <button
           type="button"
-          onClick={() => handleNav('overview')}
+          onClick={() => handleNav('map')}
           className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF] rounded"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded bg-[#121E30] border border-[#26364B] text-[#36A3FF] shrink-0">

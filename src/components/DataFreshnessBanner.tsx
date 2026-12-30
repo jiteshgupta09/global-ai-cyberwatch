@@ -1,5 +1,5 @@
 import type {MetadataDataset} from '../types/intelligence';
-import {computeFreshnessStatus, formatDateTimeUtc} from '../utils/formatters';
+import {computeFreshnessStatus, formatDateTimeIst} from '../utils/formatters';
 
 interface DataFreshnessBannerProps {
   metadata: MetadataDataset;
@@ -27,7 +27,7 @@ export function DataFreshnessBanner({
         <span>
           Last updated:{' '}
           <strong className="font-semibold text-[#F3F6FA]">
-            {formatDateTimeUtc(metadata.last_successful_ingestion)}
+            {formatDateTimeIst(metadata.last_successful_ingestion)}
           </strong>
         </span>
         <span aria-hidden="true" className="text-[#26364B]">
