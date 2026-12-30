@@ -1,8 +1,98 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-30T12:09:09Z",
+  "updated_at": "2026-12-30T19:32:55Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-C544DC7DF605",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Despite severe hypothetical shocks, the RBI's assessment finds the banking system broadly resilient: overall capital stays above minimums, even as six banks may breach requirements under extreme credit stress. Prolonged conflict could lift bad loans to 3.8% by March 2028. Large-borrower defaults and sector shocks had modest systemwide impact, while interest-rate exposure remains a concern, with held-to-maturity losse",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T15:50:33Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Security breach reported; Reported financial loss",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Economic Times Banking",
+        "headline": "Indian banks can withstand prolonged wars and economic shocks, but six lenders face capital risk in extreme stress: RBI",
+        "published_at": "2026-12-30T15:50:33Z",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-can-withstand-prolonged-wars-and-economic-shocks-but-six-lenders-face-capital-risk-in-extreme-stress-rbi/articleshow/137175943.cms",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:economic_times_banking"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-can-withstand-prolonged-wars-and-economic-shocks-but-six-lenders-face-capital-risk-in-extreme-stress-rbi/articleshow/137175943.cms"
+      ],
+      "source_publication_names": [
+        "The Economic Times Banking"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-50295ACC7A0F",
+      "company_name": "Apache Software Foundation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+      "ai_involvement_status": "Confirmed",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T13:58:29Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Material security breach disclosed; Security breach reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "high",
+      "primary_source": {
+        "publisher": "BleepingComputer",
+        "headline": "Apache Software Foundation discloses breach, resets credentials",
+        "published_at": "2026-12-30T13:58:29Z",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "source_type": "news_publication",
+        "establishes": "Material security breach disclosed; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:bleepingcomputer"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+      ],
+      "source_publication_names": [
+        "BleepingComputer"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
     {
       "incident_id": "INC-0EDC1DF6C3DE",
       "company_name": "Bank of India",
@@ -59,17 +149,29 @@
           "establishes": "Financial institution compromise; Active cyberattack reported",
           "is_verified_link": true,
           "discovery_channel": "rss:gnews_india_bank_cyber"
+        },
+        {
+          "publisher": "The Indian Express",
+          "headline": "Bank of India suspends digital banking services amid persistent cyberattack attempts",
+          "published_at": "2026-12-24T16:11:14Z",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_india_bank_cyber"
         }
       ],
       "original_article_urls": [
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
         "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMQWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5"
       ],
       "source_publication_names": [
         "NDTV",
         "BusinessLine",
-        "Firstpost"
+        "Firstpost",
+        "The Indian Express"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
@@ -204,6 +306,16 @@
           "establishes": "Proprietary AI model code targeted; Security breach reported",
           "is_verified_link": true,
           "discovery_channel": "rss:gnews_ai_cyber_global"
+        },
+        {
+          "publisher": "Mint Technology",
+          "headline": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?",
+          "published_at": "2026-12-30T14:10:41Z",
+          "url": "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
+          "source_type": "news_publication",
+          "establishes": "Confirmed theft or exfiltration reported; Proprietary AI model code exfiltration",
+          "is_verified_link": true,
+          "discovery_channel": "rss:livemint_tech"
         }
       ],
       "original_article_urls": [
@@ -212,13 +324,15 @@
         "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
         "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
         "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+        "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html"
       ],
       "source_publication_names": [
         "BBC News Technology",
         "CNBC Technology",
         "BleepingComputer",
-        "The Hacker News"
+        "The Hacker News",
+        "Mint Technology"
       ],
       "last_verified_at": "2026-12-30T05:21:41Z"
     },
@@ -745,6 +859,281 @@
   ],
   "watchlist": [
     {
+      "incident_id": "INC-08309627B0E7",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: How a  catastrophic  AI cyberattack on the City might unfold",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T16:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "cityam.com",
+        "headline": "How a  catastrophic  AI cyberattack on the City might unfold",
+        "published_at": "2026-12-30T16:00:00Z",
+        "url": "https://www.cityam.com/how-a-catastrophic-ai-cyberattack-on-the-city-might-unfold/",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.cityam.com/how-a-catastrophic-ai-cyberattack-on-the-city-might-unfold/"
+      ],
+      "source_publication_names": [
+        "cityam.com"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-B137B2811539",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: Around 70 % of surveyed banks , NBFCs detect AI - enabled cyberattack attempts : RBI report",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T14:30:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "cambodiantimes.com",
+        "headline": "Around 70 % of surveyed banks , NBFCs detect AI - enabled cyberattack attempts : RBI report",
+        "published_at": "2026-12-30T14:30:00Z",
+        "url": "http://www.cambodiantimes.com/news/279533596/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "indiagazette.com",
+          "headline": "Around 70 % of surveyed banks , NBFCs detect AI - enabled cyberattack attempts : RBI report",
+          "published_at": "2026-12-30T13:45:00Z",
+          "url": "http://www.indiagazette.com/news/279533596/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "news.webindia123.com",
+          "headline": "Around 70 % of surveyed banks , NBFCs detect AI - enabled cyberattack attempts : RBI report",
+          "published_at": "2026-12-30T12:45:00Z",
+          "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538600.html",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        }
+      ],
+      "original_article_urls": [
+        "http://www.cambodiantimes.com/news/279533596/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report",
+        "http://www.indiagazette.com/news/279533596/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report",
+        "https://news.webindia123.com/news/Articles/Business/20261230/4538600.html"
+      ],
+      "source_publication_names": [
+        "cambodiantimes.com",
+        "indiagazette.com",
+        "news.webindia123.com"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-D9724B07903C",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "China",
+      "country_code": "CN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Deepfake Voice & Video Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported deepfake voice & video fraud incident: China trains forensic investigators to fight deepfake fraud with AI",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
+      "severity": "low",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T14:15:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "beijingbulletin.com",
+        "headline": "China trains forensic investigators to fight deepfake fraud with AI",
+        "published_at": "2026-12-30T14:15:00Z",
+        "url": "http://www.beijingbulletin.com/news/279533119/china-trains-forensic-investigators-to-fight-deepfake-fraud-with-ai",
+        "source_type": "news_publication",
+        "establishes": "Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "en.people.cn",
+          "headline": "China trains forensic investigators to fight deepfake fraud with AI",
+          "published_at": "2026-12-30T11:00:00Z",
+          "url": "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
+          "source_type": "news_publication",
+          "establishes": "Financial fraud reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "english.news.cn",
+          "headline": "China Focus : China trains forensic investigators to fight deepfake fraud with AI - Xinhua",
+          "published_at": "2026-12-30T08:45:00Z",
+          "url": "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html",
+          "source_type": "news_publication",
+          "establishes": "Financial fraud reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        }
+      ],
+      "original_article_urls": [
+        "http://www.beijingbulletin.com/news/279533119/china-trains-forensic-investigators-to-fight-deepfake-fraud-with-ai",
+        "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
+        "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html"
+      ],
+      "source_publication_names": [
+        "beijingbulletin.com",
+        "en.people.cn",
+        "english.news.cn"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-2B4E47592CD8",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: India asks banks to  simulate cyberattack as AI - powered threats mount",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T11:45:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "geo.tv",
+        "headline": "India asks banks to  simulate cyberattack as AI - powered threats mount",
+        "published_at": "2026-12-30T11:45:00Z",
+        "url": "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount"
+      ],
+      "source_publication_names": [
+        "geo.tv"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-57FDCFD3FBA4",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "AI-Enabled Financial Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported ai-enabled financial fraud incident: Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'ai fraud' (AI-enabled attack technique)",
+      "severity": "medium",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T02:45:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Major operational outage; Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "ibtimes.co.uk",
+        "headline": "Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
+        "published_at": "2026-12-30T02:45:00Z",
+        "url": "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771",
+        "source_type": "news_publication",
+        "establishes": "Major operational outage; Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771"
+      ],
+      "source_publication_names": [
+        "ibtimes.co.uk"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
       "incident_id": "INC-D9BBE7BF4759",
       "company_name": "Google",
       "company_website": null,
@@ -893,6 +1282,327 @@
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
+      "incident_id": "INC-FA2D855A649F",
+      "company_name": "Vodafone",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Telecommunications",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported cyber intrusion / breach incident: UK company Vodafone says digital business hit by a cyberattack",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-29",
+      "publication_date": "2026-12-29T01:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "bostonherald.com",
+        "headline": "UK company Vodafone says digital business hit by a cyberattack",
+        "published_at": "2026-12-29T01:00:00Z",
+        "url": "https://www.bostonherald.com/2026/12/28/uk-vodafone-cyberattack/",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "nydailynews.com",
+          "headline": "UK company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-28T18:00:00Z",
+          "url": "https://www.nydailynews.com/2026/12/28/uk-vodafone-cyberattack/",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "greeleytribune.com",
+          "headline": "UK company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-28T17:00:00Z",
+          "url": "https://www.greeleytribune.com/2026/12/28/uk-vodafone-cyberattack/",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "toronto.citynews.ca",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-28T07:00:00Z",
+          "url": "https://toronto.citynews.ca/2026/12/27/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "manilatimes.net",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-28T06:15:00Z",
+          "url": "https://www.manilatimes.net/2026/12/28/world/americas-emea/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/2497991",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "niagarafallsreview.ca",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T21:15:00Z",
+          "url": "https://www.niagarafallsreview.ca/business/uk-s-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_44335b7c-38e0-592c-8640-3c31bc16d429.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "therecord.com",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T19:00:00Z",
+          "url": "https://www.therecord.com/business/uk-s-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_9f2e1905-ccab-5c8a-ab41-a2b85697c17f.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "wpbf.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T19:00:00Z",
+          "url": "https://www.wpbf.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "kcra.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T19:00:00Z",
+          "url": "https://www.kcra.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "koat.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:45:00Z",
+          "url": "https://www.koat.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "ketv.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:45:00Z",
+          "url": "https://www.ketv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "koco.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:30:00Z",
+          "url": "https://www.koco.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "dailyadvance.com",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:30:00Z",
+          "url": "http://www.dailyadvance.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_d16a9a59-092e-53cf-885e-59bb1914bd67.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "wbaltv.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:15:00Z",
+          "url": "https://www.wbaltv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "mymotherlode.com",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T18:15:00Z",
+          "url": "https://mymotherlode.com/news/national/11416877/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "wlwt.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:45:00Z",
+          "url": "https://www.wlwt.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "wmtw.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:45:00Z",
+          "url": "https://www.wmtw.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "breitbart.com",
+          "headline": "Britain Biggest Cellphone Company Vodafone Hit by Cyberattack",
+          "published_at": "2026-12-27T17:45:00Z",
+          "url": "https://www.breitbart.com/europe/2026/12/27/britains-biggest-cellphone-company-vodafone-hit-by-cyberattack/",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "leadertelegram.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:30:00Z",
+          "url": "http://www.leadertelegram.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_f6047baa-661e-5051-bc5a-0829c3bf2b44.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "gazettextra.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:30:00Z",
+          "url": "http://www.gazettextra.com/news/nation_world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_544489d1-06a0-5b72-a265-6f24338a19c2.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "goskagit.com",
+          "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:15:00Z",
+          "url": "http://www.goskagit.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "4029tv.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T17:00:00Z",
+          "url": "https://www.4029tv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "goskagit.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T16:00:00Z",
+          "url": "http://www.goskagit.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        },
+        {
+          "publisher": "wral.com",
+          "headline": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+          "published_at": "2026-12-27T15:45:00Z",
+          "url": "https://www.wral.com/news/ap/cc2fa-uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        }
+      ],
+      "original_article_urls": [
+        "https://www.bostonherald.com/2026/12/28/uk-vodafone-cyberattack/",
+        "https://www.nydailynews.com/2026/12/28/uk-vodafone-cyberattack/",
+        "https://www.greeleytribune.com/2026/12/28/uk-vodafone-cyberattack/",
+        "https://toronto.citynews.ca/2026/12/27/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+        "https://www.manilatimes.net/2026/12/28/world/americas-emea/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/2497991",
+        "https://www.niagarafallsreview.ca/business/uk-s-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_44335b7c-38e0-592c-8640-3c31bc16d429.html",
+        "https://www.therecord.com/business/uk-s-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_9f2e1905-ccab-5c8a-ab41-a2b85697c17f.html",
+        "https://www.wpbf.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.kcra.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.koat.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.ketv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.koco.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "http://www.dailyadvance.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_d16a9a59-092e-53cf-885e-59bb1914bd67.html",
+        "https://www.wbaltv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://mymotherlode.com/news/national/11416877/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack.html",
+        "https://www.wlwt.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.wmtw.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "https://www.breitbart.com/europe/2026/12/27/britains-biggest-cellphone-company-vodafone-hit-by-cyberattack/",
+        "http://www.leadertelegram.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_f6047baa-661e-5051-bc5a-0829c3bf2b44.html",
+        "http://www.gazettextra.com/news/nation_world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_544489d1-06a0-5b72-a265-6f24338a19c2.html",
+        "http://www.goskagit.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+        "https://www.4029tv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+        "http://www.goskagit.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+        "https://www.wral.com/news/ap/cc2fa-uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+      ],
+      "source_publication_names": [
+        "bostonherald.com",
+        "nydailynews.com",
+        "greeleytribune.com",
+        "toronto.citynews.ca",
+        "manilatimes.net",
+        "niagarafallsreview.ca",
+        "therecord.com",
+        "wpbf.com",
+        "kcra.com",
+        "koat.com",
+        "ketv.com",
+        "koco.com",
+        "dailyadvance.com",
+        "wbaltv.com",
+        "mymotherlode.com",
+        "wlwt.com",
+        "wmtw.com",
+        "breitbart.com",
+        "leadertelegram.com",
+        "gazettextra.com",
+        "goskagit.com",
+        "4029tv.com",
+        "wral.com"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
       "incident_id": "INC-B3641E1CAD7E",
       "company_name": "Undisclosed Organisation",
       "company_website": null,
@@ -936,6 +1646,51 @@
         "Healthcare IT News"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-286EFEF3969B",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported data breach incident: Rogers TV and Internet customers affected by major data breach",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "high",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T16:15:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Security breach reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "techradar.com",
+        "headline": "Rogers TV and Internet customers affected by major data breach",
+        "published_at": "2026-12-28T16:15:00Z",
+        "url": "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach"
+      ],
+      "source_publication_names": [
+        "techradar.com"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
     },
     {
       "incident_id": "INC-8EE5E25D4DB5",
@@ -1071,6 +1826,51 @@
         "Bloomberg.com"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-20E8C921B9E0",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "Canada",
+      "country_code": "CA",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Government and Public Sector",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported cyber intrusion / breach incident: Canada ATMs face cash shortages after government cyberattack warning",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-24",
+      "publication_date": "2026-12-24T16:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Government / public-sector impact; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "bankingnews.gr",
+        "headline": "Canada ATMs face cash shortages after government cyberattack warning",
+        "published_at": "2026-12-24T16:00:00Z",
+        "url": "https://www.bankingnews.gr/diethni/articles/919089/canada-atms-face-cash-shortages-after-government-cyberattack-warning",
+        "source_type": "news_publication",
+        "establishes": "Government / public-sector impact; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bankingnews.gr/diethni/articles/919089/canada-atms-face-cash-shortages-after-government-cyberattack-warning"
+      ],
+      "source_publication_names": [
+        "bankingnews.gr"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
     },
     {
       "incident_id": "INC-9056B3D550CF",
@@ -1592,6 +2392,96 @@
         "Business Insurance"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-F2AE16614CE3",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Government and Public Sector",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-14",
+      "publication_date": "2026-12-14T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Federal agency impact; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "KCRA",
+        "headline": "NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say",
+        "published_at": "2026-12-14T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3hWVFgwR0t1UnZIdEpYbHVBSWx4N0xPaERpcUh5NGc2OW1RREZaZ1NPWG9hZ1hTNmRJNzhLNzY4dTZNbHpsR0Y0N1VBTjlSM1N5YWVEVWc3NW01MVQ0VXM5M2Y0cXRTVlVTOW9FS0lQY1RTU2U5ZVNneDZNczdqSExkel85RVA3M2lZ?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Federal agency impact; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3hWVFgwR0t1UnZIdEpYbHVBSWx4N0xPaERpcUh5NGc2OW1RREZaZ1NPWG9hZ1hTNmRJNzhLNzY4dTZNbHpsR0Y0N1VBTjlSM1N5YWVEVWc3NW01MVQ0VXM5M2Y0cXRTVlVTOW9FS0lQY1RTU2U5ZVNneDZNczdqSExkel85RVA3M2lZ?oc=5"
+      ],
+      "source_publication_names": [
+        "KCRA"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-380142497B89",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Government and Public Sector",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: NASA, federal agencies hit in AI-powered cyberattack campaign: report",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-14",
+      "publication_date": "2026-12-14T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Federal agency impact; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Fox Business",
+        "headline": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
+        "published_at": "2026-12-14T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmUyVGRhMVFwTG1TNS1SbFItVVE0YXRnc1Rib0RPNGJvUUVLYi1SeUVTVXBKUlVCX3hlY2ZVOGRnN2tXUWtiOFVmS2Zad2NoZGRnTlpiQXU0SFNUS0lwUkVGcFN4eVpRb0pIOXZjSnEwaUZjZllkVzU4U3BSN01wTFhMY0RyZFZQTTZWNWhzem5hbmtlOGJWQkNMWmNfbU1jWmF6Smp0SzFEUdIBrwFBVV95cUxObzYtZUg2Vlh4eWtwZ3R3U0lnVnptZGQ2anhocTQyUHFzbEtWeGdJazY5Vzc1ODhyMjV6MmJLbVBOcHZCQ210VlJmV3ZVZFJyOG01eGVkWjAzNWxCN2s1UWVDTkZlSFlWVC1FZnFpVkt3aDh0UkFUd0ZXd29VcmVPWmpwMEdzRjl0YmdkR3hNQWV2TWZpR3FUZEF5bDZFSGxROGlSb1dtOGtGQ1JSVkUw?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Federal agency impact; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmUyVGRhMVFwTG1TNS1SbFItVVE0YXRnc1Rib0RPNGJvUUVLYi1SeUVTVXBKUlVCX3hlY2ZVOGRnN2tXUWtiOFVmS2Zad2NoZGRnTlpiQXU0SFNUS0lwUkVGcFN4eVpRb0pIOXZjSnEwaUZjZllkVzU4U3BSN01wTFhMY0RyZFZQTTZWNWhzem5hbmtlOGJWQkNMWmNfbU1jWmF6Smp0SzFEUdIBrwFBVV95cUxObzYtZUg2Vlh4eWtwZ3R3U0lnVnptZGQ2anhocTQyUHFzbEtWeGdJazY5Vzc1ODhyMjV6MmJLbVBOcHZCQ210VlJmV3ZVZFJyOG01eGVkWjAzNWxCN2s1UWVDTkZlSFlWVC1FZnFpVkt3aDh0UkFUd0ZXd29VcmVPWmpwMEdzRjl0YmdkR3hNQWV2TWZpR3FUZEF5bDZFSGxROGlSb1dtOGtGQ1JSVkUw?oc=5"
+      ],
+      "source_publication_names": [
+        "Fox Business"
+      ],
+      "last_verified_at": "2026-12-30T19:36:41Z"
     },
     {
       "incident_id": "INC-4F59E8F4672B",
