@@ -1,4 +1,7 @@
-export type AttackCategory = 'AI-Enabled Attack' | 'Attack Targeting AI System';
+export type AttackCategory =
+  | 'AI-Enabled Attack'
+  | 'Attack Targeting AI System'
+  | 'General Cyberattack';
 
 export type AiInvolvementStatus = 'Confirmed' | 'Reported' | 'Suspected' | 'Unverified';
 

@@ -327,6 +327,12 @@ export function OverviewPage({
                       {qualified.filter((i) => i.attack_category === 'Attack Targeting AI System').length}
                     </span>
                   </p>
+                  <p>
+                    Cyberattacks (Non-AI / Unspecified):{' '}
+                    <span className="font-semibold text-[#F3F6FA]">
+                      {qualified.filter((i) => i.attack_category === 'General Cyberattack').length}
+                    </span>
+                  </p>
                 </div>
               </div>
             </section>

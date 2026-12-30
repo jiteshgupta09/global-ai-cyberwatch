@@ -202,7 +202,9 @@ export function severityHex(severity: Severity): string {
 }
 
 export function categoryHex(category: string): string {
-  return category === 'Attack Targeting AI System' ? '#FF9F43' : '#36A3FF';
+  if (category === 'Attack Targeting AI System') return '#FF9F43';
+  if (category === 'General Cyberattack') return '#A78BFA';
+  return '#36A3FF';
 }
 
 export function exportIncidentsCsv(incidents: IncidentRecord[], filename = 'global-ai-cyberwatch-incidents.csv'): void {

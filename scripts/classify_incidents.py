@@ -89,6 +89,40 @@ EXCLUSION_PATTERNS: list[str] = [
     "dos and donts",
     "do's and don'ts",
     "up for debate",
+    "stocks to watch",
+    "what should you do",
+    "know rbi's rules",
+    "rules on refunds",
+    "fraud rules",
+    "rule changes",
+    "compliance burden",
+    "denies cyber attack",
+    "denies cyberattack",
+    "explained |",
+    "explained:",
+    "model risk framework",
+    "kill switch",
+    "stop switch",
+    "doubles down",
+    "are your money",
+    "investors and traders",
+    "what changes for",
+    "issues guidelines",
+    "how india is preparing",
+    "raises questions about",
+    "put india inc on alert",
+    "some of the cyber incidents",
+    "battle cyber attacks",
+    "expose growing vulnerabilities",
+    "raising concerns over",
+    "how to make",
+    "why there may be no end",
+    "who runs the",
+    "lawmakers probe",
+    "indicted for",
+    "security maintenance",
+    "ties to intellexa",
+    "merchant app glitch",
 ]
 
 # Condition B: Material significance cues
@@ -211,6 +245,14 @@ KNOWN_COMPANY_HQ: list[tuple[str, str, str, str]] = [
     ("coinbase", "Coinbase", "United States", "US"),
     ("hugging face", "Hugging Face", "United States", "US"),
     ("deepseek", "DeepSeek", "China", "CN"),
+    ("red hat", "Red Hat", "United States", "US"),
+    ("citrix", "Citrix", "United States", "US"),
+    ("abbott", "Abbott", "United States", "US"),
+    ("eztaxreturn", "ezTaxReturn", "United States", "US"),
+    ("blackboard", "Blackboard", "United States", "US"),
+    ("samsung electronics", "Samsung Electronics", "South Korea", "KR"),
+    ("samsung", "Samsung", "South Korea", "KR"),
+    ("vodafone", "Vodafone", "United Kingdom", "GB"),
 ]
 
 CURRENCY_SYMBOLS = {
@@ -272,6 +314,21 @@ def _extract_attack_classification(text_lower: str) -> tuple[str | None, str | N
     if has_ai and has_cyber:
         matched_evidence.append("Article mentions AI alongside cyberattack terminology; requires manual confirmation")
         return "AI-Enabled Attack", "Unclassified AI-Related Cyber Incident", matched_evidence
+
+    # General cyberattack fallback (irrespective of AI / non-AI attribution)
+    if re.search(r"\bransomware\b", text_lower):
+        return "General Cyberattack", "Ransomware Attack", ["No explicit AI involvement cited in public reporting"]
+    if re.search(r"\b(ddos|malicious traffic|botnet)\b", text_lower):
+        return "General Cyberattack", "DDoS / Malicious Traffic", ["No explicit AI involvement cited in public reporting"]
+    if re.search(r"\b(bank|banking|lender|payment portal|upi|mahapay)\b", text_lower) and re.search(
+        r"\b(cyberattack|cyber[- ]attack|breach(?:ed)?|siphoned|shutdown|suspended online|suspended mobile|unauthorized transaction|hack(?:ed)?)\b",
+        text_lower,
+    ):
+        return "General Cyberattack", "Banking / Financial Cyberattack", ["No explicit AI involvement cited in public reporting"]
+    if re.search(r"\b(data breach|security breach|customer data.{0,20}exposed|data leak)\b", text_lower):
+        return "General Cyberattack", "Data Breach", ["No explicit AI involvement cited in public reporting"]
+    if re.search(r"\b(cyberattack|cyber[- ]attack|cyber intrusion|hacked|system compromise)\b", text_lower):
+        return "General Cyberattack", "Cyber Intrusion / Breach", ["No explicit AI involvement cited in public reporting"]
 
     return None, None, []
 
@@ -349,7 +406,7 @@ def _extract_financial(
     fx_date: str,
 ) -> dict[str, Any]:
     pattern = re.compile(
-        r"(US\$|HK\$|S\$|C\$|A\$|\$|€|£|₹|Rs\.?|USD|EUR|GBP|CAD|AUD|HKD|SGD|INR|CHF)\s*"
+        r"(US\$|HK\$|S\$|C\$|A\$|\$|€|£|₹|\b(?:Rs\.?|USD|EUR|GBP|CAD|AUD|HKD|SGD|INR|CHF))\s*"
         r"(\d{1,4}(?:[.,]\d{1,3})?)\s*"
         r"(billion|bn|million|m|crores?|cr|lakhs?|lacs?|thousand|k)?\b",
         re.IGNORECASE,
@@ -511,11 +568,25 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
         is_suspected_text = any(term in combined_lower for term in SUSPECTED_TERMS)
         is_confirmed_text = any(term in combined_lower for term in CONFIRMATION_TERMS)
         is_explicit_ai_subtype = attack_type != "Unclassified AI-Related Cyber Incident"
+        is_general_cyber = attack_category == "General Cyberattack"
 
         if is_suspected_text:
             ai_status = "Suspected"
             qualification_status = "watchlist_unverified"
             confidence_level = "low"
+        elif is_general_cyber:
+            if impact_score >= 22 and (source_type == "government_advisory" or (is_confirmed_text and credibility >= 84)):
+                ai_status = "Confirmed"
+                qualification_status = "qualified_major"
+                confidence_level = "high"
+            elif impact_score >= 22 and credibility >= 82:
+                ai_status = "Reported"
+                qualification_status = "qualified_major"
+                confidence_level = "medium"
+            else:
+                ai_status = "Unverified"
+                qualification_status = "watchlist_unverified"
+                confidence_level = "low"
         elif is_explicit_ai_subtype and (source_type == "government_advisory" or (is_confirmed_text and credibility >= 84)):
             ai_status = "Confirmed"
             qualification_status = "qualified_major"

@@ -1,8 +1,123 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-30T12:08:28Z",
+  "updated_at": "2026-12-30T12:09:09Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-0EDC1DF6C3DE",
+      "company_name": "Bank of India",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T08:15:23Z",
+      "financial_loss": 52200000.0,
+      "financial_currency": "INR",
+      "financial_loss_usd": 615960.0,
+      "financial_loss_classification": "estimated_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Multi-crore financial impact reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "NDTV",
+        "headline": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+        "published_at": "2026-12-30T08:15:23Z",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Multi-crore financial impact reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "BusinessLine",
+          "headline": "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
+          "published_at": "2026-12-25T01:55:09Z",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMQWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Internet banking platform impacted",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_india_bank_cyber"
+        },
+        {
+          "publisher": "Firstpost",
+          "headline": "Bank of India suspends online banking services amid repeated cyberattack attempts",
+          "published_at": "2026-12-24T16:13:34Z",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_india_bank_cyber"
+        }
+      ],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMQWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5"
+      ],
+      "source_publication_names": [
+        "NDTV",
+        "BusinessLine",
+        "Firstpost"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-19BBE53D8A4D",
+      "company_name": "ezTaxReturn",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Government and Public Sector",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T07:23:20Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Federal agency impact; Substantial corporate data breach; Multi-million scale impact reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "SecurityWeek",
+        "headline": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+        "published_at": "2026-12-30T07:23:20Z",
+        "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+        "source_type": "news_publication",
+        "establishes": "Federal agency impact; Substantial corporate data breach",
+        "is_verified_link": true,
+        "discovery_channel": "rss:securityweek"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+      ],
+      "source_publication_names": [
+        "SecurityWeek"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
     {
       "incident_id": "INC-D153F88E4844",
       "company_name": "Google",
@@ -108,6 +223,141 @@
       "last_verified_at": "2026-12-30T05:21:41Z"
     },
     {
+      "incident_id": "INC-78EBDE450D60",
+      "company_name": "Red Hat",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "high",
+      "incident_date": "2026-12-29",
+      "publication_date": "2026-12-29T12:28:42Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Material security breach disclosed; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "BleepingComputer",
+        "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+        "published_at": "2026-12-29T12:28:42Z",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source_type": "news_publication",
+        "establishes": "Material security breach disclosed; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:bleepingcomputer"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      ],
+      "source_publication_names": [
+        "BleepingComputer"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-9BA082ADEAD5",
+      "company_name": "Citrix",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-29",
+      "publication_date": "2026-12-29T10:50:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Unauthorized intrusion reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "SecurityWeek",
+        "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+        "published_at": "2026-12-29T10:50:00Z",
+        "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+        "source_type": "news_publication",
+        "establishes": "Unauthorized intrusion reported; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:securityweek"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      ],
+      "source_publication_names": [
+        "SecurityWeek"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-E792F87D90F2",
+      "company_name": "Blackboard",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+      "ai_involvement_status": "Confirmed",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T21:37:41Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Material security breach disclosed; Major operational outage; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "high",
+      "primary_source": {
+        "publisher": "BleepingComputer",
+        "headline": "Blackboard confirms security breach behind global LMS outage",
+        "published_at": "2026-12-28T21:37:41Z",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "source_type": "news_publication",
+        "establishes": "Material security breach disclosed; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:bleepingcomputer"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+      ],
+      "source_publication_names": [
+        "BleepingComputer"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
       "incident_id": "INC-F85541D55A59",
       "company_name": "Mistral AI",
       "company_website": null,
@@ -178,6 +428,141 @@
       "last_verified_at": "2026-12-30T05:21:41Z"
     },
     {
+      "incident_id": "INC-1F1F9CC7A561",
+      "company_name": "Maybank",
+      "company_website": null,
+      "country": "Singapore",
+      "country_code": "SG",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Maybank Singapore has reported a cyberattack in which hackers stole S$227,000 (approximately ₹1.62 crore) from 138 customer accounts. As many as 1,160 accounts are affected.",
+      "ai_involvement_status": "Confirmed",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T09:01:52Z",
+      "financial_loss": 16200000.0,
+      "financial_currency": "INR",
+      "financial_loss_usd": 191160.0,
+      "financial_loss_classification": "confirmed_direct_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Confirmed theft or exfiltration reported; Multi-crore financial impact reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "high",
+      "primary_source": {
+        "publisher": "Mint Technology",
+        "headline": "Maybank confirms cyberattack in Singapore, ₹1.62 crore stolen from customer accounts",
+        "published_at": "2026-12-28T09:01:52Z",
+        "url": "https://www.livemint.com/technology/maybank-confirms-cyberattack-in-singapore-rs-1-62-crore-stolen-from-customer-accounts-11798448070460.html",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Confirmed theft or exfiltration reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:livemint_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.livemint.com/technology/maybank-confirms-cyberattack-in-singapore-rs-1-62-crore-stolen-from-customer-accounts-11798448070460.html"
+      ],
+      "source_publication_names": [
+        "Mint Technology"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-E351B20EF6E0",
+      "company_name": "Samsung",
+      "company_website": null,
+      "country": "South Korea",
+      "country_code": "KR",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Samsung Electronics suffered a cyberattack through a third-party vendor, exposing 1,625 employee data records, including over 1,600 phone numbers and 145 names.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T04:21:37Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Security breach reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "Mint Technology",
+        "headline": "Samsung data breach: How hackers exploited vendor to access 1,600 employee phone numbers and 145 names",
+        "published_at": "2026-12-28T04:21:37Z",
+        "url": "https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:livemint_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html"
+      ],
+      "source_publication_names": [
+        "Mint Technology"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-2708C94EDE63",
+      "company_name": "Vodafone",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, sa",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-27",
+      "publication_date": "2026-12-27T15:18:24Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Multi-million scale impact reported; System compromise reported; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Guardian Technology",
+        "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "published_at": "2026-12-27T15:18:24Z",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "source_type": "news_publication",
+        "establishes": "Multi-million scale impact reported; System compromise reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:guardian_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+      ],
+      "source_publication_names": [
+        "The Guardian Technology"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
       "incident_id": "INC-595A1BBE35FF",
       "company_name": "Indian Bank",
       "company_website": null,
@@ -221,6 +606,96 @@
         "rajasthan.economictimes.indiatimes.com"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-D1D9857DF2BB",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: India cricket board says funds recovered after bank cyberattack",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-20",
+      "publication_date": "2026-12-20T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "Al Jazeera",
+        "headline": "India cricket board says funds recovered after bank cyberattack",
+        "published_at": "2026-12-20T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c?oc=5"
+      ],
+      "source_publication_names": [
+        "Al Jazeera"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-5CD16E167C35",
+      "company_name": "Abbott",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Healthcare and Pharmaceuticals",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "high",
+      "incident_date": "2026-12-17",
+      "publication_date": "2026-12-17T22:35:32Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Multi-million scale impact reported; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "Dark Reading",
+        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+        "published_at": "2026-12-17T22:35:32Z",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Multi-million scale impact reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:darkreading"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+      ],
+      "source_publication_names": [
+        "Dark Reading"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-D7A8A7FB334E",
@@ -269,154 +744,6 @@
     }
   ],
   "watchlist": [
-    {
-      "incident_id": "INC-2B4E47592CD8",
-      "company_name": "Undisclosed Organisation",
-      "company_website": null,
-      "country": "India",
-      "country_code": "IN",
-      "city": null,
-      "attacker_location": null,
-      "industry": "Other",
-      "attack_type": "Unclassified AI-Related Cyber Incident",
-      "attack_category": "AI-Enabled Attack",
-      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: India asks banks to  simulate cyberattack as AI - powered threats mount",
-      "ai_involvement_status": "Unverified",
-      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
-      "severity": "critical",
-      "incident_date": "2026-12-30",
-      "publication_date": "2026-12-30T11:45:00Z",
-      "financial_loss": null,
-      "financial_currency": null,
-      "financial_loss_usd": null,
-      "financial_loss_classification": "undisclosed",
-      "exchange_rate_date": "2026-12-29",
-      "operational_impact": "Financial institution compromise; Active cyberattack reported",
-      "incident_status": "Pending verification",
-      "qualification_status": "watchlist_unverified",
-      "confidence_level": "low",
-      "primary_source": {
-        "publisher": "geo.tv",
-        "headline": "India asks banks to  simulate cyberattack as AI - powered threats mount",
-        "published_at": "2026-12-30T11:45:00Z",
-        "url": "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount",
-        "source_type": "news_publication",
-        "establishes": "Financial institution compromise; Active cyberattack reported",
-        "is_verified_link": true,
-        "discovery_channel": "gdelt_doc_2_0"
-      },
-      "corroborating_sources": [],
-      "original_article_urls": [
-        "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount"
-      ],
-      "source_publication_names": [
-        "geo.tv"
-      ],
-      "last_verified_at": "2026-12-30T12:12:13Z"
-    },
-    {
-      "incident_id": "INC-938A0A6DB1D3",
-      "company_name": "Undisclosed Organisation",
-      "company_website": null,
-      "country": "China",
-      "country_code": "CN",
-      "city": null,
-      "attacker_location": null,
-      "industry": "Other",
-      "attack_type": "Deepfake Voice & Video Fraud",
-      "attack_category": "AI-Enabled Attack",
-      "incident_description": "Publicly reported deepfake voice & video fraud incident: China trains forensic investigators to fight deepfake fraud with AI",
-      "ai_involvement_status": "Unverified",
-      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
-      "severity": "low",
-      "incident_date": "2026-12-30",
-      "publication_date": "2026-12-30T11:00:00Z",
-      "financial_loss": null,
-      "financial_currency": null,
-      "financial_loss_usd": null,
-      "financial_loss_classification": "undisclosed",
-      "exchange_rate_date": "2026-12-29",
-      "operational_impact": "Financial fraud reported",
-      "incident_status": "Pending verification",
-      "qualification_status": "watchlist_unverified",
-      "confidence_level": "low",
-      "primary_source": {
-        "publisher": "en.people.cn",
-        "headline": "China trains forensic investigators to fight deepfake fraud with AI",
-        "published_at": "2026-12-30T11:00:00Z",
-        "url": "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
-        "source_type": "news_publication",
-        "establishes": "Financial fraud reported",
-        "is_verified_link": true,
-        "discovery_channel": "gdelt_doc_2_0"
-      },
-      "corroborating_sources": [
-        {
-          "publisher": "english.news.cn",
-          "headline": "China Focus : China trains forensic investigators to fight deepfake fraud with AI - Xinhua",
-          "published_at": "2026-12-30T08:45:00Z",
-          "url": "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html",
-          "source_type": "news_publication",
-          "establishes": "Financial fraud reported",
-          "is_verified_link": true,
-          "discovery_channel": "gdelt_doc_2_0"
-        }
-      ],
-      "original_article_urls": [
-        "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
-        "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html"
-      ],
-      "source_publication_names": [
-        "en.people.cn",
-        "english.news.cn"
-      ],
-      "last_verified_at": "2026-12-30T12:12:13Z"
-    },
-    {
-      "incident_id": "INC-57FDCFD3FBA4",
-      "company_name": "Undisclosed Organisation",
-      "company_website": null,
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "city": null,
-      "attacker_location": null,
-      "industry": "Other",
-      "attack_type": "AI-Enabled Financial Fraud",
-      "attack_category": "AI-Enabled Attack",
-      "incident_description": "Publicly reported ai-enabled financial fraud incident: Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
-      "ai_involvement_status": "Unverified",
-      "ai_involvement_evidence": "Matched 'ai fraud' (AI-enabled attack technique)",
-      "severity": "medium",
-      "incident_date": "2026-12-30",
-      "publication_date": "2026-12-30T02:45:00Z",
-      "financial_loss": null,
-      "financial_currency": null,
-      "financial_loss_usd": null,
-      "financial_loss_classification": "undisclosed",
-      "exchange_rate_date": "2026-12-29",
-      "operational_impact": "Major operational outage; Financial fraud reported",
-      "incident_status": "Pending verification",
-      "qualification_status": "watchlist_unverified",
-      "confidence_level": "low",
-      "primary_source": {
-        "publisher": "ibtimes.co.uk",
-        "headline": "Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
-        "published_at": "2026-12-30T02:45:00Z",
-        "url": "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771",
-        "source_type": "news_publication",
-        "establishes": "Major operational outage; Financial fraud reported",
-        "is_verified_link": true,
-        "discovery_channel": "gdelt_doc_2_0"
-      },
-      "corroborating_sources": [],
-      "original_article_urls": [
-        "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771"
-      ],
-      "source_publication_names": [
-        "ibtimes.co.uk"
-      ],
-      "last_verified_at": "2026-12-30T12:12:13Z"
-    },
     {
       "incident_id": "INC-D9BBE7BF4759",
       "company_name": "Google",
@@ -521,6 +848,51 @@
       "last_verified_at": "2026-12-30T05:36:40Z"
     },
     {
+      "incident_id": "INC-DE9E1CE55109",
+      "company_name": "Bandhan Bank",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Bandhan Bank Under Cyberattack: Fresh Breach Sparks Alarm Across India’s Banking Sector",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-29",
+      "publication_date": "2026-12-29T05:17:01Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Security breach reported; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Open Magazine",
+        "headline": "Bandhan Bank Under Cyberattack: Fresh Breach Sparks Alarm Across India’s Banking Sector",
+        "published_at": "2026-12-29T05:17:01Z",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWRnUHN1S2RrOXpmdDdlV2lMTU92SFR1TnpzOE43Z3NhdGRmcTFjb0dkS0t6VDROYUVETURsNGhJdUNjdndGNUJuZnFtZF9CeklOR1paN1hVWG1UNzczS1QzSWVrbXlia1lLU3VjNGZWa1lLOEZQMkZka3hBczZ2MVJpaUVTSWNrTklCSGJIZUx5Q18xUFpKNHFmbHNsT0tuLXJYaENsT0tiZzVfV0ppSnJNWHFnTnJ0WFRYeWRuQQ?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWRnUHN1S2RrOXpmdDdlV2lMTU92SFR1TnpzOE43Z3NhdGRmcTFjb0dkS0t6VDROYUVETURsNGhJdUNjdndGNUJuZnFtZF9CeklOR1paN1hVWG1UNzczS1QzSWVrbXlia1lLU3VjNGZWa1lLOEZQMkZka3hBczZ2MVJpaUVTSWNrTklCSGJIZUx5Q18xUFpKNHFmbHNsT0tuLXJYaENsT0tiZzVfV0ppSnJNWHFnTnJ0WFRYeWRuQQ?oc=5"
+      ],
+      "source_publication_names": [
+        "Open Magazine"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
       "incident_id": "INC-B3641E1CAD7E",
       "company_name": "Undisclosed Organisation",
       "company_website": null,
@@ -611,6 +983,51 @@
       "last_verified_at": "2026-12-30T05:36:40Z"
     },
     {
+      "incident_id": "INC-A0F49FC99E7B",
+      "company_name": "Bank of India",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T06:13:51Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Service or operational shutdown; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Kotak Neo",
+        "headline": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
+        "published_at": "2026-12-28T06:13:51Z",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Service or operational shutdown",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5"
+      ],
+      "source_publication_names": [
+        "Kotak Neo"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
       "incident_id": "INC-7D061671C7A4",
       "company_name": "Mistral AI",
       "company_website": null,
@@ -653,7 +1070,7 @@
       "source_publication_names": [
         "Bloomberg.com"
       ],
-      "last_verified_at": "2026-12-30T12:12:13Z"
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-9056B3D550CF",
@@ -789,6 +1206,51 @@
         "SecurityWeek"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-8374FF02632B",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported cyber intrusion / breach incident: Carnegie Mellon adds safeguards after cyberattack on computer systems",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-21",
+      "publication_date": "2026-12-21T21:13:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "WTAE",
+        "headline": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
+        "published_at": "2026-12-21T21:13:00Z",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oUkdZc1RzUldsVnRKcXdBd1pOdWVsdmdla1FHM3dCLVhkeHUwckFfM0xOdnFXTVUyNzVNZHYxWVRKNFZqT0lyRnBBLUpkeGtNY3pHV295LTVpb0xJUFVRM290MS1WLUoyaFRGTTM5LVVuXzNoOFFr?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oUkdZc1RzUldsVnRKcXdBd1pOdWVsdmdla1FHM3dCLVhkeHUwckFfM0xOdnFXTVUyNzVNZHYxWVRKNFZqT0lyRnBBLUpkeGtNY3pHV295LTVpb0xJUFVRM290MS1WLUoyaFRGTTM5LVVuXzNoOFFr?oc=5"
+      ],
+      "source_publication_names": [
+        "WTAE"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-51DC30AE15F5",
@@ -952,6 +1414,51 @@
       "last_verified_at": "2026-12-30T05:36:40Z"
     },
     {
+      "incident_id": "INC-3962A6378E19",
+      "company_name": "Bank of Maharashtra",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-20",
+      "publication_date": "2026-12-20T08:00:00Z",
+      "financial_loss": 925000000.0,
+      "financial_currency": "INR",
+      "financial_loss_usd": 10915000.0,
+      "financial_loss_classification": "confirmed_direct_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Unauthorized funds siphoned; Multi-crore financial impact reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "News On AIR",
+        "headline": "Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
+        "published_at": "2026-12-20T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Unauthorized funds siphoned",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5"
+      ],
+      "source_publication_names": [
+        "News On AIR"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
       "incident_id": "INC-1FB17F9D34E3",
       "company_name": "Undisclosed Organisation",
       "company_website": null,
@@ -1040,6 +1547,51 @@
         "Insurance Journal"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-B94C15D61296",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: Apollo’s Athene reveals data breach as AI-fueled hacks surge",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "high",
+      "incident_date": "2026-12-14",
+      "publication_date": "2026-12-14T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Security breach reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Business Insurance",
+        "headline": "Apollo’s Athene reveals data breach as AI-fueled hacks surge",
+        "published_at": "2026-12-14T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWERDU3dLQ2x4T0J5emU0Uy1Ic3dsc1RMRkpvZE9FQzZjQmUwWlBQRDFOZ0tiQ2pZeG8wSFBEdHpWYkVRZWpkRUN3bmFSaDlwU1Z5WEhqcFZQWmFzeHVTQVFMdS16dGE3Rm9RZHNwQnJ2UnhZRVhnVlRVeHVhSExtX190blBCZjhiZ2ZpNkNqWUJ0TjB0OUdVVV9n?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWERDU3dLQ2x4T0J5emU0Uy1Ic3dsc1RMRkpvZE9FQzZjQmUwWlBQRDFOZ0tiQ2pZeG8wSFBEdHpWYkVRZWpkRUN3bmFSaDlwU1Z5WEhqcFZQWmFzeHVTQVFMdS16dGE3Rm9RZHNwQnJ2UnhZRVhnVlRVeHVhSExtX190blBCZjhiZ2ZpNkNqWUJ0TjB0OUdVVV9n?oc=5"
+      ],
+      "source_publication_names": [
+        "Business Insurance"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-4F59E8F4672B",
@@ -1489,7 +2041,7 @@
       "source_publication_names": [
         "Mexico Business News"
       ],
-      "last_verified_at": "2026-12-30T12:12:13Z"
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-A752EFAD0BCA",
@@ -2505,6 +3057,51 @@
         "The Hacker News"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-14B0E96A307D",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Deepfake Voice & Video Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported deepfake voice & video fraud incident: 88-year-old loses $450,000 to deepfake video of Prime Minister, and TD Bank won't repay",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
+      "severity": "medium",
+      "incident_date": "2026-10-21",
+      "publication_date": "2026-10-21T07:00:00Z",
+      "financial_loss": 450000.0,
+      "financial_currency": "USD",
+      "financial_loss_usd": 450000.0,
+      "financial_loss_classification": "estimated_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Yahoo Finance",
+        "headline": "88-year-old loses $450,000 to deepfake video of Prime Minister, and TD Bank won't repay",
+        "published_at": "2026-10-21T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYktuQUNPYmhzbU9qY3lhcF9wMEx0Mkh1Q2Yzbi10eUlrbHFzeHYydnJOUkhpNW9Wek82SmZTZ3V6QXc3UEEwSFNhWTY4NVk2MF9oTVF5a2dWa0k3Wk0ycGZyNU1CVG5tckphdWx2R0dLbmVOTGJ0bmdoM0JNZTIwdzE2R3VmelJBYi0yQkxR?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_financial_fraud"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYktuQUNPYmhzbU9qY3lhcF9wMEx0Mkh1Q2Yzbi10eUlrbHFzeHYydnJOUkhpNW9Wek82SmZTZ3V6QXc3UEEwSFNhWTY4NVk2MF9oTVF5a2dWa0k3Wk0ycGZyNU1CVG5tckphdWx2R0dLbmVOTGJ0bmdoM0JNZTIwdzE2R3VmelJBYi0yQkxR?oc=5"
+      ],
+      "source_publication_names": [
+        "Yahoo Finance"
+      ],
+      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-EF2E2B7503A2",

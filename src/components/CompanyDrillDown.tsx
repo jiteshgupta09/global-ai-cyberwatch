@@ -155,9 +155,13 @@ export function CompanyDrillDown({
               <dd className="mt-1 font-medium text-[#F3F6FA]">{incident.attack_type}</dd>
             </div>
             <div>
-              <dt className="text-[#9AAABD]">AI Involvement</dt>
+              <dt className="text-[#9AAABD]">
+                {incident.attack_category === 'General Cyberattack' ? 'Verification & AI Link' : 'AI Involvement'}
+              </dt>
               <dd className="mt-1 font-medium text-[#36A3FF]">
-                {incident.ai_involvement_status} ({incident.confidence_level} confidence)
+                {incident.attack_category === 'General Cyberattack'
+                  ? `No AI link cited · ${incident.ai_involvement_status} cyberattack`
+                  : `${incident.ai_involvement_status} (${incident.confidence_level} confidence)`}
               </dd>
             </div>
             <div>

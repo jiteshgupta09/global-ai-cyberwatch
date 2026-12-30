@@ -22,6 +22,7 @@ interface TimelinePoint {
   total: number;
   aiEnabled: number;
   aiTargeted: number;
+  generalCyber: number;
   lossUsd: number;
 }
 
@@ -42,7 +43,8 @@ export function IncidentTimelineChart({data}: {data: TimelinePoint[]}) {
         <Tooltip contentStyle={TOOLTIP_STYLE} cursor={{fill: '#19283C'}} />
         <Legend wrapperStyle={{fontSize: '11px'}} />
         <Bar dataKey="aiEnabled" stackId="cat" name="AI-Enabled Attacks" fill="#36A3FF" />
-        <Bar dataKey="aiTargeted" stackId="cat" name="Targeting AI Systems" fill="#FF9F43" radius={[3, 3, 0, 0]} />
+        <Bar dataKey="aiTargeted" stackId="cat" name="Targeting AI Systems" fill="#FF9F43" />
+        <Bar dataKey="generalCyber" stackId="cat" name="Cyberattacks (Non-AI / Unspecified)" fill="#A78BFA" radius={[3, 3, 0, 0]} />
       </BarChart>
     </ResponsiveContainer>
   );

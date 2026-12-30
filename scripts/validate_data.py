@@ -20,7 +20,11 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 
-VALID_ATTACK_CATEGORIES = {"AI-Enabled Attack", "Attack Targeting AI System"}
+VALID_ATTACK_CATEGORIES = {
+    "AI-Enabled Attack",
+    "Attack Targeting AI System",
+    "General Cyberattack",
+}
 VALID_AI_STATUSES = {"Confirmed", "Reported", "Suspected", "Unverified"}
 VALID_SEVERITIES = {"critical", "high", "medium", "low"}
 VALID_FINANCIAL_CLASSES = {

@@ -368,8 +368,8 @@ export function computeTrendLabel(currentCount: number, priorCount: number, tota
 export function buildTimelineSeries(
   qualified: IncidentRecord[],
   granularity: 'daily' | 'weekly' | 'monthly',
-): Array<{bucket: string; total: number; aiEnabled: number; aiTargeted: number; lossUsd: number}> {
-  const buckets = new Map<string, {total: number; aiEnabled: number; aiTargeted: number; lossUsd: number}>();
+): Array<{bucket: string; total: number; aiEnabled: number; aiTargeted: number; generalCyber: number; lossUsd: number}> {
+  const buckets = new Map<string, {total: number; aiEnabled: number; aiTargeted: number; generalCyber: number; lossUsd: number}>();
 
   for (const inc of qualified) {
     const rawDate = inc.incident_date || inc.publication_date;
@@ -386,9 +386,10 @@ export function buildTimelineSeries(
       key = startOfWeek.toISOString().slice(0, 10);
     }
 
-    const row = buckets.get(key) || {total: 0, aiEnabled: 0, aiTargeted: 0, lossUsd: 0};
+    const row = buckets.get(key) || {total: 0, aiEnabled: 0, aiTargeted: 0, generalCyber: 0, lossUsd: 0};
     row.total += 1;
     if (inc.attack_category === 'Attack Targeting AI System') row.aiTargeted += 1;
+    else if (inc.attack_category === 'General Cyberattack') row.generalCyber += 1;
     else row.aiEnabled += 1;
     if (
       inc.financial_loss_usd !== null &&

@@ -64,7 +64,13 @@ export function GlobalThreatMap({
   const filteredIncidents = useMemo(() => {
     let list = filterByDays(incidents, daysFilter);
     if (industryFilter !== 'all') list = list.filter((i) => i.industry === industryFilter);
-    if (categoryFilter !== 'all') list = list.filter((i) => i.attack_category === categoryFilter);
+    if (categoryFilter === 'ai') {
+      list = list.filter(
+        (i) =>
+          i.attack_category === 'AI-Enabled Attack' ||
+          i.attack_category === 'Attack Targeting AI System',
+      );
+    }
     if (namedOnly) {
       list = list.filter((i) => i.company_name && i.company_name !== 'Undisclosed Organisation');
     }
@@ -187,13 +193,14 @@ export function GlobalThreatMap({
         const lng = cs.lng + Math.cos(angle) * spread;
 
         const isTargeted = inc.attack_category === 'Attack Targeting AI System';
+        const isGeneral = inc.attack_category === 'General Cyberattack';
         const color = categoryHex(inc.attack_category);
         const borderColor = severityHex(inc.severity);
 
         const icon = L.divIcon({
           className: 'cw-incident-icon',
           html: `<button type="button" style="width:14px;height:14px;background:${color};border:2px solid ${borderColor};border-radius:${
-            isTargeted ? '2px' : '9999px'
+            isTargeted || isGeneral ? '2px' : '9999px'
           };transform:${isTargeted ? 'rotate(45deg)' : 'none'};cursor:pointer;display:block;"></button>`,
           iconSize: [14, 14],
           iconAnchor: [7, 7],
@@ -268,9 +275,8 @@ export function GlobalThreatMap({
               onChange={(e) => setCategoryFilter(e.target.value)}
               className="bg-[#121E30] border border-[#26364B] rounded px-2.5 py-1.5 text-xs text-[#F3F6FA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF]"
             >
-              <option value="all">All Categories</option>
-              <option value="AI-Enabled Attack">AI-Enabled Attacks</option>
-              <option value="Attack Targeting AI System">Targeting AI Systems</option>
+              <option value="all">All cyberattacks</option>
+              <option value="ai">AI-assisted cyberattacks</option>
             </select>
           </div>
 
@@ -315,6 +321,10 @@ export function GlobalThreatMap({
           <span className="inline-flex items-center gap-1.5">
             <span className="inline-block h-2.5 w-2.5 rotate-45 bg-[#FF9F43]" aria-hidden="true" />
             <span>Targeting AI System</span>
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <span className="inline-block h-2.5 w-2.5 rounded-[2px] bg-[#A78BFA]" aria-hidden="true" />
+            <span>Cyberattack (Non-AI / Unspecified)</span>
           </span>
           <span className="inline-flex items-center gap-1.5">
             <span className="inline-block h-2.5 w-2.5 rounded-full border border-[#FF4D5A]" aria-hidden="true" />
