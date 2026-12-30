@@ -1,0 +1,98 @@
+name: Global AI CyberWatch News Ingestion
+
+# Runs every 15 minutes (UTC) and supports manual runs from the GitHub Actions tab.
+# Note: GitHub may occasionally delay scheduled cron runs by a few minutes during peak load.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_mode:
+        description: "Run in test mode (dry-run, no commit, smaller sample)"
+        required: false
+        type: boolean
+        default: false
+      timespan:
+        description: "GDELT lookback window (e.g. 24h, 7d, 30d)"
+        required: false
+        type: string
+        default: "24h"
+
+# Required so the workflow can commit updated JSON files back to this repository.
+# Zero external API keys or secrets are required.
+permissions:
+  contents: write
+
+# Prevent overlapping ingestion runs from colliding on git push.
+concurrency:
+  group: cyberwatch-ingestion
+  cancel-in-progress: false
+
+jobs:
+  ingest-news:
+    name: Fetch, Classify & Update Threat Dataset
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install -r scripts/requirements.txt
+
+      - name: Validate existing JSON schema
+        run: python scripts/validate_data.py
+
+      - name: Run news ingestion pipeline
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          if [ "${{ inputs.test_mode }}" = "true" ]; then
+            echo "Running manual TEST MODE (dry-run, no files will be committed)."
+            python scripts/update_dataset.py --test --dry-run --timespan "${{ inputs.timespan || '7d' }}"
+          else
+            python scripts/update_dataset.py --timespan "${{ inputs.timespan || '24h' }}"
+          fi
+
+      - name: Validate updated JSON dataset
+        if: inputs.test_mode != 'true'
+        run: python scripts/validate_data.py
+
+      - name: Commit and push only if dataset changed
+        if: inputs.test_mode != 'true'
+        run: |
+          git config user.name "Global AI CyberWatch Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Stage only data files that actually changed
+          INCIDENTS_CHANGED=$(git diff --name-only data/incidents.json)
+          METADATA_CHANGED=$(git diff --name-only data/metadata.json)
+
+          if [ -z "$INCIDENTS_CHANGED" ] && [ -z "$METADATA_CHANGED" ]; then
+            echo "No changes detected in data/*.json — skipping commit."
+            exit 0
+          fi
+
+          TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
+          git add data/incidents.json data/metadata.json
+
+          if [ -n "$INCIDENTS_CHANGED" ]; then
+            # New or updated incidents trigger a fresh Cloudflare Pages deployment
+            git commit -m "chore(data): update AI cyberattack incidents (${TIMESTAMP})"
+          else
+            # Metadata-only heartbeat keeps repo fresh while avoiding unnecessary Cloudflare builds
+            git commit -m "chore(data): record ingestion check (${TIMESTAMP}) [skip ci]"
+          fi
+
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"

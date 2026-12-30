@@ -1,0 +1,4 @@
+# Minimal optional dependencies for Global AI CyberWatch Python ingestion.
+# Scripts include standard-library fallbacks for XML/HTTP so they stay resilient.
+requests>=2.32.0
+feedparser>=6.0.11

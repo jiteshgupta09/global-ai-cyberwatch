@@ -1,0 +1,6 @@
+{
+  "name": "Global AI CyberWatch",
+  "description": "Tracking the Global Impact of AI-Driven Cyber Threats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

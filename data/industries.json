@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "industries": [
+    {
+      "id": "banking_finance",
+      "name": "Banking and Financial Services",
+      "short_name": "Banking & Finance",
+      "keywords": ["bank", "banking", "financial", "fintech", "credit union", "payment", "crypto", "exchange", "insurance", "insurer", "investment", "asset management", "brokerage", "wire transfer", "treasury", "cfo", "trading"]
+    },
+    {
+      "id": "healthcare_pharma",
+      "name": "Healthcare and Pharmaceuticals",
+      "short_name": "Healthcare & Pharma",
+      "keywords": ["hospital", "healthcare", "health system", "clinic", "patient", "medical", "pharma", "pharmaceutical", "biotech", "nhs", "dental", "laboratory"]
+    },
+    {
+      "id": "government_public",
+      "name": "Government and Public Sector",
+      "short_name": "Government & Public",
+      "keywords": ["government", "ministry", "agency", "federal", "municipal", "city council", "county", "state department", "defense", "military", "pentagon", "parliament", "election", "public sector", "police", "court", "customs"]
+    },
+    {
+      "id": "technology_software",
+      "name": "Technology and Software",
+      "short_name": "Tech & Software",
+      "keywords": ["software", "cloud", "saas", "openai", "anthropic", "google", "microsoft", "meta", "nvidia", "hugging face", "ai platform", "developer", "github", "semiconductor", "chipmaker", "startup", "cybersecurity firm", "tech giant", "it provider", "managed service"]
+    },
+    {
+      "id": "telecommunications",
+      "name": "Telecommunications",
+      "short_name": "Telecom",
+      "keywords": ["telecom", "telecommunications", "carrier", "mobile operator", "broadband", "isp", "5g", "satellite", "cellular", "wireless"]
+    },
+    {
+      "id": "manufacturing_industrial",
+      "name": "Manufacturing and Industrial",
+      "short_name": "Manufacturing",
+      "keywords": ["manufacturing", "manufacturer", "factory", "industrial", "automotive", "automaker", "aerospace", "engineering firm", "supply chain", "steel", "robotics", "ot/ics", "scada"]
+    },
+    {
+      "id": "energy_utilities",
+      "name": "Energy and Utilities",
+      "short_name": "Energy & Utilities",
+      "keywords": ["energy", "power grid", "utility", "utilities", "electric", "oil", "gas", "pipeline", "nuclear", "renewable", "solar", "water treatment", "refinery"]
+    },
+    {
+      "id": "retail_ecommerce",
+      "name": "Retail and E-commerce",
+      "short_name": "Retail & E-commerce",
+      "keywords": ["retail", "retailer", "e-commerce", "ecommerce", "store", "supermarket", "apparel", "marketplace", "merchant", "point-of-sale", "pos", "consumer goods"]
+    },
+    {
+      "id": "education_research",
+      "name": "Education and Research",
+      "short_name": "Education & Research",
+      "keywords": ["university", "college", "school", "school district", "academic", "research institute", "student", "faculty", "education"]
+    },
+    {
+      "id": "transportation_logistics",
+      "name": "Transportation and Logistics",
+      "short_name": "Transport & Logistics",
+      "keywords": ["airline", "airport", "aviation", "shipping", "maritime", "port", "logistics", "freight", "rail", "railway", "transit", "delivery", "trucking", "cargo"]
+    },
+    {
+      "id": "media_entertainment",
+      "name": "Media and Entertainment",
+      "short_name": "Media & Entertainment",
+      "keywords": ["media", "newsroom", "publisher", "broadcast", "streaming", "studio", "gaming", "video game", "film", "record label", "social media", "entertainment"]
+    },
+    {
+      "id": "professional_services",
+      "name": "Professional Services",
+      "short_name": "Professional Services",
+      "keywords": ["law firm", "legal", "consulting", "accounting", "audit", "advisory", "architecture", "engineering consultancy", "staffing", "recruiting", "real estate", "marketing agency"]
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "short_name": "Other",
+      "keywords": []
+    }
+  ]
+}

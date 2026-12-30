@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": null,
+  "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
+  "incidents": [],
+  "watchlist": []
+}

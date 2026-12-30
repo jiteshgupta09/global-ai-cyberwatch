@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-29T00:00:00Z",
+  "description": "Central configuration for keyless public GDELT DOC 2.0 discovery queries and verified public RSS feeds. Edit 'enabled' to toggle any source without modifying Python or frontend code.",
+  "gdelt": {
+    "enabled": true,
+    "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+    "mode": "artlist",
+    "format": "json",
+    "default_timespan": "24h",
+    "max_records_per_query": 50,
+    "min_request_interval_seconds": 5.5,
+    "queries": [
+      {
+        "id": "gdelt_ai_cyberattack",
+        "label": "AI Cyberattacks & Ransomware",
+        "query": "(\"AI\" OR \"artificial intelligence\" OR \"deepfake\") (cyberattack OR ransomware OR \"data breach\") sourcelang:english"
+      },
+      {
+        "id": "gdelt_deepfake_fraud",
+        "label": "Deepfake Impersonation Fraud",
+        "query": "(deepfake OR \"voice cloning\") (fraud OR impersonation OR heist OR transfer OR scam) sourcelang:english"
+      },
+      {
+        "id": "gdelt_llm_security",
+        "label": "LLM & AI Infrastructure Attacks",
+        "query": "(\"prompt injection\" OR \"model poisoning\" OR \"AI model theft\" OR \"LLM\" vulnerability) (attack OR breach OR exploit OR compromised) sourcelang:english"
+      },
+      {
+        "id": "gdelt_ai_phishing_bec",
+        "label": "AI-Enabled Phishing & BEC",
+        "query": "(\"AI-generated\" OR \"AI-powered\" OR \"AI-assisted\") (phishing OR \"business email compromise\" OR malware OR exploit) sourcelang:english"
+      }
+    ]
+  },
+  "rss_feeds": [
+    {
+      "id": "cisa_all",
+      "name": "CISA Cybersecurity Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "category": "authoritative",
+      "source_type": "government_advisory",
+      "credibility_score": 95,
+      "enabled": true,
+      "notes": "Official U.S. Cybersecurity and Infrastructure Security Agency advisories."
+    },
+    {
+      "id": "cisa_alerts",
+      "name": "CISA Alerts",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "category": "authoritative",
+      "source_type": "government_advisory",
+      "credibility_score": 95,
+      "enabled": true,
+      "notes": "High-priority U.S. government cyber alerts."
+    },
+    {
+      "id": "fbi_ic3_csa",
+      "name": "FBI IC3 Industry Alerts",
+      "url": "https://www.ic3.gov/CSA/RSS",
+      "category": "authoritative",
+      "source_type": "government_advisory",
+      "credibility_score": 95,
+      "enabled": true,
+      "notes": "FBI Internet Crime Complaint Center cybersecurity advisories."
+    },
+    {
+      "id": "fbi_ic3_psa",
+      "name": "FBI IC3 Public Service Announcements",
+      "url": "https://www.ic3.gov/PSA/rss",
+      "category": "authoritative",
+      "source_type": "government_advisory",
+      "credibility_score": 94,
+      "enabled": true,
+      "notes": "Official FBI PSAs covering major cyber-enabled fraud and deepfake campaigns."
+    },
+    {
+      "id": "enisa_news",
+      "name": "ENISA News Wires",
+      "url": "https://www.enisa.europa.eu/media/news-items/news-wires/RSS",
+      "category": "authoritative",
+      "source_type": "government_advisory",
+      "credibility_score": 93,
+      "enabled": true,
+      "notes": "European Union Agency for Cybersecurity news wires."
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 88,
+      "enabled": true,
+      "notes": "Widely cited cybersecurity news covering ransomware, breaches, and AI threats."
+    },
+    {
+      "id": "thehackernews",
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/feeds/posts/default?alt=rss",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 86,
+      "enabled": true,
+      "notes": "High-volume threat intelligence and vulnerability reporting."
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 86,
+      "enabled": true,
+      "notes": "Enterprise cybersecurity breaches, industrial attacks, and AI risk."
+    },
+    {
+      "id": "darkreading",
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Enterprise security research, AI attacks, and incident coverage."
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "url": "https://www.cyberscoop.com/feed/",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 86,
+      "enabled": true,
+      "notes": "Government, critical infrastructure, and policy-focused cyber journalism."
+    },
+    {
+      "id": "krebsonsecurity",
+      "name": "KrebsOnSecurity",
+      "url": "https://krebsonsecurity.com/feed/",
+      "category": "cybersecurity",
+      "source_type": "news_publication",
+      "credibility_score": 90,
+      "enabled": true,
+      "notes": "Investigative reporting on financial cybercrime, fraud, and major breaches."
+    },
+    {
+      "id": "bbc_tech",
+      "name": "BBC News Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 87,
+      "enabled": true,
+      "notes": "Global mainstream technology and cyber incident reporting."
+    },
+    {
+      "id": "guardian_tech",
+      "name": "The Guardian Technology",
+      "url": "https://www.theguardian.com/uk/technology/rss",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 84,
+      "enabled": true,
+      "notes": "Open public RSS feed covering major global tech and AI security stories."
+    },
+    {
+      "id": "cnbc_tech",
+      "name": "CNBC Technology",
+      "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 84,
+      "enabled": true,
+      "notes": "Business and financial impact coverage of major corporate cyberattacks."
+    },
+    {
+      "id": "reuters_note",
+      "name": "Reuters (via GDELT only)",
+      "url": null,
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 92,
+      "enabled": false,
+      "notes": "Reuters discontinued direct public RSS feeds. Articles from Reuters are discovered via the keyless GDELT DOC 2.0 API instead."
+    },
+    {
+      "id": "ap_note",
+      "name": "Associated Press (via GDELT only)",
+      "url": null,
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 91,
+      "enabled": false,
+      "notes": "AP does not maintain an official public RSS feed for open ingestion. Covered via GDELT DOC 2.0 API."
+    },
+    {
+      "id": "bloomberg_note",
+      "name": "Bloomberg (via GDELT only)",
+      "url": null,
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 90,
+      "enabled": false,
+      "notes": "Bloomberg content is paywalled and not scraped. Public headlines and links may appear via GDELT DOC 2.0 discovery."
+    }
+  ]
+}

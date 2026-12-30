@@ -1,0 +1,978 @@
+# MASTER BUILD PROMPT — GLOBAL AI CYBERWATCH
+## Professional Global AI Cyberattack Intelligence & Risk Monitoring Platform
+
+Act as an elite full-stack software architect, cybersecurity intelligence researcher, data engineer, information designer and enterprise dashboard UX specialist.
+
+Build a production-quality, publicly accessible web application named:
+
+**GLOBAL AI CYBERWATCH**
+
+Tagline: *Tracking the Global Impact of AI-Driven Cyber Threats.*
+
+This is an independent project. Do not reuse, reference, integrate or import any architecture, code, credentials, database, branding or configurations from any other application.
+
+The objective is to create a professional global cyber intelligence dashboard that tracks MAJOR AI-RELATED CYBERATTACKS across the world, identifies affected companies, visualises geographical and industry-wise impact, and calculates publicly reported financial losses.
+
+The application must be data-driven, automatically updated and accessible to anyone through a public Cloudflare Pages website.
+
+# PART 1 — NON-NEGOTIABLE TECHNICAL ARCHITECTURE
+
+I want the simplest possible architecture.
+
+DO NOT use:
+- Supabase.
+- Firebase.
+- PostgreSQL or any external database.
+- A conventional backend server.
+- Express.js or Node.js backend services.
+- Paid news APIs.
+- Mandatory Gemini API integration.
+- Any mandatory third-party API keys.
+- Any authentication or user login system.
+
+### Required technology stack
+
+Frontend:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Recharts
+- Leaflet or MapLibre
+- Lucide icons
+
+Data collection and automation:
+- GitHub Actions.
+- Python-based scheduled ingestion scripts.
+- Public RSS feeds.
+- GDELT DOC 2.0 API.
+- Publicly accessible government cybersecurity advisories.
+
+Data storage:
+- Structured JSON files inside the GitHub repository.
+
+Hosting:
+- GitHub for source code and automated data updates.
+- Cloudflare Pages for public website hosting.
+
+### Required architecture
+
+The application must work using the following architecture:
+
+1. Public news sources provide articles and news metadata.
+2. GitHub Actions executes a scheduled Python workflow.
+3. The workflow collects new articles from GDELT and public RSS feeds.
+4. A rule-based processing engine filters, classifies and deduplicates articles.
+5. Extracted incident records are stored in JSON files.
+6. GitHub Actions commits updated JSON files to the repository.
+7. Cloudflare Pages automatically deploys repository changes.
+8. The frontend displays the latest available data.
+
+Configure automated ingestion every 15 minutes where practical.
+
+GitHub Actions must only commit changes when the underlying dataset has actually changed.
+
+The frontend must also refresh its data periodically, without requiring visitors to reload the website.
+
+Use cache-busting and appropriate cache-control handling so that visitors receive the latest published JSON rather than stale browser-cached information.
+
+Do not expose any API keys, private credentials or deployment tokens in frontend code.
+
+All data collection must happen through public, keyless sources.
+
+Do not introduce Gemini API calls as a mandatory dependency.
+
+Use deterministic classification, structured extraction, validation and evidence-based rules instead.
+
+If optional AI processing is introduced in the future, it must be completely optional and must never require publishing credentials in the frontend.
+
+# PART 2 — MAJOR AI CYBERATTACKS ONLY
+
+This is an extremely important requirement.
+
+I do NOT want an ordinary cyberattack news aggregator.
+
+The platform must focus on MAJOR AI-RELATED CYBERATTACK INCIDENTS.
+
+An incident should qualify for the primary dashboard when it satisfies both conditions:
+
+A. There is credible evidence that AI was used by the attacker or that an AI system was the target.
+
+B. There is evidence of material significance.
+
+Examples of material significance:
+
+- Critical infrastructure disruption.
+- Government or national security impact.
+- Major financial institution compromise.
+- Significant healthcare or industrial disruption.
+- Substantial corporate data breach.
+- Large-scale identity theft or financial fraud.
+- Confirmed material financial loss.
+- Widespread campaigns affecting multiple organisations.
+- Major compromise of AI infrastructure or widely deployed AI systems.
+
+Do not classify an incident as major solely because an article uses words such as AI, cyberattack or ransomware.
+
+### AI-related attack classifications
+
+Create two primary categories.
+
+**CATEGORY A — AI-ENABLED ATTACKS**
+
+- AI-generated phishing campaigns.
+- AI-assisted ransomware.
+- Deepfake voice and video impersonation fraud.
+- AI-assisted business email compromise.
+- AI-powered social engineering.
+- AI-assisted malware development or deployment.
+- Automated vulnerability exploitation using AI.
+- AI-assisted credential theft.
+- AI-enabled large-scale financial fraud.
+
+**CATEGORY B — ATTACKS TARGETING AI SYSTEMS**
+
+- Large-scale LLM prompt injection incidents.
+- AI model poisoning.
+- AI model theft.
+- Adversarial machine learning attacks.
+- AI training data compromise.
+- Attacks against AI infrastructure.
+- Data extraction from AI systems.
+- Major compromise of AI platforms.
+
+Keep traditional cyberattacks that have no substantiated AI connection outside the main dashboard.
+
+### AI involvement verification
+
+Each incident must have one of these statuses:
+
+- Confirmed: Explicitly established by an authoritative source or official investigation.
+- Reported: Credible reporting explicitly describes AI involvement, but definitive independent confirmation is unavailable.
+- Suspected: AI involvement is suggested but insufficiently supported.
+- Unverified: Insufficient evidence.
+
+Only Confirmed and Reported incidents should appear in primary AI attack statistics.
+
+Suspected incidents can appear in a separate watchlist, clearly marked as unverified and excluded from all headline totals.
+
+Maintain the distinction between AI used by attackers and AI systems targeted by attackers.
+
+# PART 3 — GLOBAL INTERACTIVE WORLD MAP
+
+Build a premium interactive global threat map.
+
+This must be one of the most visually impressive components of the application.
+
+Use Leaflet or MapLibre with a dark geographical theme.
+
+Requirements:
+
+- Show affected countries.
+- Show individual major incident markers.
+- Cluster incidents geographically.
+- Show incident counts per country.
+- Allow zooming and panning.
+- Display geographical heatmaps.
+- Use different visual markers for different attack categories.
+- Add time-based filtering.
+- Add industry-based filtering.
+- Add attack-category filtering.
+
+When a user clicks a country, open a country intelligence panel showing:
+
+- Country name.
+- Total qualifying incidents.
+- Affected companies.
+- Industries affected.
+- Reported financial losses.
+- Latest incidents.
+- Relevant source articles.
+
+When a user clicks an individual incident, show:
+
+- Company name.
+- Country.
+- Industry.
+- Attack classification.
+- Incident summary.
+- Incident date.
+- Publication date.
+- AI involvement status.
+- Financial impact.
+- Severity.
+- Original news source.
+- Clickable article link.
+
+IMPORTANT GEOGRAPHICAL RULE:
+
+The map must show the location of the affected organisation, not an assumed attacker location.
+
+Clearly distinguish:
+- Victim country.
+- Actual incident location, if known.
+- Attacker location, only if reliably disclosed.
+
+If only the victim's country is known, use country-level positioning rather than inventing city-level coordinates.
+
+# PART 4 — MAIN DASHBOARD OVERVIEW
+
+Create a visually prominent executive overview.
+
+At the top, show the following KPI cards:
+
+1. Total Major AI Cyberattack Incidents.
+2. Countries Affected.
+3. Companies Affected.
+4. Industries Impacted.
+5. Total Reported Financial Losses.
+6. Major Incidents Reported in the Last 24 Hours.
+
+All KPI values must be calculated from the actual incident JSON dataset.
+
+Include comparison against the previous equivalent period, provided enough historical information exists.
+
+Do not manufacture percentage changes.
+
+Add a visible data freshness indicator showing:
+- Last successful ingestion.
+- Last successful publication.
+- Number of new incidents detected in the latest update.
+- Data collection status.
+
+Only show LIVE when the data pipeline is operational and sufficiently up to date.
+
+Otherwise display STALE or DELAYED.
+
+# PART 5 — COMPANY VICTIM INTELLIGENCE
+
+Create a dedicated section called:
+
+GLOBAL COMPANY VICTIM TRACKER
+
+This section should identify the actual companies and organisations affected by major AI-related cyberattacks.
+
+Create a premium, searchable, filterable table.
+
+Columns:
+
+- Company Name.
+- Country.
+- Industry.
+- Attack Type.
+- AI Involvement.
+- Incident Date.
+- Reported Date.
+- Financial Loss.
+- Severity.
+- Source.
+
+Users must be able to:
+
+- Search company names.
+- Filter by country.
+- Filter by industry.
+- Filter by attack type.
+- Filter by incident date.
+- Sort by reported financial losses.
+- Sort by incident date.
+- Open company-specific intelligence profiles.
+
+### COMPANY DRILL-DOWN — CRITICAL REQUIREMENT
+
+When a user clicks a company, open a detailed company intelligence profile.
+
+This must contain:
+
+1. Company name and logo, if reliably available.
+2. Country and geographical location.
+3. Industry.
+4. Incident timeline.
+5. Detailed incident description.
+6. Attack classification.
+7. AI involvement evidence.
+8. Severity.
+9. Financial impact.
+10. Incident status.
+11. Data exposure or operational impact, if reported.
+
+MOST IMPORTANTLY:
+
+Create a dedicated section inside every company drill-down called:
+
+**SOURCE ARTICLES & EVIDENCE**
+
+For every incident, display the actual news article or official disclosure from which the dashboard obtained the information.
+
+Each source entry must contain:
+
+- Publisher name.
+- Original article headline.
+- Publication date.
+- Article URL.
+- Source type (news publication, government advisory, official company disclosure, etc.).
+- Short explanation of what the source establishes.
+
+Provide a clearly visible clickable link labelled:
+
+READ ORIGINAL ARTICLE →
+
+If multiple publications report the same incident, display multiple source articles.
+
+Distinguish the primary source from corroborating reports.
+
+Prefer official company disclosures and government investigations when available.
+
+Do not merely cite the GDELT API or an RSS feed as the evidence. Cite the original article URL returned by the source discovery process.
+
+If the source article cannot be verified or accessed, label it accordingly.
+
+Never display a company as an established victim without credible supporting evidence.
+
+If the victim's identity has not been disclosed, display "Undisclosed Organisation".
+
+# PART 6 — INDUSTRY-WISE INTELLIGENCE
+
+Create a dedicated section called:
+
+INDUSTRY THREAT INTELLIGENCE
+
+Classify major AI-related incidents into:
+
+1. Banking and Financial Services.
+2. Healthcare and Pharmaceuticals.
+3. Government and Public Sector.
+4. Technology and Software.
+5. Telecommunications.
+6. Manufacturing and Industrial.
+7. Energy and Utilities.
+8. Retail and E-commerce.
+9. Education and Research.
+10. Transportation and Logistics.
+11. Media and Entertainment.
+12. Professional Services.
+13. Other.
+
+Visualisations:
+
+A. Industry-wise incident distribution using horizontal bar charts.
+
+B. Industry share using donut charts.
+
+C. Financial losses by industry.
+
+D. Monthly attack trends by industry.
+
+E. Companies affected by industry.
+
+F. Severity distribution by industry.
+
+All visualisations must be interactive.
+
+Clicking a chart segment should open the relevant company or incident records.
+
+# PART 7 — GLOBAL FINANCIAL IMPACT
+
+Create a prominent section:
+
+GLOBAL FINANCIAL IMPACT OF MAJOR AI CYBERATTACKS
+
+This is a major differentiating feature.
+
+Show:
+
+- Total confirmed financial losses.
+- Total estimated financial losses.
+- Highest reported individual financial loss.
+- Average reported loss per incident.
+- Industry-wise financial losses.
+- Country-wise financial losses.
+- Monthly financial impact trends.
+
+### Financial classification rules
+
+Every monetary amount must have a classification:
+
+1. Confirmed direct financial loss.
+2. Reported estimated financial loss.
+3. Ransom demand.
+4. Potential financial exposure.
+5. Unknown or undisclosed.
+
+CRITICAL:
+
+Never combine ransom demands with actual financial losses.
+
+Never combine potential exposure with realised financial damage.
+
+Never double-count the same incident across multiple news articles.
+
+The main global financial loss KPI must include only actual reported losses, separating confirmed and estimated amounts.
+
+Ransom demands and potential exposure should have separate visualisations.
+
+Normalise foreign currencies into USD using exchange rates available at the time of calculation, and record the rate date.
+
+If an exchange rate is unavailable, retain the original currency and amount.
+
+Always display the financial loss source article.
+
+Add a methodology note:
+
+"These figures represent publicly reported financial losses associated with qualifying AI-related cyber incidents. They are not a complete measurement of worldwide AI cybercrime losses."
+
+If no financial loss has been disclosed, show NOT DISCLOSED.
+
+Never infer a monetary loss from the scale of an attack.
+
+# PART 8 — AI CYBER RISK RADAR
+
+Create a dedicated dashboard section called:
+
+AI CYBER RISK RADAR
+
+This should provide intelligence about emerging patterns in major AI-related cyberattacks.
+
+Track:
+
+- Industries experiencing increasing attack frequency.
+- Countries with increasing incident reports.
+- Emerging AI attack techniques.
+- Deepfake fraud trends.
+- AI-assisted ransomware trends.
+- Attacks targeting LLM infrastructure.
+- Repeated attacks against the same industry.
+- Significant newly emerging threat campaigns.
+
+Create visual components:
+
+A. Emerging threat categories.
+
+B. Industry risk trend chart.
+
+C. Geographic risk concentration.
+
+D. New threat technique tracker.
+
+E. Significant incident alerts.
+
+F. Weekly threat intelligence summary.
+
+Use historical records to calculate trends.
+
+Distinguish actual incident frequency from news coverage frequency.
+
+Do not claim predictive certainty.
+
+Do not label an industry HIGH RISK simply because more articles were published about it.
+
+Use transparent indicators such as:
+- Increasing reported incidents.
+- Stable reported incidents.
+- Decreasing reported incidents.
+- Insufficient data.
+
+Provide a short evidence-based explanation for each emerging trend, with links to the supporting incidents.
+
+# PART 9 — LATEST GLOBAL CYBER INCIDENTS
+
+Create a live intelligence feed.
+
+Title:
+
+LATEST MAJOR AI CYBER INCIDENTS
+
+Each card should contain:
+
+- Company name.
+- Incident headline.
+- Country.
+- Industry.
+- Attack type.
+- Severity.
+- AI involvement status.
+- Publication date.
+- Financial impact.
+- Publisher.
+- Original article link.
+
+Sort by latest publication date.
+
+Highlight newly discovered incidents.
+
+Provide filters:
+- Last 24 hours.
+- Last 7 days.
+- Last 30 days.
+- Last 90 days.
+- Custom date range.
+
+The visitor should be able to click an incident and access the complete company drill-down, including its original source articles.
+
+# PART 10 — THREAT TIMELINE AND ANALYTICS
+
+Create a chronological timeline of significant global AI-related cyberattacks.
+
+Include:
+
+- Incident date.
+- Publication date.
+- Company.
+- Country.
+- Attack category.
+- Industry.
+- Financial impact.
+
+Add charts for:
+
+- Daily major incident counts.
+- Weekly incident trends.
+- Monthly incident trends.
+- Country-wise distribution.
+- Industry-wise distribution.
+- Attack-type distribution.
+- Financial loss trends.
+
+Provide selectable time periods:
+- 7 days.
+- 30 days.
+- 90 days.
+- 1 year.
+- All available historical data.
+
+All chart data must originate from the stored incident records.
+
+# PART 11 — NEWS SOURCES AND AUTOMATED COLLECTION
+
+Use public sources that do not require paid API access.
+
+Prioritise:
+
+GLOBAL NEWS DISCOVERY:
+- GDELT DOC 2.0 API.
+- Public RSS feeds from reputable news organisations.
+
+CYBERSECURITY PUBLICATIONS:
+- BleepingComputer.
+- The Hacker News.
+- SecurityWeek.
+- Dark Reading.
+- CyberScoop.
+- KrebsOnSecurity.
+
+AUTHORITATIVE SOURCES:
+- CISA.
+- ENISA.
+- FBI cybersecurity advisories.
+- National cybersecurity agencies.
+- Official company incident disclosures.
+
+GENERAL NEWS:
+- Reuters.
+- BBC.
+- Associated Press.
+- CNBC.
+- Bloomberg.
+- The Guardian.
+
+Do not assume every publication offers a free RSS feed. Verify each feed before implementing it.
+
+Do not scrape protected websites or bypass paywalls.
+
+### GDELT integration
+
+Use the GDELT DOC 2.0 API for global article discovery.
+
+Prefer:
+- JSON article lists.
+- RSS output.
+- Date-based searches.
+- Relevant cyberattack search queries.
+- Multiple query variations to improve coverage.
+
+Respect API rate limits and implement retry handling.
+
+### RSS integration
+
+Create a central configuration file listing all supported RSS feeds.
+
+Allow new feeds to be added without changing the main application logic.
+
+If a feed fails, continue processing the remaining sources.
+
+### Automated collection schedule
+
+Use GitHub Actions Cron Triggers.
+
+Default schedule: every 15 minutes.
+
+Implement:
+- Incremental collection.
+- Duplicate detection.
+- Historical retention.
+- Retry handling.
+- Logging.
+- Failure monitoring.
+- Last successful ingestion timestamp.
+
+Avoid committing unchanged JSON files.
+
+Do not trigger unnecessary Cloudflare deployments.
+
+# PART 12 — MAJOR INCIDENT CLASSIFICATION AND DATA QUALITY
+
+Because the system will not use an AI inference API, build a transparent deterministic processing engine.
+
+Use:
+- Keyword and phrase detection.
+- Source credibility scoring.
+- Evidence extraction from accessible article metadata and content.
+- Company name extraction using available structured metadata and rule-based techniques.
+- Country identification.
+- Industry classification.
+- Duplicate headline and URL detection.
+- Incident similarity checks.
+
+Do not claim that these techniques constitute AI verification.
+
+Create a structured incident confidence classification.
+
+If the article headline and metadata are insufficient to establish the incident, do not automatically promote it to a verified company victim record.
+
+Maintain two data groups:
+
+A. Qualified major incidents.
+
+B. Unverified or potentially relevant reports.
+
+Only group A contributes to the main dashboard statistics.
+
+Where manual verification is required, clearly mark the incident as pending verification.
+
+Do not invent missing information.
+
+Use null for unknown values.
+
+# PART 13 — DATA STORAGE AND JSON STRUCTURE
+
+Use JSON files in the GitHub repository.
+
+Suggested structure:
+
+/data
+  /incidents.json
+  /sources.json
+  /countries.json
+  /industries.json
+  /metadata.json
+
+/scripts
+  /fetch_gdelt.py
+  /fetch_rss.py
+  /classify_incidents.py
+  /deduplicate.py
+  /validate_data.py
+  /update_dataset.py
+
+/.github/workflows
+  /news-ingestion.yml
+
+/src
+  /components
+  /pages
+  /charts
+  /maps
+  /utils
+  /types
+
+Each incident record should contain:
+
+- incident_id
+- company_name
+- company_website
+- country
+- country_code
+- city
+- industry
+- attack_type
+- attack_category
+- incident_description
+- ai_involvement_status
+- ai_involvement_evidence
+- severity
+- incident_date
+- publication_date
+- financial_loss
+- financial_currency
+- financial_loss_usd
+- financial_loss_classification
+- incident_status
+- qualification_status
+- confidence_level
+- primary_source
+- corroborating_sources
+- original_article_urls
+- source_publication_names
+- last_verified_at
+
+Maintain stable incident IDs.
+
+Use article URLs and incident similarity to identify duplicate reports.
+
+Preserve historical incidents even when they are no longer appearing in recent news feeds.
+
+Do not delete older incident records just because they disappear from GDELT's recent search results.
+
+# PART 14 — PROFESSIONAL UI/UX DESIGN
+
+This requirement is extremely important.
+
+I do not want the application to look like a generic AI-generated dashboard with:
+- Random gradients.
+- Excessively rounded cards.
+- Too many glowing effects.
+- Generic AI illustrations.
+- Oversized typography.
+- Unnecessary decorative components.
+- Inconsistent spacing.
+- Randomly selected colours.
+- Excessive animations.
+
+The interface must resemble a professionally designed enterprise cybersecurity intelligence product.
+
+### Design direction
+
+Take inspiration from:
+- Bloomberg Terminal's information density.
+- Professional SOC dashboards.
+- Enterprise threat intelligence platforms.
+- Global financial intelligence systems.
+- Premium geopolitical intelligence dashboards.
+
+The final design must feel like a real commercial cybersecurity intelligence platform.
+
+### Colour palette
+
+Use a sophisticated dark theme.
+
+- Main background: #080D18
+- Secondary background: #0E1726
+- Card background: #121E30
+- Elevated surfaces: #19283C
+- Primary accent: #36A3FF
+- Critical: #FF4D5A
+- High: #FF9F43
+- Medium: #F5C451
+- Low: #36C99A
+- Primary text: #F3F6FA
+- Secondary text: #9AAABD
+- Borders: #26364B
+
+### Design rules
+
+1. Prioritise information hierarchy.
+2. Use consistent typography.
+3. Keep spacing and alignment consistent.
+4. Use restrained colours.
+5. Use compact, meaningful data visualisations.
+6. Make the global map visually dominant.
+7. Avoid excessive card nesting.
+8. Use meaningful hover states.
+9. Use clear labels and legends.
+10. Ensure charts are readable.
+11. Use subtle transitions only where they improve usability.
+12. Design for desktop first but ensure full mobile responsiveness.
+
+### Suggested layout
+
+Top navigation:
+- Product logo and name.
+- Overview.
+- Global Map.
+- Industries.
+- Company Victims.
+- Financial Impact.
+- AI Cyber Risk Radar.
+- News Intelligence.
+- Methodology.
+
+Dashboard overview:
+- Header and data freshness status.
+- KPI cards.
+- Large global threat map.
+- Latest major incident feed.
+- Industry distribution.
+- Financial impact visualisation.
+- AI Cyber Risk Radar summary.
+- Significant incident timeline.
+
+Create dedicated pages for deeper analysis rather than squeezing everything into one excessively long screen.
+
+Use functional navigation and consistent page layouts.
+
+# PART 15 — METHODOLOGY AND TRANSPARENCY PAGE
+
+Create a page explaining:
+
+- What qualifies as a major AI-related cyberattack.
+- What does not qualify.
+- How AI involvement is classified.
+- How incidents are verified.
+- How companies are identified.
+- How financial losses are calculated.
+- How duplicate incidents are handled.
+- Which news sources are used.
+- How often the data updates.
+- How geographical locations are assigned.
+- What the limitations of public news monitoring are.
+
+Clearly disclose that the platform tracks publicly reported incidents, not every cyberattack occurring worldwide.
+
+Display source attribution for GDELT and individual news publishers.
+
+# PART 16 — ERROR HANDLING AND DATA FRESHNESS
+
+The application must remain usable if a news source becomes unavailable.
+
+Implement:
+
+- Individual feed error handling.
+- Retry mechanisms.
+- Duplicate prevention.
+- JSON schema validation.
+- Data integrity checks.
+- Historical data retention.
+- Last successful ingestion timestamp.
+- Last successful publication timestamp.
+
+Never delete valid historical data because an ingestion attempt fails.
+
+Never display stale data as live.
+
+Show:
+- LIVE when updates are recent and successful.
+- DELAYED when the latest scheduled update has not completed within the expected window.
+- STALE when data is significantly outdated.
+
+If the data collection workflow fails, retain the last valid dataset.
+
+# PART 17 — FREE-TIER OPTIMISATION
+
+The entire application should be designed to operate within free-tier services wherever practical.
+
+Avoid:
+- Paid APIs.
+- Paid database services.
+- Paid hosting.
+- Paid AI services.
+- Excessive GitHub Actions execution.
+- Unnecessary Cloudflare builds.
+- Large datasets containing redundant article content.
+
+Optimise:
+- JSON file size.
+- RSS ingestion.
+- GDELT requests.
+- GitHub Actions runtime.
+- Static asset caching.
+- Frontend loading.
+- Map performance.
+- Chart rendering.
+
+Keep the incident dataset reasonably compact.
+
+Store source URLs and article metadata rather than reproducing entire copyrighted news articles.
+
+Display headlines and short factual summaries with proper source attribution.
+
+# PART 18 — GITHUB AND CLOUDFLARE DEPLOYMENT
+
+The final application must be deployable using:
+
+GitHub repository → Cloudflare Pages.
+
+Provide:
+- Complete source code.
+- Python ingestion scripts.
+- GitHub Actions workflow YAML.
+- JSON data schemas.
+- React frontend.
+- Cloudflare Pages build configuration.
+- README documentation.
+
+Use Cloudflare Pages Git integration.
+
+Configure:
+- Build command: npm run build.
+- Build output directory: dist.
+
+Document the steps for:
+1. Creating the GitHub repository.
+2. Uploading the complete source code.
+3. Enabling GitHub Actions.
+4. Enabling scheduled ingestion.
+5. Connecting GitHub to Cloudflare Pages.
+6. Configuring the build settings.
+7. Publishing the public website.
+8. Testing automated updates.
+
+No database setup should be required.
+
+No mandatory API keys should be required.
+
+No external backend deployment should be required.
+
+# PART 19 — FINAL DEVELOPMENT REQUIREMENTS
+
+Do not stop after creating a landing page or a static visual mockup.
+
+Build the complete functional application.
+
+Before declaring the application complete, test:
+
+- Global map functionality.
+- Country-level drill-down.
+- Company-level drill-down.
+- Original article links.
+- Corroborating source links.
+- Industry filtering.
+- Company search.
+- Date filtering.
+- Financial calculations.
+- Currency conversion handling.
+- Duplicate detection.
+- Historical data retention.
+- Automatic ingestion.
+- JSON validation.
+- Responsive design.
+- GitHub Actions execution.
+- Cloudflare Pages deployment.
+
+Do not fill the production dashboard with fabricated sample incidents.
+
+If no verified incidents are available, show a professional empty state explaining that no qualifying incidents have been verified yet.
+
+Do not invent company victims, attack locations, incident dates or financial losses.
+
+### FINAL PRODUCT VISION
+
+The finished application should look and function like a premium global cyber threat intelligence platform.
+
+A visitor should be able to:
+
+1. See major AI-related cyberattacks around the world on an interactive map.
+2. Identify the affected countries.
+3. Understand which industries are most affected.
+4. Identify the actual companies that have become victims.
+5. Open a company profile and read the original news articles supporting the incident.
+6. Understand the type and severity of the attack.
+7. See the reported financial damage.
+8. Identify emerging AI cyber threat patterns through the AI Cyber Risk Radar.
+9. Explore historical attack trends.
+10. Access the dashboard publicly without creating an account.
+
+Prioritise professional design, data integrity, credible sourcing, useful intelligence and operational simplicity.
+
+Build GLOBAL AI CYBERWATCH as an independent, production-ready public intelligence product.
+
+Do not integrate it with any other application.
