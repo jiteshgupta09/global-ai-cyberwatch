@@ -94,7 +94,7 @@ export function OverviewPage({
       case 'last24h':
         return {mode: 'markers' as const, days: 1 as const, namedOnly: false, financialOnly: false, label: 'Last 24 hours'};
       default:
-        return {mode: 'clusters' as const, days: 'all' as const, namedOnly: false, financialOnly: false, label: null};
+        return {mode: 'heatmap' as const, days: 'all' as const, namedOnly: false, financialOnly: false, label: null};
     }
   }, [activeTile]);
 

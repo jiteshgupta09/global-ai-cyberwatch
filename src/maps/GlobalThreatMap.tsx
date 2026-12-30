@@ -46,7 +46,7 @@ export function GlobalThreatMap({
   const [daysFilter, setDaysFilter] = useState<number | 'all'>('all');
   const [industryFilter, setIndustryFilter] = useState<string>('all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
-  const [viewMode, setViewMode] = useState<'markers' | 'clusters' | 'heatmap'>('clusters');
+  const [viewMode, setViewMode] = useState<'markers' | 'clusters' | 'heatmap'>('heatmap');
 
   useEffect(() => {
     if (externalMode) setViewMode(externalMode);
