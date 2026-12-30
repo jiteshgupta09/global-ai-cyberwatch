@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-30T05:36:33Z",
+  "updated_at": "2026-12-30T12:08:28Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
     {
@@ -79,6 +79,16 @@
           "establishes": "Proprietary AI model code targeted; Active cyberattack reported",
           "is_verified_link": true,
           "discovery_channel": "rss:gnews_ai_cyber_global"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "published_at": "2026-12-29T15:00:16Z",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Proprietary AI model code targeted; Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_ai_cyber_global"
         }
       ],
       "original_article_urls": [
@@ -86,7 +96,8 @@
         "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
         "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
         "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5"
       ],
       "source_publication_names": [
         "BBC News Technology",
@@ -259,6 +270,154 @@
   ],
   "watchlist": [
     {
+      "incident_id": "INC-2B4E47592CD8",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: India asks banks to  simulate cyberattack as AI - powered threats mount",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T11:45:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "geo.tv",
+        "headline": "India asks banks to  simulate cyberattack as AI - powered threats mount",
+        "published_at": "2026-12-30T11:45:00Z",
+        "url": "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount"
+      ],
+      "source_publication_names": [
+        "geo.tv"
+      ],
+      "last_verified_at": "2026-12-30T12:12:13Z"
+    },
+    {
+      "incident_id": "INC-938A0A6DB1D3",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "China",
+      "country_code": "CN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Deepfake Voice & Video Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported deepfake voice & video fraud incident: China trains forensic investigators to fight deepfake fraud with AI",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
+      "severity": "low",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T11:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "en.people.cn",
+        "headline": "China trains forensic investigators to fight deepfake fraud with AI",
+        "published_at": "2026-12-30T11:00:00Z",
+        "url": "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
+        "source_type": "news_publication",
+        "establishes": "Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "english.news.cn",
+          "headline": "China Focus : China trains forensic investigators to fight deepfake fraud with AI - Xinhua",
+          "published_at": "2026-12-30T08:45:00Z",
+          "url": "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html",
+          "source_type": "news_publication",
+          "establishes": "Financial fraud reported",
+          "is_verified_link": true,
+          "discovery_channel": "gdelt_doc_2_0"
+        }
+      ],
+      "original_article_urls": [
+        "http://en.people.cn/n3/2026/1230/c90000-20534539.html",
+        "https://english.news.cn/20261230/f4952be321f1467e9af6d6cf271e0b8a/c.html"
+      ],
+      "source_publication_names": [
+        "en.people.cn",
+        "english.news.cn"
+      ],
+      "last_verified_at": "2026-12-30T12:12:13Z"
+    },
+    {
+      "incident_id": "INC-57FDCFD3FBA4",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "AI-Enabled Financial Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported ai-enabled financial fraud incident: Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'ai fraud' (AI-enabled attack technique)",
+      "severity": "medium",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T02:45:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Major operational outage; Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "ibtimes.co.uk",
+        "headline": "Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
+        "published_at": "2026-12-30T02:45:00Z",
+        "url": "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771",
+        "source_type": "news_publication",
+        "establishes": "Major operational outage; Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771"
+      ],
+      "source_publication_names": [
+        "ibtimes.co.uk"
+      ],
+      "last_verified_at": "2026-12-30T12:12:13Z"
+    },
+    {
       "incident_id": "INC-D9BBE7BF4759",
       "company_name": "Google",
       "company_website": null,
@@ -294,12 +453,25 @@
         "is_verified_link": true,
         "discovery_channel": "rss:gnews_ai_cyber_global"
       },
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        {
+          "publisher": "The Hacker News",
+          "headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+          "published_at": "2026-12-30T11:42:48Z",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "source_type": "news_publication",
+          "establishes": "System compromise reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:thehackernews"
+        }
+      ],
       "original_article_urls": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+        "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
       ],
       "source_publication_names": [
-        "Reuters"
+        "Reuters",
+        "The Hacker News"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
     },
@@ -437,6 +609,51 @@
         "Semafor"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-7D061671C7A4",
+      "company_name": "Mistral AI",
+      "company_website": null,
+      "country": "France",
+      "country_code": "FR",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2026-12-27",
+      "publication_date": "2026-12-27T23:35:51Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Bloomberg.com",
+        "headline": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+        "published_at": "2026-12-27T23:35:51Z",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5"
+      ],
+      "source_publication_names": [
+        "Bloomberg.com"
+      ],
+      "last_verified_at": "2026-12-30T12:12:13Z"
     },
     {
       "incident_id": "INC-9056B3D550CF",
@@ -1228,6 +1445,51 @@
         "ABC News - Breaking News, Latest News and Videos"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-F774A8FA96AE",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "AI-Enabled Financial Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported ai-enabled financial fraud incident: AI Fraud Models Can Cut Chargebacks Without Checkout Friction",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'ai fraud' (AI-enabled attack technique)",
+      "severity": "low",
+      "incident_date": "2026-11-26",
+      "publication_date": "2026-11-26T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Mexico Business News",
+        "headline": "AI Fraud Models Can Cut Chargebacks Without Checkout Friction",
+        "published_at": "2026-11-26T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkdkUFk0LUZGVUZMTFZPNHRhVjBWYk9ZdmduOXJtVjlXenp0UlNJSEZLOUNsRWZnRFF1ZkladVdCb1NlaXc2ZUZWbEVtX1AxNHREaGNYOThQR0xKS2xfSm1laElHTVVZMExlZkF6LUNtY2hST243X3JNSkJFSUZ4Z2VfM0tXQ2pYWFNseDJqT20wbktiWENudEl5SFRKNkQ3X0dPNw?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_financial_fraud"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkdkUFk0LUZGVUZMTFZPNHRhVjBWYk9ZdmduOXJtVjlXenp0UlNJSEZLOUNsRWZnRFF1ZkladVdCb1NlaXc2ZUZWbEVtX1AxNHREaGNYOThQR0xKS2xfSm1laElHTVVZMExlZkF6LUNtY2hST243X3JNSkJFSUZ4Z2VfM0tXQ2pYWFNseDJqT20wbktiWENudEl5SFRKNkQ3X0dPNw?oc=5"
+      ],
+      "source_publication_names": [
+        "Mexico Business News"
+      ],
+      "last_verified_at": "2026-12-30T12:12:13Z"
     },
     {
       "incident_id": "INC-A752EFAD0BCA",
