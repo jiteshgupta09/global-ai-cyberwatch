@@ -28,10 +28,6 @@ export function GlobalMapPage({
         <h2 className="font-display text-xl font-semibold text-[#F3F6FA]">
           Global AI Cyberattack Map
         </h2>
-        <p className="mt-1 text-sm text-[#9AAABD]">
-          Zoom, pan, switch between country clusters, individual markers, or heatmap density. Click
-          any country or marker to inspect affected organizations and original source articles.
-        </p>
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-4 gap-6 items-start">
@@ -50,9 +46,6 @@ export function GlobalMapPage({
             <h3 className="font-display text-sm font-semibold text-[#F3F6FA]">
               Affected Countries ({summaries.length})
             </h3>
-            <p className="text-[11px] text-[#9AAABD] mt-0.5">
-              Ranked by qualifying incident count
-            </p>
           </div>
           {summaries.length === 0 ? (
             <div className="p-4 text-xs text-[#9AAABD] leading-relaxed">

@@ -110,10 +110,6 @@ export function RiskRadarPage({
     <div className="space-y-6">
       <div>
         <h2 className="font-display text-xl font-semibold text-[#F3F6FA]">AI Cyber Risk Radar</h2>
-        <p className="mt-1 text-sm text-[#9AAABD]">
-          Evidence-based pattern tracking derived strictly from qualifying incident records — not
-          raw article counts or speculative predictions.
-        </p>
       </div>
 
       {/* Transparent Weekly Summary */}

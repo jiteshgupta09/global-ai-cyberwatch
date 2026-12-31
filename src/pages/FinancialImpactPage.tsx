@@ -45,11 +45,6 @@ export function FinancialImpactPage({
         <h2 className="font-display text-xl font-semibold text-[#F3F6FA]">
           Global Financial Impact of Major AI Cyberattacks
         </h2>
-        <p className="mt-1 text-sm text-[#9AAABD]">
-          Tracks publicly reported realized losses separately from ransom demands and potential
-          financial exposure. Reference FX normalization date:{' '}
-          <span className="font-mono text-[#F3F6FA]">{bundle.metadata.exchange_rate_date}</span>.
-        </p>
       </div>
 
       {/* Mandatory Methodology Disclaimer */}

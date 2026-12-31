@@ -114,9 +114,6 @@ export function OverviewPage({
           <h1 className="font-display text-2xl font-bold text-[#F3F6FA]">
             Global Threat Overview
           </h1>
-          <p className="mt-0.5 text-sm text-[#AAB9CC]">
-            Click any metric tile below to switch the interactive world map view.
-          </p>
         </div>
 
         <DataFreshnessBanner

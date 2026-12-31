@@ -205,6 +205,116 @@
       "notes": "National Indian business, banking, and regulatory news."
     },
     {
+      "id": "thehindu_tech",
+      "name": "The Hindu Technology",
+      "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 86,
+      "enabled": true,
+      "notes": "Indian technology, cybersecurity, and AI reporting."
+    },
+    {
+      "id": "livemint_money",
+      "name": "Mint Money & Personal Finance",
+      "url": "https://www.livemint.com/rss/money",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian banking fraud, digital payment safety, and financial loss reporting."
+    },
+    {
+      "id": "toi_business",
+      "name": "Times of India Business",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 83,
+      "enabled": true,
+      "notes": "Major Indian business, banking, and financial fraud news."
+    },
+    {
+      "id": "toi_tech",
+      "name": "Times of India Tech",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 83,
+      "enabled": true,
+      "notes": "Indian technology, AI scams, and cyber incident reporting."
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit",
+      "url": "https://feeds.feedburner.com/ndtvprofit-latest",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 84,
+      "enabled": true,
+      "notes": "Indian financial markets, banking, and corporate security disclosures."
+    },
+    {
+      "id": "gadgets360_tech",
+      "name": "Gadgets 360 (NDTV Tech)",
+      "url": "https://feeds.feedburner.com/gadgets360-latest",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 83,
+      "enabled": true,
+      "notes": "Indian technology and consumer cybersecurity news."
+    },
+    {
+      "id": "ht_business",
+      "name": "Hindustan Times Business",
+      "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 84,
+      "enabled": true,
+      "notes": "National Indian business, RBI, and banking coverage."
+    },
+    {
+      "id": "livemint_companies",
+      "name": "Mint Companies",
+      "url": "https://www.livemint.com/rss/companies",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian corporate, fintech, and banking breach coverage."
+    },
+    {
+      "id": "moneycontrol_tech",
+      "name": "Moneycontrol Tech",
+      "url": "https://www.moneycontrol.com/rss/technology.xml",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 84,
+      "enabled": true,
+      "notes": "Indian business-tech, AI, and digital banking incident reporting."
+    },
+    {
+      "id": "cnbctv18_finance",
+      "name": "CNBC-TV18 Finance",
+      "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/finance.xml",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian banking, NBFC, and financial sector news."
+    },
+    {
+      "id": "cnbctv18_tech",
+      "name": "CNBC-TV18 Technology",
+      "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/technology.xml",
+      "category": "general_news",
+      "source_type": "news_publication",
+      "credibility_score": 85,
+      "enabled": true,
+      "notes": "Indian technology, enterprise AI, and cyber threats."
+    },
+    {
       "id": "gnews_ai_cyber_global",
       "name": "Google News: Global AI Cyberattacks",
       "url": "https://news.google.com/rss/search?q=(%22AI%22+OR+deepfake+OR+%22artificial+intelligence%22)+(cyberattack+OR+%22data+breach%22+OR+ransomware+OR+%22model+code%22)+when:90d&hl=en-US&gl=US&ceid=US:en",

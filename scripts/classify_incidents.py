@@ -123,6 +123,19 @@ EXCLUSION_PATTERNS: list[str] = [
     "security maintenance",
     "ties to intellexa",
     "merchant app glitch",
+    "stress test",
+    "capital risk",
+    "capital requirements",
+    "breach requirements",
+    "credit stress",
+    "bad loans",
+    "held-to-maturity",
+    "prolonged wars",
+    "economic shocks",
+    "withstand prolonged",
+    "how nations were hacked",
+    "puts focus on technology",
+    "cyber security investment",
 ]
 
 # Condition B: Material significance cues
@@ -250,6 +263,8 @@ KNOWN_COMPANY_HQ: list[tuple[str, str, str, str]] = [
     ("abbott", "Abbott", "United States", "US"),
     ("eztaxreturn", "ezTaxReturn", "United States", "US"),
     ("blackboard", "Blackboard", "United States", "US"),
+    ("apache software foundation", "Apache Software Foundation", "United States", "US"),
+    ("zoho", "Zoho", "India", "IN"),
     ("samsung electronics", "Samsung Electronics", "South Korea", "KR"),
     ("samsung", "Samsung", "South Korea", "KR"),
     ("vodafone", "Vodafone", "United Kingdom", "GB"),
@@ -321,10 +336,16 @@ def _extract_attack_classification(text_lower: str) -> tuple[str | None, str | N
     if re.search(r"\b(ddos|malicious traffic|botnet)\b", text_lower):
         return "General Cyberattack", "DDoS / Malicious Traffic", ["No explicit AI involvement cited in public reporting"]
     if re.search(r"\b(bank|banking|lender|payment portal|upi|mahapay)\b", text_lower) and re.search(
-        r"\b(cyberattack|cyber[- ]attack|breach(?:ed)?|siphoned|shutdown|suspended online|suspended mobile|unauthorized transaction|hack(?:ed)?)\b",
+        r"\b(cyberattack|cyber[- ]attack|data breach|security breach|siphoned|shutdown|suspended online|suspended mobile|unauthorized transaction|hack(?:ed)?|breach(?:ed)?\b(?!\s+(?:of\s+)?(?:requirements?|capital|thresholds?|limits?|norms?|rules?|guidelines?|regulations?|contracts?|covenants?|agreements?|mandates?|targets?|ceilings?|floors?|ratios?|gdp|deficits?|fiscal|terms?|peace|protocol|trust|duty|fiduciary|conditions?|obligations?|laws?|statutes?)))\b",
         text_lower,
     ):
-        return "General Cyberattack", "Banking / Financial Cyberattack", ["No explicit AI involvement cited in public reporting"]
+        # For banking articles that only matched generic 'breach', require at least one cyber/fraud cue
+        has_generic_only = not re.search(
+            r"\b(cyberattack|cyber[- ]attack|data breach|security breach|siphoned|shutdown|suspended online|suspended mobile|unauthorized transaction|hack(?:ed|ers|ing)?|cyber|fraud|malware|phishing|ransomware|credential|attacker|intruder|account)\b",
+            text_lower,
+        )
+        if not has_generic_only:
+            return "General Cyberattack", "Banking / Financial Cyberattack", ["No explicit AI involvement cited in public reporting"]
     if re.search(r"\b(data breach|security breach|customer data.{0,20}exposed|data leak)\b", text_lower):
         return "General Cyberattack", "Data Breach", ["No explicit AI involvement cited in public reporting"]
     if re.search(r"\b(cyberattack|cyber[- ]attack|cyber intrusion|hacked|system compromise)\b", text_lower):
@@ -536,17 +557,16 @@ def classify_articles(articles: list[dict[str, Any]]) -> tuple[list[dict[str, An
         combined = f"{title}. {desc}".strip()
         combined_lower = combined.lower()
 
-        if any(excl in title_lower or excl in desc.lower()[:120] for excl in EXCLUSION_PATTERNS):
+        if any(excl in combined_lower for excl in EXCLUSION_PATTERNS):
             continue
 
         attack_category, attack_type, ai_evidence = _extract_attack_classification(combined_lower)
         if not attack_category or not attack_type:
             continue
 
-        # Safety gate: reject pure business/deal/funding articles that mention AI
-        # infrastructure or large dollar figures without an actual cyber incident.
+        # Safety gate: reject pure business/deal/funding/macro-stress articles without an actual cyber incident.
         if not re.search(
-            r"\b(cyberattack|cyber[- ]attack|breach(?:ed|es)?|hack(?:ed|er|ers|ing)?|ransomware|malware|phishing|fraud|scam(?:med|mer|mers)?|exploit(?:ed|ation|s)?|stole|stolen|theft|exfiltrat\w*|compromis\w*|siphon(?:ed|ing)?|drained|deepfake|voice clon\w*|prompt injection|model poison\w*|zero-day|bot-based|automated bot\w*|malicious traffic|data leak|leaked|unauthorized|suspended online|suspended mobile|ddos|intrusion|outage)\b",
+            r"\b(cyberattack|cyber[- ]attack|data breach|security breach|breach(?:ed|es)?(?!\s+(?:of\s+)?(?:requirements?|capital|thresholds?|limits?|norms?|rules?|guidelines?|regulations?|contracts?|covenants?|agreements?|mandates?|targets?|ceilings?|floors?|ratios?|gdp|deficits?|fiscal|terms?|peace|protocol|trust|duty|fiduciary|conditions?|obligations?|laws?|statutes?))|hack(?:ed|er|ers|ing)?|ransomware|malware|phishing|fraud|scam(?:med|mer|mers)?|exploit(?:ed|ation|s)?|stole|stolen|theft|exfiltrat\w*|compromis\w*|siphon(?:ed|ing)?|drained|deepfake|voice clon\w*|prompt injection|model poison\w*|zero-day|bot-based|automated bot\w*|malicious traffic|data leak|leaked|unauthorized|suspended online|suspended mobile|ddos|intrusion|outage)\b",
             combined_lower,
         ):
             continue

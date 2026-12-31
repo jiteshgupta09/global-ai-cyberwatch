@@ -1,59 +1,130 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T00:41:14Z",
+  "updated_at": "2026-12-31T04:18:22Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
     {
-      "incident_id": "INC-C544DC7DF605",
-      "company_name": "Undisclosed Organisation",
+      "incident_id": "INC-A2FC50660DB6",
+      "company_name": "Zoho",
       "company_website": null,
       "country": "India",
       "country_code": "IN",
       "city": null,
       "attacker_location": null,
-      "industry": "Banking and Financial Services",
-      "attack_type": "Banking / Financial Cyberattack",
+      "industry": "Technology and Software",
+      "attack_type": "Data Breach",
       "attack_category": "General Cyberattack",
-      "incident_description": "Despite severe hypothetical shocks, the RBI's assessment finds the banking system broadly resilient: overall capital stays above minimums, even as six banks may breach requirements under extreme credit stress. Prolonged conflict could lift bad loans to 3.8% by March 2028. Large-borrower defaults and sector shocks had modest systemwide impact, while interest-rate exposure remains a concern, with held-to-maturity losse",
-      "ai_involvement_status": "Reported",
+      "incident_description": "Zoho has confirmed a data breach after hackers compromised two employees' accounts through a social engineering attack, potentially exposing customer contact details, invoices, subscription records and contracts.",
+      "ai_involvement_status": "Confirmed",
       "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
       "severity": "critical",
-      "incident_date": "2026-12-30",
-      "publication_date": "2026-12-30T15:50:33Z",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T03:01:23Z",
       "financial_loss": null,
       "financial_currency": null,
       "financial_loss_usd": null,
       "financial_loss_classification": "undisclosed",
       "exchange_rate_date": "2026-12-29",
-      "operational_impact": "Financial institution compromise; Security breach reported; Reported financial loss",
+      "operational_impact": "Substantial corporate data breach; System compromise reported; Security breach reported",
       "incident_status": "Active reporting",
       "qualification_status": "qualified_major",
-      "confidence_level": "medium",
+      "confidence_level": "high",
       "primary_source": {
-        "publisher": "The Economic Times Banking",
-        "headline": "Indian banks can withstand prolonged wars and economic shocks, but six lenders face capital risk in extreme stress: RBI",
-        "published_at": "2026-12-30T15:50:33Z",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-can-withstand-prolonged-wars-and-economic-shocks-but-six-lenders-face-capital-risk-in-extreme-stress-rbi/articleshow/137175943.cms",
+        "publisher": "Mint Companies",
+        "headline": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed",
+        "published_at": "2026-12-31T03:01:23Z",
+        "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
         "source_type": "news_publication",
-        "establishes": "Financial institution compromise; Security breach reported",
+        "establishes": "Substantial corporate data breach; System compromise reported",
         "is_verified_link": true,
-        "discovery_channel": "rss:economic_times_banking"
+        "discovery_channel": "rss:livemint_companies"
       },
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        {
+          "publisher": "CNBC-TV18 Technology",
+          "headline": "Zoho data breach: Hackers access customer records through two employee accounts",
+          "published_at": "2026-12-31T02:20:16Z",
+          "url": "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm",
+          "source_type": "news_publication",
+          "establishes": "Substantial corporate data breach; System compromise reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:cnbctv18_tech"
+        }
+      ],
       "original_article_urls": [
-        "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-can-withstand-prolonged-wars-and-economic-shocks-but-six-lenders-face-capital-risk-in-extreme-stress-rbi/articleshow/137175943.cms"
+        "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
+        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
       ],
       "source_publication_names": [
-        "The Economic Times Banking"
+        "Mint Companies",
+        "CNBC-TV18 Technology"
       ],
-      "last_verified_at": "2026-12-30T19:36:41Z"
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
+    {
+      "incident_id": "INC-D2DB33B9B193",
+      "company_name": "Anthropic",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "AI Platform Compromise",
+      "attack_category": "Attack Targeting AI System",
+      "incident_description": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+      "ai_involvement_status": "Confirmed",
+      "ai_involvement_evidence": "Matched 'ai breach' (AI system targeted)",
+      "severity": "high",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T02:09:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Security breach reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "high",
+      "primary_source": {
+        "publisher": "The Economic Times Tech",
+        "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+        "published_at": "2026-12-31T02:09:00Z",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+        "source_type": "news_publication",
+        "establishes": "Security breach reported; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:economic_times_tech"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "Mint Companies",
+          "headline": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "published_at": "2026-12-30T18:35:46Z",
+          "url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
+          "source_type": "news_publication",
+          "establishes": "Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:livemint_companies"
+        }
+      ],
+      "original_article_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+        "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+      ],
+      "source_publication_names": [
+        "The Economic Times Tech",
+        "Mint Companies"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
     },
     {
       "incident_id": "INC-50295ACC7A0F",
       "company_name": "Apache Software Foundation",
       "company_website": null,
-      "country": null,
-      "country_code": null,
+      "country": "United States",
+      "country_code": "US",
       "city": null,
       "attacker_location": null,
       "industry": "Technology and Software",
@@ -159,19 +230,31 @@
           "establishes": "Financial institution compromise; Active cyberattack reported",
           "is_verified_link": true,
           "discovery_channel": "rss:gnews_india_bank_cyber"
+        },
+        {
+          "publisher": "Hindustan Times Business",
+          "headline": "₹5.22 crore siphoned from 67 Bank of India customers",
+          "published_at": "2026-12-31T01:56:35Z",
+          "url": "https://www.hindustantimes.com/business/522-crore-siphoned-from-67-bank-of-india-customers-101798681900924.html",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Material security breach disclosed",
+          "is_verified_link": true,
+          "discovery_channel": "rss:ht_business"
         }
       ],
       "original_article_urls": [
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
         "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMQWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5",
+        "https://www.hindustantimes.com/business/522-crore-siphoned-from-67-bank-of-india-customers-101798681900924.html"
       ],
       "source_publication_names": [
         "NDTV",
         "BusinessLine",
         "Firstpost",
-        "The Indian Express"
+        "The Indian Express",
+        "Hindustan Times Business"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
@@ -316,6 +399,26 @@
           "establishes": "Confirmed theft or exfiltration reported; Proprietary AI model code exfiltration",
           "is_verified_link": true,
           "discovery_channel": "rss:livemint_tech"
+        },
+        {
+          "publisher": "Mint Companies",
+          "headline": "FBI to investigate as Google says hacker stole software code from recently released AI models",
+          "published_at": "2026-12-30T02:44:45Z",
+          "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+          "source_type": "news_publication",
+          "establishes": "Proprietary AI model code exfiltration; Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:livemint_companies"
+        },
+        {
+          "publisher": "CNBC-TV18 Technology",
+          "headline": "What we know about the hack that hit Google's AI models",
+          "published_at": "2026-12-30T15:42:30Z",
+          "url": "https://www.cnbctv18.com/technology/what-we-know-about-the-hack-that-hit-googles-ai-models-20063047.htm",
+          "source_type": "news_publication",
+          "establishes": "Proprietary AI model code exfiltration",
+          "is_verified_link": true,
+          "discovery_channel": "rss:cnbctv18_tech"
         }
       ],
       "original_article_urls": [
@@ -325,14 +428,18 @@
         "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
         "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
-        "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html"
+        "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
+        "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+        "https://www.cnbctv18.com/technology/what-we-know-about-the-hack-that-hit-googles-ai-models-20063047.htm"
       ],
       "source_publication_names": [
         "BBC News Technology",
         "CNBC Technology",
         "BleepingComputer",
         "The Hacker News",
-        "Mint Technology"
+        "Mint Technology",
+        "Mint Companies",
+        "CNBC-TV18 Technology"
       ],
       "last_verified_at": "2026-12-30T05:21:41Z"
     },
@@ -587,6 +694,96 @@
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
+      "incident_id": "INC-D03DDAE2D09F",
+      "company_name": "Axis Bank",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T05:44:57Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Hindu Technology",
+        "headline": "Axis Bank detects cybersecurity incident, shares slip 1%",
+        "published_at": "2026-12-28T05:44:57Z",
+        "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Technology"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
+    {
+      "incident_id": "INC-C250B1CEFB18",
+      "company_name": "Electrolux",
+      "company_website": null,
+      "country": "Australia",
+      "country_code": "AU",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Electrolux ‌said the script redirected customers to an unauthorised form that asked for information",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-28",
+      "publication_date": "2026-12-28T04:21:51Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Hindu Technology",
+        "headline": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+        "published_at": "2026-12-28T04:21:51Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers/article71863867.ece",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/sci-tech/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers/article71863867.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Technology"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
+    {
       "incident_id": "INC-E351B20EF6E0",
       "company_name": "Samsung",
       "company_website": null,
@@ -767,6 +964,51 @@
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
+      "incident_id": "INC-3962A6378E19",
+      "company_name": "Bank of Maharashtra",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-20",
+      "publication_date": "2026-12-20T08:00:00Z",
+      "financial_loss": 925000000.0,
+      "financial_currency": "INR",
+      "financial_loss_usd": 10915000.0,
+      "financial_loss_classification": "confirmed_direct_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Unauthorized funds siphoned; Multi-crore financial impact reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "News On AIR",
+        "headline": "Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
+        "published_at": "2026-12-20T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Unauthorized funds siphoned",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5"
+      ],
+      "source_publication_names": [
+        "News On AIR"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
+    {
       "incident_id": "INC-5CD16E167C35",
       "company_name": "Abbott",
       "company_website": null,
@@ -858,6 +1100,51 @@
     }
   ],
   "watchlist": [
+    {
+      "incident_id": "INC-69F2A412EAA0",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "The RBI directed banks to simulate cyberattacks, submitting results within ten days after completing tests. Tests cover credentials, OTPs, IMPS and RTGS, alongside automated detection systems and decoy honeypot systems. The directive follows rising incidents, including bank losses, service suspensions and 384 incidents reported by regulated entities. The RBI identified AI, technology providers and quantum computing a",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T17:09:21Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported; Reported financial loss",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Times of India Business",
+        "headline": "Why has the RBI reportedly asked banks to simulate cyberattack scenarios",
+        "published_at": "2026-12-30T17:09:21Z",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-scenarios-amid-rising-ai-threats-report/articleshow/137177596.cms",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:toi_business"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://timesofindia.indiatimes.com/business/india-business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-scenarios-amid-rising-ai-threats-report/articleshow/137177596.cms"
+      ],
+      "source_publication_names": [
+        "Times of India Business"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
     {
       "incident_id": "INC-08309627B0E7",
       "company_name": "Undisclosed Organisation",
@@ -1044,6 +1331,51 @@
       "last_verified_at": "2026-12-30T19:36:41Z"
     },
     {
+      "incident_id": "INC-AB1AC9F74ED6",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Healthcare and Pharmaceuticals",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: After AI cyberattack, Orlando Health’s medical record system moves toward recovery",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T14:06:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Central Florida Public Media",
+        "headline": "After AI cyberattack, Orlando Health’s medical record system moves toward recovery",
+        "published_at": "2026-12-30T14:06:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaG15MkJ2YmQ5dUkzVnlRcGdFOW9vbDlWZm82anVKMXhjUDJQbElGZWpvQWVHOXN5bFZjNVdLVDNpS1RDaWxWMnluQnpsdUdxWTRVUlF3cnBob05CWmNGazdEWGlRd0pFUVlmd19EZlVObUU4VnVKOHhTOE12WXFTdFhXQWJIeVU4T21qRk1fd3VvSGJyMVdWNlkyNGZ3SEtMdVBicFJaaXZ2ZDV0dFNWZ3ItZjhqTzMzTnJkREo2UnE?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaG15MkJ2YmQ5dUkzVnlRcGdFOW9vbDlWZm82anVKMXhjUDJQbElGZWpvQWVHOXN5bFZjNVdLVDNpS1RDaWxWMnluQnpsdUdxWTRVUlF3cnBob05CWmNGazdEWGlRd0pFUVlmd19EZlVObUU4VnVKOHhTOE12WXFTdFhXQWJIeVU4T21qRk1fd3VvSGJyMVdWNlkyNGZ3SEtMdVBicFJaaXZ2ZDV0dFNWZ3ItZjhqTzMzTnJkREo2UnE?oc=5"
+      ],
+      "source_publication_names": [
+        "Central Florida Public Media"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
+    },
+    {
       "incident_id": "INC-2B4E47592CD8",
       "company_name": "Undisclosed Organisation",
       "company_website": null,
@@ -1087,6 +1419,51 @@
         "geo.tv"
       ],
       "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-8E1E0E93E43E",
+      "company_name": "Anthropic",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Google has disclosed a breach involving its Gemini AI models, while Anthropic faces scrutiny over a user data collection test. The incidents come as AI-related cyber risks increase globally and in India. How are regulators and companies responding to growing AI security challenges? Watch the video to know more.",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "low",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T08:14:42Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Security breach reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "CNBC-TV18 Technology",
+        "headline": "AI Watch: Google Gemini code theft, Anthropic data concerns and rising AI cyber risks",
+        "published_at": "2026-12-30T08:14:42Z",
+        "url": "https://www.cnbctv18.com/videos/technology/google-gemini-ai-code-theft-cyber-security-concerns-anthropic-data-test-artificial-intelligence-20062772.htm",
+        "source_type": "news_publication",
+        "establishes": "Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:cnbctv18_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.cnbctv18.com/videos/technology/google-gemini-ai-code-theft-cyber-security-concerns-anthropic-data-test-artificial-intelligence-20062772.htm"
+      ],
+      "source_publication_names": [
+        "CNBC-TV18 Technology"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
     },
     {
       "incident_id": "INC-57FDCFD3FBA4",
@@ -1179,15 +1556,39 @@
           "establishes": "System compromise reported",
           "is_verified_link": true,
           "discovery_channel": "rss:thehackernews"
+        },
+        {
+          "publisher": "Gadgets 360 (NDTV Tech)",
+          "headline": "Google Confirms Cyber Intrusion Involving Gemini 4 Hydrogen, Gemini 4 Carbon AI Models",
+          "published_at": "2026-12-30T06:10:50Z",
+          "url": "https://www.gadgets360.com/ai/news/google-gemini-cyberattack-exposes-code-from-gemini-4-hydrogen-carbon-models-12529060",
+          "source_type": "news_publication",
+          "establishes": "Material security breach disclosed; System compromise reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gadgets360_tech"
+        },
+        {
+          "publisher": "Mint Companies",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "published_at": "2026-12-29T18:54:05Z",
+          "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+          "source_type": "news_publication",
+          "establishes": "Substantial corporate data breach; Proprietary AI model code exfiltration",
+          "is_verified_link": true,
+          "discovery_channel": "rss:livemint_companies"
         }
       ],
       "original_article_urls": [
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-        "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "https://www.gadgets360.com/ai/news/google-gemini-cyberattack-exposes-code-from-gemini-4-hydrogen-carbon-models-12529060",
+        "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html"
       ],
       "source_publication_names": [
         "Reuters",
-        "The Hacker News"
+        "The Hacker News",
+        "Gadgets 360 (NDTV Tech)",
+        "Mint Companies"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
     },
@@ -2213,51 +2614,6 @@
         "WPXI"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
-    },
-    {
-      "incident_id": "INC-3962A6378E19",
-      "company_name": "Bank of Maharashtra",
-      "company_website": null,
-      "country": "India",
-      "country_code": "IN",
-      "city": null,
-      "attacker_location": null,
-      "industry": "Banking and Financial Services",
-      "attack_type": "Banking / Financial Cyberattack",
-      "attack_category": "General Cyberattack",
-      "incident_description": "Publicly reported banking / financial cyberattack incident: Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
-      "ai_involvement_status": "Unverified",
-      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
-      "severity": "critical",
-      "incident_date": "2026-12-20",
-      "publication_date": "2026-12-20T08:00:00Z",
-      "financial_loss": 925000000.0,
-      "financial_currency": "INR",
-      "financial_loss_usd": 10915000.0,
-      "financial_loss_classification": "confirmed_direct_loss",
-      "exchange_rate_date": "2026-12-29",
-      "operational_impact": "Financial institution compromise; Unauthorized funds siphoned; Multi-crore financial impact reported",
-      "incident_status": "Pending verification",
-      "qualification_status": "watchlist_unverified",
-      "confidence_level": "low",
-      "primary_source": {
-        "publisher": "News On AIR",
-        "headline": "Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
-        "published_at": "2026-12-20T08:00:00Z",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5",
-        "source_type": "news_publication",
-        "establishes": "Financial institution compromise; Unauthorized funds siphoned",
-        "is_verified_link": true,
-        "discovery_channel": "rss:gnews_india_bank_cyber"
-      },
-      "corroborating_sources": [],
-      "original_article_urls": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhkeXZSbG5XY1BadzRrMnhhOFRUaVNnWkR0azU2WU5uU25jbHRmSzVPcnNuMHBjVEVyQjlhbTMzOElzRDdWZFllNzJpQmxTRnEtcENsNXpmV3dIR1hXcFd2LXRtQjBINkpDM0tHRmFJeWtLblp3aFJjaUs2NG1ETWdNNHp5R2pHOG93Qk5xeWNxZWk4SzdBQ2NwX1lRaTlPZkVxSHhVNEVVdzBYbDFybTlpTzhmRG5lbXcwVHlIUUZYMS1pNWF5eF8yY19fYUpSZ2tZ?oc=5"
-      ],
-      "source_publication_names": [
-        "News On AIR"
-      ],
-      "last_verified_at": "2026-12-30T12:09:15Z"
     },
     {
       "incident_id": "INC-4DEB9E762132",
@@ -4083,6 +4439,51 @@
         "CBS News"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-4FDC1F7C2754",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported cyber intrusion / breach incident: This popular YouTuber's account got hacked: What happened and tips to safeguard your account",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "low",
+      "incident_date": "2024-03-11",
+      "publication_date": "2024-03-11T09:58:49Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Unauthorized intrusion reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Times of India Tech",
+        "headline": "This popular YouTuber's account got hacked: What happened and tips to safeguard your account",
+        "published_at": "2024-03-11T09:58:49Z",
+        "url": "https://timesofindia.indiatimes.com/gadgets-news/this-popular-youtubers-account-got-hacked-what-happened-and-tips-to-safeguard-your-account/articleshow/108392866.cms",
+        "source_type": "news_publication",
+        "establishes": "Unauthorized intrusion reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:toi_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://timesofindia.indiatimes.com/gadgets-news/this-popular-youtubers-account-got-hacked-what-happened-and-tips-to-safeguard-your-account/articleshow/108392866.cms"
+      ],
+      "source_publication_names": [
+        "Times of India Tech"
+      ],
+      "last_verified_at": "2026-12-31T04:18:36Z"
     }
   ]
 }

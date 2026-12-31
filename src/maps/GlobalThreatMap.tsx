@@ -331,7 +331,6 @@ export function GlobalThreatMap({
             <span>Critical severity ring</span>
           </span>
         </div>
-        <span>Positions reflect affected organisation country (never assumed attacker origin).</span>
       </div>
     </div>
   );

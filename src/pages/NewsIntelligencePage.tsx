@@ -56,9 +56,6 @@ export function NewsIntelligencePage({
         <h1 className="font-display text-2xl font-bold text-[#F3F6FA]">
           Latest AI Cyber Incidents & Sources
         </h1>
-        <p className="mt-1 text-sm text-[#AAB9CC]">
-          Verified major incidents, pending watchlist reports, and publicly monitored news sources.
-        </p>
       </div>
 
       {/* Tabs */}

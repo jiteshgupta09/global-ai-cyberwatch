@@ -5,11 +5,6 @@ export function MethodologyPage() {
         <h1 className="font-display text-2xl font-bold text-[#F3F6FA]">
           Methodology & Transparency
         </h1>
-        <p className="mt-1.5 text-sm text-[#AAB9CC] leading-relaxed">
-          Global AI CyberWatch tracks publicly reported major AI-related cyberattacks from trusted
-          news organizations and official cybersecurity advisories. It does not measure every
-          cyberattack occurring worldwide.
-        </p>
       </div>
 
       <section className="bg-[#121E30] border border-[#26364B] rounded p-6 space-y-3 text-sm text-[#AAB9CC] leading-relaxed">
