@@ -1,8 +1,135 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T07:26:36Z",
+  "updated_at": "2026-12-31T15:37:52Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-E0388DE55F04",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "Australia",
+      "country_code": "AU",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "The firm said a number of critical systems were now operational and that inventory management was \"progressively improving\".",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T09:16:45Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Hindu Technology",
+        "headline": "Australia's Woolworths reveals massive sales hit after cyberattack",
+        "published_at": "2026-12-31T09:16:45Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Technology"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
+      "incident_id": "INC-9A2E18B98430",
+      "company_name": "ICICI Bank",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "ICICI Bank attributed Thursday’s digital banking outage to an internal technical issue and ruled out a cyber breach. Customers reported problems accessing the iMobile application and online banking, while Downdetector logged rising complaints by 12:49 pm. Reports included application failures, login difficulties, online banking access problems, and delayed visibility of some third-party credit-card payments.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T07:22:21Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Major operational outage; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "The Economic Times Banking",
+        "headline": "ICICI Bank outage: Internal technical issue, not cyber breach, says lender",
+        "published_at": "2026-12-31T07:22:21Z",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/icici-bank-services-down-multiple-customers-face-issues-with-online-banking-facility/articleshow/137191907.cms",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:economic_times_banking"
+      },
+      "corroborating_sources": [
+        {
+          "publisher": "Mint Money & Personal Finance",
+          "headline": "ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay",
+          "published_at": "2026-12-31T15:28:03Z",
+          "url": "https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Major operational outage",
+          "is_verified_link": true,
+          "discovery_channel": "rss:livemint_money"
+        },
+        {
+          "publisher": "NDTV Profit",
+          "headline": "ICICI Bank iMobile App, Net Banking Hit; Users See 'DDoS Attack Detected' Error",
+          "published_at": "2026-12-31T14:24:42Z",
+          "url": "https://www.ndtvprofit.com/business/icici-bank-imobile-app-net-banking-hit-users-see-ddos-attack-detected-error-12535113#publisher=newsstand",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:ndtv_profit"
+        },
+        {
+          "publisher": "CNBC-TV18 Technology",
+          "headline": "ICICI Bank clarifies digital banking outage was due to technical glitch, rules out cyber breach",
+          "published_at": "2026-12-31T14:11:57Z",
+          "url": "https://www.cnbctv18.com/personal-finance/icici-bank-clarifies-digital-banking-outage-was-due-to-technical-glitch-rules-out-cyber-breach-20063691.htm",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Major operational outage",
+          "is_verified_link": true,
+          "discovery_channel": "rss:cnbctv18_tech"
+        }
+      ],
+      "original_article_urls": [
+        "https://economictimes.indiatimes.com/industry/banking/finance/banking/icici-bank-services-down-multiple-customers-face-issues-with-online-banking-facility/articleshow/137191907.cms",
+        "https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html",
+        "https://www.ndtvprofit.com/business/icici-bank-imobile-app-net-banking-hit-users-see-ddos-attack-detected-error-12535113#publisher=newsstand",
+        "https://www.cnbctv18.com/personal-finance/icici-bank-clarifies-digital-banking-outage-was-due-to-technical-glitch-rules-out-cyber-breach-20063691.htm"
+      ],
+      "source_publication_names": [
+        "The Economic Times Banking",
+        "Mint Money & Personal Finance",
+        "NDTV Profit",
+        "CNBC-TV18 Technology"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
     {
       "incident_id": "INC-A2FC50660DB6",
       "company_name": "Zoho",
@@ -59,18 +186,30 @@
           "establishes": "Substantial corporate data breach; Security breach reported",
           "is_verified_link": true,
           "discovery_channel": "rss:thehindu_business"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+          "published_at": "2026-12-31T14:45:30Z",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "source_type": "news_publication",
+          "establishes": "Substantial corporate data breach; System compromise reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:bleepingcomputer"
         }
       ],
       "original_article_urls": [
         "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
         "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm",
-        "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+        "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+        "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
       ],
       "source_publication_names": [
         "Mint Companies",
         "CNBC-TV18 Technology",
         "The Hindu Business",
-        "The Hindu Technology"
+        "The Hindu Technology",
+        "BleepingComputer"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -120,15 +259,27 @@
           "establishes": "Security breach reported",
           "is_verified_link": true,
           "discovery_channel": "rss:livemint_companies"
+        },
+        {
+          "publisher": "The Hindu Technology",
+          "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "published_at": "2026-12-31T08:06:12Z",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+          "source_type": "news_publication",
+          "establishes": "Security breach reported; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:thehindu_tech"
         }
       ],
       "original_article_urls": [
         "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
-        "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+        "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
+        "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece"
       ],
       "source_publication_names": [
         "The Economic Times Tech",
-        "Mint Companies"
+        "Mint Companies",
+        "The Hindu Technology"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -1114,6 +1265,186 @@
   ],
   "watchlist": [
     {
+      "incident_id": "INC-FF142DE0B9D4",
+      "company_name": "ICICI Bank",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "DDoS / Malicious Traffic",
+      "attack_category": "General Cyberattack",
+      "incident_description": "The outage comes amid heightened cybersecurity concerns across India's banking sector, following a succession of incidents involving suspected unauthorised access, malicious traffic, compromised credentials and precautionary suspension of digital banking facilities",
+      "ai_involvement_status": "Suspected",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T14:07:22Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Major operational outage; Internet banking platform impacted",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "The Hindu Business",
+        "headline": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+        "published_at": "2026-12-31T14:07:22Z",
+        "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_business"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Business"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
+      "incident_id": "INC-D19C8ED5826A",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "Italy",
+      "country_code": "IT",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Italian luxury brand Brunello Cucinelli has received a ransom demand from hackers over allegedly stolen corporate data, which could expose customer and employee information.",
+      "ai_involvement_status": "Suspected",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T11:13:14Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Confirmed theft or exfiltration reported; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Mint Technology",
+        "headline": "Cyberattack scare in Italy: Brunello Cucinelli investigates data theft, CSE suspends digital services over holiday",
+        "published_at": "2026-12-31T11:13:14Z",
+        "url": "https://www.livemint.com/technology/tech-news/cyberattack-scare-in-italy-brunello-cucinelli-investigates-data-theft-cse-suspends-digital-services-over-holiday-11798715078788.html",
+        "source_type": "news_publication",
+        "establishes": "Confirmed theft or exfiltration reported; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:livemint_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.livemint.com/technology/tech-news/cyberattack-scare-in-italy-brunello-cucinelli-investigates-data-theft-cse-suspends-digital-services-over-holiday-11798715078788.html"
+      ],
+      "source_publication_names": [
+        "Mint Technology"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
+      "incident_id": "INC-238E8BF59D09",
+      "company_name": "Anthropic",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "ai_involvement_status": "Suspected",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T10:47:21Z",
+      "financial_loss": 100000.0,
+      "financial_currency": "USD",
+      "financial_loss_usd": 100000.0,
+      "financial_loss_classification": "estimated_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Zero-day exploitation reported; Unauthorized intrusion reported; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "SecurityWeek",
+        "headline": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+        "published_at": "2026-12-31T10:47:21Z",
+        "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+        "source_type": "news_publication",
+        "establishes": "Zero-day exploitation reported; Unauthorized intrusion reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:securityweek"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+      ],
+      "source_publication_names": [
+        "SecurityWeek"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
+      "incident_id": "INC-01A7D7A48254",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T08:24:09Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "cfo.economictimes.indiatimes.com",
+        "headline": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+        "published_at": "2026-12-31T08:24:09Z",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcGlJWVBXWXNkTUcxcW1fM184ajJNbmtJS3JNWDB5ZndZZEFpVTZJWTRKeVNjVWdfbnNwMnBubU4xWk1GLVhUSFU2SDlqRDN5QkJQbHJrWnNYdlZLeGxGcW10d0h3R1FzMk1GQnlWVTlrSlpiRnRxSlZyWUtyb1dFaDl0VHA4Qkw0ZzF0WHBZSWdXWF9zSkZoeDJwbUF2Tm5iUngzOV9CZURBNmxTX1dnTEU1cVRZMXljWUJEckE0M0dGaVRKZUxTd0N0T3JWaXZmbjBHejRWUVQ5YjFyR0xyVlhnYlpocU9BTVpFQW1KYl9ESjd0VjJKOERsblkwbUYtdTY2VGZwU1NuNVBE0gGSAkFVX3lxTE9QZFhzTUhyMlVFYlhNQjl0eUdMZ2dRczhaNmp3RDRRWFRZS2FKdk00MlhkeTdVcGdsX2JSS1FKWDg4dlJCVktJbnlrYUcwQnZ3aHBpcWdNUTNmMlBoSmttSmlwMDEzVVFGQWRTNkN3djh1ME9fdFFOOU9lM2hCa2FZVnpFVERMa01BOVFVNEVWZHZsYzhCbld2OEg4b2Fvci1MM0FzTm03MzB2dGNsWXVvMWQ5NmQzSjBwM1Vidkd0OWZEek5oczlMMjZ0LVo0cG5jWWVZSlp0MzRNalg0ZG5ZR2xQVlZhNnFlaTZHUTNkNXA2UE8wOGhSTHMyYVBHNmJuR21lMDBLcWlDLThqc3E1SlE?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcGlJWVBXWXNkTUcxcW1fM184ajJNbmtJS3JNWDB5ZndZZEFpVTZJWTRKeVNjVWdfbnNwMnBubU4xWk1GLVhUSFU2SDlqRDN5QkJQbHJrWnNYdlZLeGxGcW10d0h3R1FzMk1GQnlWVTlrSlpiRnRxSlZyWUtyb1dFaDl0VHA4Qkw0ZzF0WHBZSWdXWF9zSkZoeDJwbUF2Tm5iUngzOV9CZURBNmxTX1dnTEU1cVRZMXljWUJEckE0M0dGaVRKZUxTd0N0T3JWaXZmbjBHejRWUVQ5YjFyR0xyVlhnYlpocU9BTVpFQW1KYl9ESjd0VjJKOERsblkwbUYtdTY2VGZwU1NuNVBE0gGSAkFVX3lxTE9QZFhzTUhyMlVFYlhNQjl0eUdMZ2dRczhaNmp3RDRRWFRZS2FKdk00MlhkeTdVcGdsX2JSS1FKWDg4dlJCVktJbnlrYUcwQnZ3aHBpcWdNUTNmMlBoSmttSmlwMDEzVVFGQWRTNkN3djh1ME9fdFFOOU9lM2hCa2FZVnpFVERMa01BOVFVNEVWZHZsYzhCbld2OEg4b2Fvci1MM0FzTm03MzB2dGNsWXVvMWQ5NmQzSjBwM1Vidkd0OWZEek5oczlMMjZ0LVo0cG5jWWVZSlp0MzRNalg0ZG5ZR2xQVlZhNnFlaTZHUTNkNXA2UE8wOGhSTHMyYVBHNmJuR21lMDBLcWlDLThqc3E1SlE?oc=5"
+      ],
+      "source_publication_names": [
+        "cfo.economictimes.indiatimes.com"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
       "incident_id": "INC-FD0F46EC51AF",
       "company_name": "Microsoft",
       "company_website": null,
@@ -1604,12 +1935,25 @@
         "is_verified_link": true,
         "discovery_channel": "rss:cnbctv18_tech"
       },
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        {
+          "publisher": "The Hacker News",
+          "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "published_at": "2026-12-31T08:51:31Z",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "source_type": "news_publication",
+          "establishes": "Customer or proprietary source code exposure; Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:thehackernews"
+        }
+      ],
       "original_article_urls": [
-        "https://www.cnbctv18.com/videos/technology/google-gemini-ai-code-theft-cyber-security-concerns-anthropic-data-test-artificial-intelligence-20062772.htm"
+        "https://www.cnbctv18.com/videos/technology/google-gemini-ai-code-theft-cyber-security-concerns-anthropic-data-test-artificial-intelligence-20062772.htm",
+        "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
       ],
       "source_publication_names": [
-        "CNBC-TV18 Technology"
+        "CNBC-TV18 Technology",
+        "The Hacker News"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -3212,6 +3556,51 @@
         "TheBanker.com"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-371238DB5FD7",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: HSBC, Deutsche Bank, and 180 other banks targeted by AI-powered malware",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2026-12-02",
+      "publication_date": "2026-12-02T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Escudo Digital",
+        "headline": "HSBC, Deutsche Bank, and 180 other banks targeted by AI-powered malware",
+        "published_at": "2026-12-02T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUVwbFVJckFlQUFFbkpMRm16TXVfTzFVYVlQTEVxd2pRSjB4Q2FIc2xtZ0g1N2U3blRlU193RTlCX3pDV3c2VklESGFkWVNpVkhJV0NEWmhRblhSdDBONW9ERkdpY1FXMVY5Q01KcDFVS2xBaXNGLThheXhPWDJxbDdBUUNhTnpCOF9pR01WOWQxWi1oQ1VGTENMb1piQWNrZ1VaLUE2Yi1rd1hrUmdrZFdJeHJUQzluVkdDOVdn?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_financial_fraud"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUVwbFVJckFlQUFFbkpMRm16TXVfTzFVYVlQTEVxd2pRSjB4Q2FIc2xtZ0g1N2U3blRlU193RTlCX3pDV3c2VklESGFkWVNpVkhJV0NEWmhRblhSdDBONW9ERkdpY1FXMVY5Q01KcDFVS2xBaXNGLThheXhPWDJxbDdBUUNhTnpCOF9pR01WOWQxWi1oQ1VGTENMb1piQWNrZ1VaLUE2Yi1rd1hrUmdrZFdJeHJUQzluVkdDOVdn?oc=5"
+      ],
+      "source_publication_names": [
+        "Escudo Digital"
+      ],
+      "last_verified_at": "2026-12-31T15:44:38Z"
     },
     {
       "incident_id": "INC-7E0AB12A910E",
