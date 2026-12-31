@@ -161,6 +161,7 @@ export function IndustryLossesBar({rows, onSelectIndustry}: IndustryChartProps) 
             const industry = extractIndustry(entry);
             if (industry && onSelectIndustry) onSelectIndustry(industry);
           }}
+          style={{cursor: onSelectIndustry ? 'pointer' : 'default'}}
         />
       </BarChart>
     </ResponsiveContainer>
@@ -180,6 +181,7 @@ export function IndustrySeverityStackedBar({rows, onSelectIndustry}: IndustryCha
     const industry = extractIndustry(entry);
     if (industry && onSelectIndustry) onSelectIndustry(industry);
   };
+  const barStyle = {cursor: onSelectIndustry ? 'pointer' : 'default'};
   return (
     <ResponsiveContainer width="100%" height={280}>
       <BarChart data={active} margin={{top: 8, right: 16, left: 0, bottom: 28}}>
@@ -195,10 +197,10 @@ export function IndustrySeverityStackedBar({rows, onSelectIndustry}: IndustryCha
         <YAxis allowDecimals={false} tick={{fill: '#9AAABD', fontSize: 11}} stroke="#26364B" />
         <Tooltip contentStyle={TOOLTIP_STYLE} cursor={{fill: '#19283C'}} />
         <Legend wrapperStyle={{fontSize: '11px'}} />
-        <Bar dataKey="critical" stackId="sev" name="Critical" fill="#FF4D5A" onClick={handleSelect} />
-        <Bar dataKey="high" stackId="sev" name="High" fill="#FF9F43" onClick={handleSelect} />
-        <Bar dataKey="medium" stackId="sev" name="Medium" fill="#F5C451" onClick={handleSelect} />
-        <Bar dataKey="low" stackId="sev" name="Low" fill="#36C99A" radius={[3, 3, 0, 0]} onClick={handleSelect} />
+        <Bar dataKey="critical" stackId="sev" name="Critical" fill="#FF4D5A" onClick={handleSelect} style={barStyle} />
+        <Bar dataKey="high" stackId="sev" name="High" fill="#FF9F43" onClick={handleSelect} style={barStyle} />
+        <Bar dataKey="medium" stackId="sev" name="Medium" fill="#F5C451" onClick={handleSelect} style={barStyle} />
+        <Bar dataKey="low" stackId="sev" name="Low" fill="#36C99A" radius={[3, 3, 0, 0]} onClick={handleSelect} style={barStyle} />
       </BarChart>
     </ResponsiveContainer>
   );

@@ -4,7 +4,7 @@ import type {IncidentRecord, SourceArticle} from '../types/intelligence';
 import {
   financialClassLabel,
   formatDateShort,
-  formatDateTimeUtc,
+  formatDateTimeIst,
   formatFinancialRecord,
   formatUsd,
   severityTextClass,
@@ -183,7 +183,7 @@ export function CompanyDrillDown({
             <div>
               <dt className="text-[#9AAABD]">Last Verified</dt>
               <dd className="mt-1 font-mono text-[#F3F6FA] tabular-nums">
-                {formatDateTimeUtc(incident.last_verified_at)}
+                {formatDateTimeIst(incident.last_verified_at)}
               </dd>
             </div>
           </dl>
