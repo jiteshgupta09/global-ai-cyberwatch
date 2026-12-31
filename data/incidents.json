@@ -1,8 +1,53 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T15:37:52Z",
+  "updated_at": "2026-12-31T21:33:40Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-035BA2C833ED",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T15:49:47Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Multi-million scale impact reported; Confirmed theft or exfiltration reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "BleepingComputer",
+        "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "published_at": "2026-12-31T15:49:47Z",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Multi-million scale impact reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:bleepingcomputer"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "source_publication_names": [
+        "BleepingComputer"
+      ],
+      "last_verified_at": "2026-12-31T21:39:28Z"
+    },
     {
       "incident_id": "INC-E0388DE55F04",
       "company_name": "Undisclosed Organisation",
@@ -269,17 +314,29 @@
           "establishes": "Security breach reported; Active cyberattack reported",
           "is_verified_link": true,
           "discovery_channel": "rss:thehindu_tech"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "published_at": "2026-12-31T16:14:11Z",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "source_type": "news_publication",
+          "establishes": "Proprietary AI model code exfiltration; Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:bleepingcomputer"
         }
       ],
       "original_article_urls": [
         "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
         "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
-        "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece"
+        "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+        "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
       ],
       "source_publication_names": [
         "The Economic Times Tech",
         "Mint Companies",
-        "The Hindu Technology"
+        "The Hindu Technology",
+        "BleepingComputer"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -1310,6 +1367,51 @@
       "last_verified_at": "2026-12-31T15:44:38Z"
     },
     {
+      "incident_id": "INC-2FE39A094EBA",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Dutch bank halts new account openings over cyberattack fears",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T11:15:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "samaa.tv",
+        "headline": "Dutch bank halts new account openings over cyberattack fears",
+        "published_at": "2026-12-31T11:15:00Z",
+        "url": "https://www.samaa.tv/2087363164-dutch-bank-halts-new-account-openings-over-cyberattack-fears",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.samaa.tv/2087363164-dutch-bank-halts-new-account-openings-over-cyberattack-fears"
+      ],
+      "source_publication_names": [
+        "samaa.tv"
+      ],
+      "last_verified_at": "2026-12-31T21:39:28Z"
+    },
+    {
       "incident_id": "INC-D19C8ED5826A",
       "company_name": "Undisclosed Organisation",
       "company_website": null,
@@ -1398,6 +1500,51 @@
         "SecurityWeek"
       ],
       "last_verified_at": "2026-12-31T15:44:38Z"
+    },
+    {
+      "incident_id": "INC-43432EED97B2",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Telecommunications",
+      "attack_type": "Data Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported data breach incident: Zen Internet becomes latest united kingdom broadband ISP to suffer data breach",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "high",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T09:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Substantial corporate data breach; Security breach reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "ispreview.co.uk",
+        "headline": "Zen Internet becomes latest united kingdom broadband ISP to suffer data breach",
+        "published_at": "2026-12-31T09:00:00Z",
+        "url": "https://www.ispreview.co.uk/index.php/2026/12/zen-internet-becomes-latest-uk-broadband-isp-to-suffer-data-breach.html",
+        "source_type": "news_publication",
+        "establishes": "Substantial corporate data breach; Security breach reported",
+        "is_verified_link": true,
+        "discovery_channel": "gdelt_doc_2_0"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.ispreview.co.uk/index.php/2026/12/zen-internet-becomes-latest-uk-broadband-isp-to-suffer-data-breach.html"
+      ],
+      "source_publication_names": [
+        "ispreview.co.uk"
+      ],
+      "last_verified_at": "2026-12-31T21:39:28Z"
     },
     {
       "incident_id": "INC-01A7D7A48254",
@@ -1845,12 +1992,25 @@
         "is_verified_link": true,
         "discovery_channel": "rss:gnews_ai_cyber_global"
       },
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        {
+          "publisher": "WUSF",
+          "headline": "After AI cyberattack, Orlando Health's medical record system moves toward recovery",
+          "published_at": "2026-12-31T15:18:00Z",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_ai_cyber_global"
+        }
+      ],
       "original_article_urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaG15MkJ2YmQ5dUkzVnlRcGdFOW9vbDlWZm82anVKMXhjUDJQbElGZWpvQWVHOXN5bFZjNVdLVDNpS1RDaWxWMnluQnpsdUdxWTRVUlF3cnBob05CWmNGazdEWGlRd0pFUVlmd19EZlVObUU4VnVKOHhTOE12WXFTdFhXQWJIeVU4T21qRk1fd3VvSGJyMVdWNlkyNGZ3SEtMdVBicFJaaXZ2ZDV0dFNWZ3ItZjhqTzMzTnJkREo2UnE?oc=5"
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaG15MkJ2YmQ5dUkzVnlRcGdFOW9vbDlWZm82anVKMXhjUDJQbElGZWpvQWVHOXN5bFZjNVdLVDNpS1RDaWxWMnluQnpsdUdxWTRVUlF3cnBob05CWmNGazdEWGlRd0pFUVlmd19EZlVObUU4VnVKOHhTOE12WXFTdFhXQWJIeVU4T21qRk1fd3VvSGJyMVdWNlkyNGZ3SEtMdVBicFJaaXZ2ZDV0dFNWZ3ItZjhqTzMzTnJkREo2UnE?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5"
       ],
       "source_publication_names": [
-        "Central Florida Public Media"
+        "Central Florida Public Media",
+        "WUSF"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -2642,7 +2802,7 @@
       "attack_type": "Banking / Financial Cyberattack",
       "attack_category": "General Cyberattack",
       "incident_description": "Publicly reported banking / financial cyberattack incident: Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
-      "ai_involvement_status": "Unverified",
+      "ai_involvement_status": "Suspected",
       "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
       "severity": "critical",
       "incident_date": "2026-12-28",
@@ -2666,12 +2826,25 @@
         "is_verified_link": true,
         "discovery_channel": "rss:gnews_india_bank_cyber"
       },
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        {
+          "publisher": "Livemint",
+          "headline": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit?",
+          "published_at": "2026-12-24T16:12:15Z",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYk9NM1BMcWdKNkJDMFhqcWxlVV9QSnNvZ1lVdGc4TnFRTnBfaFRpM1UyWlJPZ1dmVkhJTlpZS3B0LUNxaDhyMkVxVjAxUEFmNDAzZ0M4amp4Y2hPSVppbnltRHJfSEpGVG9lNGVodDJYWEZGOE5WTVozcnRSVEloRDFBRmZyOWJXVjdGRDY5MW5XaFRIaVI1SUozRHF4YUQ3R0FDaFpIcGQ2TE5uYWFFNWZsRF8yYlduMWlnZkZJR1VBQktXaVlKRWExTmtvZkY1OTVMbVZqalo4YTIwSGhUZ1ZScVBacUxvOUVhMEozONIB9AFBVV95cUxNYmE5OHhsRDZ1VXR2VmdQaUNvR0tSZWFTNE95dnYwd0UzeTctME5KMldmQjIxZk5Ba0pDOU9yZThIZkNKc1dNSXMwWTJmVzJpR3h5Q3l2Y2c5d3lfdlhxQkYxWHlNc1V1ZEU4c3FzRjhSR3lmMnNFTW5xX2dUeXBoZExSMVk1ME5oTmczcEZNaHJTR1doaGxRSnl4SjZyQm80R2NRTnhtVVVyb1VwT2EyZDl5SDZ2SW4zb0VDQ054Vl8xOURqM0gwMXg3T0ZCTVc1QS0yN2NjQ0VSMEptVVE3MHZodWZBMjVlRHNLTUsyZ1A5N1Bt?oc=5",
+          "source_type": "news_publication",
+          "establishes": "Financial institution compromise; Active cyberattack reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:gnews_india_bank_cyber"
+        }
+      ],
       "original_article_urls": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5"
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYk9NM1BMcWdKNkJDMFhqcWxlVV9QSnNvZ1lVdGc4TnFRTnBfaFRpM1UyWlJPZ1dmVkhJTlpZS3B0LUNxaDhyMkVxVjAxUEFmNDAzZ0M4amp4Y2hPSVppbnltRHJfSEpGVG9lNGVodDJYWEZGOE5WTVozcnRSVEloRDFBRmZyOWJXVjdGRDY5MW5XaFRIaVI1SUozRHF4YUQ3R0FDaFpIcGQ2TE5uYWFFNWZsRF8yYlduMWlnZkZJR1VBQktXaVlKRWExTmtvZkY1OTVMbVZqalo4YTIwSGhUZ1ZScVBacUxvOUVhMEozONIB9AFBVV95cUxNYmE5OHhsRDZ1VXR2VmdQaUNvR0tSZWFTNE95dnYwd0UzeTctME5KMldmQjIxZk5Ba0pDOU9yZThIZkNKc1dNSXMwWTJmVzJpR3h5Q3l2Y2c5d3lfdlhxQkYxWHlNc1V1ZEU4c3FzRjhSR3lmMnNFTW5xX2dUeXBoZExSMVk1ME5oTmczcEZNaHJTR1doaGxRSnl4SjZyQm80R2NRTnhtVVVyb1VwT2EyZDl5SDZ2SW4zb0VDQ054Vl8xOURqM0gwMXg3T0ZCTVc1QS0yN2NjQ0VSMEptVVE3MHZodWZBMjVlRHNLTUsyZ1A5N1Bt?oc=5"
       ],
       "source_publication_names": [
-        "Kotak Neo"
+        "Kotak Neo",
+        "Livemint"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
