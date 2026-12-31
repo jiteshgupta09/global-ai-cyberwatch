@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T04:18:22Z",
+  "updated_at": "2026-12-31T07:26:36Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
     {
@@ -49,15 +49,28 @@
           "establishes": "Substantial corporate data breach; System compromise reported",
           "is_verified_link": true,
           "discovery_channel": "rss:cnbctv18_tech"
+        },
+        {
+          "publisher": "The Hindu Business",
+          "headline": "Zoho reports data breach, says customer passwords not exposed",
+          "published_at": "2026-12-31T05:48:33Z",
+          "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+          "source_type": "news_publication",
+          "establishes": "Substantial corporate data breach; Security breach reported",
+          "is_verified_link": true,
+          "discovery_channel": "rss:thehindu_business"
         }
       ],
       "original_article_urls": [
         "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
-        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
+        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm",
+        "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
       ],
       "source_publication_names": [
         "Mint Companies",
-        "CNBC-TV18 Technology"
+        "CNBC-TV18 Technology",
+        "The Hindu Business",
+        "The Hindu Technology"
       ],
       "last_verified_at": "2026-12-31T04:18:36Z"
     },
@@ -1100,6 +1113,141 @@
     }
   ],
   "watchlist": [
+    {
+      "incident_id": "INC-FD0F46EC51AF",
+      "company_name": "Microsoft",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Healthcare and Pharmaceuticals",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Mustafa Suleyman also predicted a cyberattack on critical infrastructure and said a disaster would push world leaders to agree to a pause on AI development",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T04:17:51Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Critical infrastructure disruption; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "The Hindu Technology",
+        "headline": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+        "published_at": "2026-12-31T04:17:51Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece",
+        "source_type": "news_publication",
+        "establishes": "Critical infrastructure disruption; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Technology"
+      ],
+      "last_verified_at": "2026-12-31T07:32:39Z"
+    },
+    {
+      "incident_id": "INC-A287B5FD1CC3",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "From the largest crypto heist on record to AI advances affecting current cryptographic standards, 2026 was an eventful year in the crypto sector",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T03:44:45Z",
+      "financial_loss": 6300000000.0,
+      "financial_currency": "USD",
+      "financial_loss_usd": 6300000000.0,
+      "financial_loss_classification": "estimated_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Billion-scale exposure or impact reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "The Hindu Technology",
+        "headline": "Crypto in 2026: From a $6.3 billion Binance hack to Bitcoin’s fall",
+        "published_at": "2026-12-31T03:44:45Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece",
+        "source_type": "news_publication",
+        "establishes": "Billion-scale exposure or impact reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehindu_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece"
+      ],
+      "source_publication_names": [
+        "The Hindu Technology"
+      ],
+      "last_verified_at": "2026-12-31T07:32:39Z"
+    },
+    {
+      "incident_id": "INC-920EFC930B6A",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2026-12-31",
+      "publication_date": "2026-12-31T01:02:16Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "ABC7 Chicago",
+        "headline": "After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert",
+        "published_at": "2026-12-31T01:02:16Z",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTjSAdQBQVVfeXFMTVI3UVhTQ2VvblhKMzNHZEozMFdOM3FwVWRVN2J2VXNqME0wVmZ4OVh6RS1DSVZzU0JSbE84Rk15RHB2WF9Ia3V3Uk9CZ2hKQUtKaWJqR2IwVXVVRlNxT0VRd292VUdfZkFPaEhCRFlXd3ZQSXN2QTdVRFotUmhlS084Z2U1NnFTYThGVFJuYUs0di05TmdoeFdpRjgwUGwzOGlmMFZQT3h5UGFZazlIZTc0dHl3dE83RFpaRkhBUmhEeFJkRG0wWnROcDRvZkxyc3kzaEM?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTjSAdQBQVVfeXFMTVI3UVhTQ2VvblhKMzNHZEozMFdOM3FwVWRVN2J2VXNqME0wVmZ4OVh6RS1DSVZzU0JSbE84Rk15RHB2WF9Ia3V3Uk9CZ2hKQUtKaWJqR2IwVXVVRlNxT0VRd292VUdfZkFPaEhCRFlXd3ZQSXN2QTdVRFotUmhlS084Z2U1NnFTYThGVFJuYUs0di05TmdoeFdpRjgwUGwzOGlmMFZQT3h5UGFZazlIZTc0dHl3dE83RFpaRkhBUmhEeFJkRG0wWnROcDRvZkxyc3kzaEM?oc=5"
+      ],
+      "source_publication_names": [
+        "ABC7 Chicago"
+      ],
+      "last_verified_at": "2026-12-31T07:32:39Z"
+    },
     {
       "incident_id": "INC-69F2A412EAA0",
       "company_name": "Undisclosed Organisation",
@@ -3989,6 +4137,51 @@
         "Help Net Security"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-A2270944C429",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Deepfake Voice & Video Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported deepfake voice & video fraud incident: Deepfake CEOs, stolen lawyer identities fuel alleged $129M fraud",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
+      "severity": "critical",
+      "incident_date": "2026-11-08",
+      "publication_date": "2026-11-08T08:00:00Z",
+      "financial_loss": 129000000.0,
+      "financial_currency": "USD",
+      "financial_loss_usd": 129000000.0,
+      "financial_loss_classification": "confirmed_direct_loss",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Confirmed theft or exfiltration reported; Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Biometric Update",
+        "headline": "Deepfake CEOs, stolen lawyer identities fuel alleged $129M fraud",
+        "published_at": "2026-11-08T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMXVSaHJCSmhXbHQwbkJJc1FQbWExeHZ3aXpCSkxLOHgtZ3BWc2s1ZE9nb0RvNE0xQ0F2M1pqRXBjaEdJMVZPUjdiMWdYWnUxWkZDcVNEY3daZHpWZkg5b1RTR29jOEhGdlQ3ZEZJajg4QmUyU1dzR3VoOVJRQk1QTlZXeUdNQWJWdVllQ2w0NUFqX1poN1J2R1dHNUkwY2xqQUY0?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Confirmed theft or exfiltration reported; Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_financial_fraud"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMXVSaHJCSmhXbHQwbkJJc1FQbWExeHZ3aXpCSkxLOHgtZ3BWc2s1ZE9nb0RvNE0xQ0F2M1pqRXBjaEdJMVZPUjdiMWdYWnUxWkZDcVNEY3daZHpWZkg5b1RTR29jOEhGdlQ3ZEZJajg4QmUyU1dzR3VoOVJRQk1QTlZXeUdNQWJWdVllQ2w0NUFqX1poN1J2R1dHNUkwY2xqQUY0?oc=5"
+      ],
+      "source_publication_names": [
+        "Biometric Update"
+      ],
+      "last_verified_at": "2026-12-31T07:32:39Z"
     },
     {
       "incident_id": "INC-700E99CC9342",
