@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-30T19:32:55Z",
+  "updated_at": "2026-12-31T00:41:14Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
     {
@@ -1823,7 +1823,8 @@
         "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5"
       ],
       "source_publication_names": [
-        "Bloomberg.com"
+        "Bloomberg.com",
+        "Bloomberg"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
@@ -2257,6 +2258,51 @@
         "News On AIR"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-4DEB9E762132",
+      "company_name": "Principal",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: Principal says AI cyberattack caused outage affecting millions",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-18",
+      "publication_date": "2026-12-18T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Multi-million scale impact reported; Major operational outage; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "KCCI",
+        "headline": "Principal says AI cyberattack caused outage affecting millions",
+        "published_at": "2026-12-18T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHJTTERfRlhjUGhCbVQ5eGxCbVQ5RnlkaFZzNGh4cW1VUm96QVNseVNRemJZRmJ5WFpPMEhPRHFBaTF0QnhaWXVPcW9qZk1WYzNvU3NXTEs2ZzFGbXhNSGRUdG1fRnllRlBJSmVxajdNWG1iQ0xuNjZMMF92c1F6ZzJsN1BMTloyTW9lM1BpU21IUGJTNEtXTkZwU0lMNnljYXc?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Multi-million scale impact reported; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHJTTERfRlhjUGhCbVQ5eGxCbVQ5RnlkaFZzNGh4cW1VUm96QVNseVNRemJZRmJ5WFpPMEhPRHFBaTF0QnhaWXVPcW9qZk1WYzNvU3NXTEs2ZzFGbXhNSGRUdG1fRnllRlBJSmVxajdNWG1iQ0xuNjZMMF92c1F6ZzJsN1BMTloyTW9lM1BpU21IUGJTNEtXTkZwU0lMNnljYXc?oc=5"
+      ],
+      "source_publication_names": [
+        "KCCI"
+      ],
+      "last_verified_at": "2026-12-31T00:48:03Z"
     },
     {
       "incident_id": "INC-1FB17F9D34E3",
