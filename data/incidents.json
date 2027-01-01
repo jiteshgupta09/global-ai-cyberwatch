@@ -1,8 +1,53 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T09:49:19Z",
+  "updated_at": "2027-01-01T17:57:45Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-D7EFAA6C43D7",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2027-01-01",
+      "publication_date": "2027-01-01T13:31:39Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Unauthorized intrusion reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "BleepingComputer",
+        "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "published_at": "2027-01-01T13:31:39Z",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "source_type": "news_publication",
+        "establishes": "Unauthorized intrusion reported; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:bleepingcomputer"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+      ],
+      "source_publication_names": [
+        "BleepingComputer"
+      ],
+      "last_verified_at": "2027-01-01T18:04:34Z"
+    },
     {
       "incident_id": "INC-460E669B4C61",
       "company_name": "ICICI Bank",
@@ -1456,6 +1501,51 @@
     }
   ],
   "watchlist": [
+    {
+      "incident_id": "INC-552746252377",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: Another US State Has Declared an AI-Powered Cyberattack Emergency",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "medium",
+      "incident_date": "2027-01-01",
+      "publication_date": "2027-01-01T13:51:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Business Insider",
+        "headline": "Another US State Has Declared an AI-Powered Cyberattack Emergency",
+        "published_at": "2027-01-01T13:51:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2M3NVVyVmlHcFVwWm84NHltN29vVm9hd3FnRVNRWXJwbjl5SGJQZFVkNnNET0J3V3JCbno2SWJDaGRKOEJPNklQcVZ1QzRRc21RZGNrZF9VNHR6cGs3Wkl3ZU0xYnJ0d0w1b3M4MlUxa0tmUlZCNFlicEJxbXhNbzZBa2dDWG9R?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2M3NVVyVmlHcFVwWm84NHltN29vVm9hd3FnRVNRWXJwbjl5SGJQZFVkNnNET0J3V3JCbno2SWJDaGRKOEJPNklQcVZ1QzRRc21RZGNrZF9VNHR6cGs3Wkl3ZU0xYnJ0d0w1b3M4MlUxa0tmUlZCNFlicEJxbXhNbzZBa2dDWG9R?oc=5"
+      ],
+      "source_publication_names": [
+        "Business Insider"
+      ],
+      "last_verified_at": "2027-01-01T18:04:34Z"
+    },
     {
       "incident_id": "INC-82A373D51742",
       "company_name": "Undisclosed Organisation",
