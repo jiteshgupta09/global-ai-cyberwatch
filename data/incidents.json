@@ -1,8 +1,98 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T02:11:25Z",
+  "updated_at": "2027-01-01T09:49:19Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-460E669B4C61",
+      "company_name": "ICICI Bank",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "ICICI Bank has restored its iMobile app and digital banking services after an hours-long outage on December 31 disrupted logins, account access and online transactions. The bank attributed the disruption to an internal technical issue and ruled out a cyber breach.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2027-01-01",
+      "publication_date": "2027-01-01T07:09:24Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Major operational outage; Security breach reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "Mint Technology",
+        "headline": "ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption",
+        "published_at": "2027-01-01T07:09:24Z",
+        "url": "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:livemint_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html"
+      ],
+      "source_publication_names": [
+        "Mint Technology"
+      ],
+      "last_verified_at": "2027-01-01T09:56:01Z"
+    },
+    {
+      "incident_id": "INC-BA127B9CEC74",
+      "company_name": "Microsoft",
+      "company_website": null,
+      "country": "United States",
+      "country_code": "US",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Technology and Software",
+      "attack_type": "Cyber Intrusion / Breach",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "ai_involvement_status": "Confirmed",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2027-01-01",
+      "publication_date": "2027-01-01T07:02:29Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Security breach reported; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "high",
+      "primary_source": {
+        "publisher": "The Hacker News",
+        "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "published_at": "2027-01-01T07:02:29Z",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "source_type": "news_publication",
+        "establishes": "Security breach reported; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:thehackernews"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      ],
+      "source_publication_names": [
+        "The Hacker News"
+      ],
+      "last_verified_at": "2027-01-01T09:56:01Z"
+    },
     {
       "incident_id": "INC-035BA2C833ED",
       "company_name": "Undisclosed Organisation",
@@ -1093,6 +1183,51 @@
         "The Guardian Technology"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-9BE4B2148C64",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2026-12-25",
+      "publication_date": "2026-12-25T09:10:55Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "Livemint",
+        "headline": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
+        "published_at": "2026-12-25T09:10:55Z",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa1IzQW05blVwRFJ6Q0lMQUNLVFRMZW40R2Zic1U4LUl2cEFScVBlRTVjRUxlX2Z6SjEwUDI5d1Y4LTlRRTN5Wk5BSFgwZFVIODdLeFlYdl9xRUh0OFU5QUxzZEg0MDBramZXRjgzSmRfRUwyQ3JhWGNwcG5hVGY0TDBlZk5ZVVhsZWM4c1c0RXVpMEVTZHg5VmFHY2VPeUlyLTN3c1c1RUZtNEZCc2l1am1mbmt5VGw1N20tbF9Ock1kYVFqZXlGdWFoYW5qVXhxYW1sSnFfb3U4MHc3WHJEODRMNmNuWjYyNi1lMzBuZ05WNW1SOWV4UjlxaGlETzNSOVctYmRLak1yRnhFN09V?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa1IzQW05blVwRFJ6Q0lMQUNLVFRMZW40R2Zic1U4LUl2cEFScVBlRTVjRUxlX2Z6SjEwUDI5d1Y4LTlRRTN5Wk5BSFgwZFVIODdLeFlYdl9xRUh0OFU5QUxzZEg0MDBramZXRjgzSmRfRUwyQ3JhWGNwcG5hVGY0TDBlZk5ZVVhsZWM4c1c0RXVpMEVTZHg5VmFHY2VPeUlyLTN3c1c1RUZtNEZCc2l1am1mbmt5VGw1N20tbF9Ock1kYVFqZXlGdWFoYW5qVXhxYW1sSnFfb3U4MHc3WHJEODRMNmNuWjYyNi1lMzBuZ05WNW1SOWV4UjlxaGlETzNSOVctYmRLak1yRnhFN09V?oc=5"
+      ],
+      "source_publication_names": [
+        "Livemint"
+      ],
+      "last_verified_at": "2027-01-01T09:56:01Z"
     },
     {
       "incident_id": "INC-595A1BBE35FF",
@@ -2901,7 +3036,8 @@
       "source_publication_names": [
         "Kotak Neo",
         "Livemint",
-        "Bloomberg"
+        "Bloomberg",
+        "Bloomberg.com"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
     },
@@ -2950,6 +3086,51 @@
         "Bloomberg"
       ],
       "last_verified_at": "2026-12-30T12:09:15Z"
+    },
+    {
+      "incident_id": "INC-ECDD06DEABBE",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Healthcare and Pharmaceuticals",
+      "attack_type": "Unclassified AI-Related Cyber Incident",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported unclassified ai-related cyber incident incident: Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Article mentions AI alongside cyberattack terminology; requires manual confirmation",
+      "severity": "critical",
+      "incident_date": "2026-12-27",
+      "publication_date": "2026-12-27T08:44:10Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Healthcare operational impact; Major operational outage; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Security Affairs",
+        "headline": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+        "published_at": "2026-12-27T08:44:10Z",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Healthcare operational impact; Major operational outage",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_cyber_global"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5"
+      ],
+      "source_publication_names": [
+        "Security Affairs"
+      ],
+      "last_verified_at": "2027-01-01T09:56:01Z"
     },
     {
       "incident_id": "INC-20E8C921B9E0",
