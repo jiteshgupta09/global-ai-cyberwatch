@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T17:57:45Z",
+  "updated_at": "2027-01-01T23:28:03Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
     {
@@ -3967,6 +3967,51 @@
         "Kansas Reflector"
       ],
       "last_verified_at": "2026-12-30T05:36:40Z"
+    },
+    {
+      "incident_id": "INC-490B5C56EF27",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": null,
+      "country_code": null,
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Deepfake Voice & Video Fraud",
+      "attack_category": "AI-Enabled Attack",
+      "incident_description": "Publicly reported deepfake voice & video fraud incident: Biometric Deepfake Detection for Fintech: KYC, Liveness, and Fraud Controls",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "Matched 'deepfake' (AI-enabled attack technique)",
+      "severity": "low",
+      "incident_date": "2026-12-08",
+      "publication_date": "2026-12-08T08:00:00Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial fraud reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "Resemble AI",
+        "headline": "Biometric Deepfake Detection for Fintech: KYC, Liveness, and Fraud Controls",
+        "published_at": "2026-12-08T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9URUtha1hZdmgxSXYtenNnd0c3WEhkRWhLQ0g3d0hrRTJQSldTaW8tMkFDNlROM0xCcmpoamFsUm1SQ1BHdFRZTWdmYmNWNnhGVHBQVGc4VTB1WklBY19BZFNHMzJ2ZzlieDA4aGFTVENWZEpaejk0R05wNlExOVE?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial fraud reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_ai_financial_fraud"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9URUtha1hZdmgxSXYtenNnd0c3WEhkRWhLQ0g3d0hrRTJQSldTaW8tMkFDNlROM0xCcmpoamFsUm1SQ1BHdFRZTWdmYmNWNnhGVHBQVGc4VTB1WklBY19BZFNHMzJ2ZzlieDA4aGFTVENWZEpaejk0R05wNlExOVE?oc=5"
+      ],
+      "source_publication_names": [
+        "Resemble AI"
+      ],
+      "last_verified_at": "2027-01-01T23:32:01Z"
     },
     {
       "incident_id": "INC-21CDF720C78F",
