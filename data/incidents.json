@@ -1,8 +1,53 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-02T03:39:28Z",
+  "updated_at": "2027-01-02T10:51:42Z",
   "description": "Verified major AI-related cyberattack incidents collected by Global AI CyberWatch. Only Confirmed and Reported incidents inside 'incidents' contribute to headline KPIs. Suspected or insufficient-evidence reports are isolated in 'watchlist'.",
   "incidents": [
+    {
+      "incident_id": "INC-81EC6941A7EE",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Other",
+      "attack_type": "Ransomware Attack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Craftsman Automation and its subsidiary DR Axion India Limited suffered a ransomware attack on January 1, impacting IT systems but leaving production unaffected.",
+      "ai_involvement_status": "Reported",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "medium",
+      "incident_date": "2027-01-02",
+      "publication_date": "2027-01-02T08:56:13Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Ransomware disruption; Active cyberattack reported",
+      "incident_status": "Active reporting",
+      "qualification_status": "qualified_major",
+      "confidence_level": "medium",
+      "primary_source": {
+        "publisher": "CNBC-TV18 Technology",
+        "headline": "Craftsman Automation, subsidiary hit by ransomware attack; production, dispatch unaffected",
+        "published_at": "2027-01-02T08:56:13Z",
+        "url": "https://www.cnbctv18.com/technology/craftsman-automation-subsidiary-hit-ransomware-attack-production-dispatch-unaffected-20064428.htm",
+        "source_type": "news_publication",
+        "establishes": "Ransomware disruption; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:cnbctv18_tech"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://www.cnbctv18.com/technology/craftsman-automation-subsidiary-hit-ransomware-attack-production-dispatch-unaffected-20064428.htm"
+      ],
+      "source_publication_names": [
+        "CNBC-TV18 Technology"
+      ],
+      "last_verified_at": "2027-01-02T10:58:24Z"
+    },
     {
       "incident_id": "INC-D7EFAA6C43D7",
       "company_name": "Undisclosed Organisation",
@@ -2430,6 +2475,51 @@
         "geo.tv"
       ],
       "last_verified_at": "2026-12-30T19:36:41Z"
+    },
+    {
+      "incident_id": "INC-80D21FC89666",
+      "company_name": "Undisclosed Organisation",
+      "company_website": null,
+      "country": "India",
+      "country_code": "IN",
+      "city": null,
+      "attacker_location": null,
+      "industry": "Banking and Financial Services",
+      "attack_type": "Banking / Financial Cyberattack",
+      "attack_category": "General Cyberattack",
+      "incident_description": "Publicly reported banking / financial cyberattack incident: OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
+      "ai_involvement_status": "Unverified",
+      "ai_involvement_evidence": "No explicit AI involvement cited in public reporting",
+      "severity": "critical",
+      "incident_date": "2026-12-30",
+      "publication_date": "2026-12-30T09:32:29Z",
+      "financial_loss": null,
+      "financial_currency": null,
+      "financial_loss_usd": null,
+      "financial_loss_classification": "undisclosed",
+      "exchange_rate_date": "2026-12-29",
+      "operational_impact": "Financial institution compromise; Active cyberattack reported",
+      "incident_status": "Pending verification",
+      "qualification_status": "watchlist_unverified",
+      "confidence_level": "low",
+      "primary_source": {
+        "publisher": "The Week",
+        "headline": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
+        "published_at": "2026-12-30T09:32:29Z",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
+        "source_type": "news_publication",
+        "establishes": "Financial institution compromise; Active cyberattack reported",
+        "is_verified_link": true,
+        "discovery_channel": "rss:gnews_india_bank_cyber"
+      },
+      "corroborating_sources": [],
+      "original_article_urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5"
+      ],
+      "source_publication_names": [
+        "The Week"
+      ],
+      "last_verified_at": "2027-01-02T10:58:24Z"
     },
     {
       "incident_id": "INC-8E1E0E93E43E",

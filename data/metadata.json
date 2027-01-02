@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
   "pipeline_status": "operational",
-  "last_successful_ingestion": "2027-01-02T03:39:28Z",
-  "last_successful_publication": "2027-01-02T03:39:28Z",
-  "last_run_at": "2027-01-02T03:39:28Z",
+  "last_successful_ingestion": "2027-01-02T10:51:42Z",
+  "last_successful_publication": "2027-01-02T10:51:42Z",
+  "last_run_at": "2027-01-02T10:51:42Z",
   "last_run_status": "partial",
-  "new_incidents_last_run": 0,
-  "new_watchlist_last_run": 2,
-  "articles_scanned_last_run": 1105,
-  "duplicates_skipped_last_run": 90,
+  "new_incidents_last_run": 1,
+  "new_watchlist_last_run": 1,
+  "articles_scanned_last_run": 850,
+  "duplicates_skipped_last_run": 88,
   "sources_checked": 33,
-  "sources_succeeded": 32,
-  "sources_failed": 1,
-  "gdelt_status": "partial",
+  "sources_succeeded": 31,
+  "sources_failed": 2,
+  "gdelt_status": "error",
   "rss_status": "ok",
   "expected_interval_minutes": 60,
   "exchange_rate_date": "2026-12-29",
@@ -36,28 +36,28 @@
       "name": "CISA Cybersecurity Advisories",
       "status": "ok",
       "items_fetched": 30,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "cisa_alerts": {
       "name": "CISA Alerts",
       "status": "ok",
       "items_fetched": 30,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "fbi_ic3_csa": {
       "name": "FBI IC3 Industry Alerts",
       "status": "ok",
       "items_fetched": 5,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "fbi_ic3_psa": {
       "name": "FBI IC3 Public Service Announcements",
       "status": "ok",
       "items_fetched": 5,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "enisa_news": {
@@ -71,193 +71,204 @@
       "name": "BleepingComputer",
       "status": "ok",
       "items_fetched": 15,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "thehackernews": {
       "name": "The Hacker News",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "securityweek": {
       "name": "SecurityWeek",
       "status": "ok",
       "items_fetched": 10,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "darkreading": {
       "name": "Dark Reading",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "cyberscoop": {
       "name": "CyberScoop",
       "status": "ok",
       "items_fetched": 10,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "krebsonsecurity": {
       "name": "KrebsOnSecurity",
       "status": "ok",
       "items_fetched": 10,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "bbc_tech": {
       "name": "BBC News Technology",
       "status": "ok",
       "items_fetched": 21,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "guardian_tech": {
       "name": "The Guardian Technology",
       "status": "ok",
       "items_fetched": 32,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "cnbc_tech": {
       "name": "CNBC Technology",
       "status": "ok",
       "items_fetched": 30,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "economic_times_banking": {
       "name": "The Economic Times Banking",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "economic_times_tech": {
       "name": "The Economic Times Tech",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "livemint_tech": {
       "name": "Mint Technology",
       "status": "ok",
       "items_fetched": 35,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "thehindu_business": {
       "name": "The Hindu Business",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "gnews_ai_cyber_global": {
       "name": "Google News: Global AI Cyberattacks",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "gnews_india_bank_cyber": {
       "name": "Google News: India Banking & AI Cyber",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "gnews_ai_financial_fraud": {
       "name": "Google News: Global AI Financial Fraud",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "thehindu_tech": {
       "name": "The Hindu Technology",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "toi_business": {
       "name": "Times of India Business",
       "status": "ok",
       "items_fetched": 20,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "toi_tech": {
       "name": "Times of India Tech",
       "status": "ok",
       "items_fetched": 20,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "ndtv_profit": {
       "name": "NDTV Profit",
       "status": "ok",
       "items_fetched": 20,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "gadgets360_tech": {
       "name": "Gadgets 360 (NDTV Tech)",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "ht_business": {
       "name": "Hindustan Times Business",
       "status": "ok",
-      "items_fetched": 10,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "items_fetched": 5,
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "livemint_companies": {
       "name": "Mint Companies",
       "status": "ok",
       "items_fetched": 35,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "moneycontrol_tech": {
       "name": "Moneycontrol Tech",
       "status": "ok",
       "items_fetched": 2,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "cnbctv18_finance": {
       "name": "CNBC-TV18 Finance",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "cnbctv18_tech": {
       "name": "CNBC-TV18 Technology",
       "status": "ok",
       "items_fetched": 40,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     },
     "livemint_money": {
       "name": "Mint Money & Personal Finance",
       "status": "ok",
       "items_fetched": 35,
-      "last_checked_at": "2027-01-02T03:45:08Z",
+      "last_checked_at": "2027-01-02T10:58:16Z",
       "error": null
     }
   },
   "recent_runs": [
+    {
+      "timestamp": "2027-01-02T10:51:42Z",
+      "status": "partial",
+      "articles_scanned": 850,
+      "new_incidents": 1,
+      "new_watchlist": 1,
+      "duplicates_skipped": 88,
+      "sources_succeeded": 31,
+      "sources_failed": 2,
+      "dataset_changed": true
+    },
     {
       "timestamp": "2027-01-02T03:39:28Z",
       "status": "partial",
