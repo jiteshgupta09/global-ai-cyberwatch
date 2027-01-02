@@ -184,7 +184,7 @@ export function OverviewPage({
         <GlobalThreatMap
           incidents={qualified}
           countriesRef={bundle.countries}
-          heightClass="h-[580px]"
+          heightClass="h-[340px] sm:h-[420px] lg:h-[500px] xl:h-[540px]"
           externalMode={mapPreset.mode}
           externalDays={mapPreset.days}
           namedOnly={mapPreset.namedOnly}

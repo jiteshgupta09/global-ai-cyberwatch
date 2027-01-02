@@ -1,14 +1,10 @@
-import {Menu, RefreshCw, Shield, X} from 'lucide-react';
+import {Menu, Shield, X} from 'lucide-react';
 import {useState} from 'react';
-import type {FreshnessLabel, PageId} from '../types/intelligence';
+import type {PageId} from '../types/intelligence';
 
 interface TopBarProps {
   activePage: PageId;
   onSelectPage: (page: PageId) => void;
-  onRefresh: () => void;
-  refreshing: boolean;
-  freshnessLabel: FreshnessLabel;
-  freshnessColorClass: string;
 }
 
 const NAV_ITEMS: Array<{id: PageId; label: string}> = [
@@ -25,10 +21,6 @@ const NAV_ITEMS: Array<{id: PageId; label: string}> = [
 export function TopBar({
   activePage,
   onSelectPage,
-  onRefresh,
-  refreshing,
-  freshnessLabel,
-  freshnessColorClass,
 }: TopBarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -85,27 +77,13 @@ export function TopBar({
           })}
         </nav>
 
-        {/* Actions */}
-        <div className="flex items-center gap-3 shrink-0">
-          <span
-            className={`hidden sm:inline text-xs font-semibold tracking-wide whitespace-nowrap ${freshnessColorClass}`}
-          >
-            {freshnessLabel}
-          </span>
-          <button
-            type="button"
-            onClick={onRefresh}
-            disabled={refreshing}
-            className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-[#F3F6FA] bg-[#121E30] border border-[#26364B] rounded hover:bg-[#19283C] hover:border-[#36A3FF]/60 transition-colors whitespace-nowrap shrink-0 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF]"
-          >
-            <RefreshCw className={`h-3.5 w-3.5 ${refreshing ? 'animate-spin' : ''}`} />
-            <span>{refreshing ? 'Refreshing' : 'Refresh Data'}</span>
-          </button>
+        {/* Mobile / Tablet Menu Toggle */}
+        <div className="flex items-center shrink-0 xl:hidden">
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="xl:hidden p-2 text-[#AAB9CC] hover:text-[#F3F6FA] rounded hover:bg-[#121E30] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF]"
+            className="p-2 text-[#AAB9CC] hover:text-[#F3F6FA] rounded hover:bg-[#121E30] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#36A3FF]"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>

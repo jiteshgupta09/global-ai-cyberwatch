@@ -13,10 +13,9 @@ import {OverviewPage} from './pages/OverviewPage';
 import {RiskRadarPage} from './pages/RiskRadarPage';
 import type {IncidentRecord, PageId} from './types/intelligence';
 import {getQualifiedIncidents, type CountrySummary} from './utils/analytics';
-import {computeFreshnessStatus} from './utils/formatters';
 
 export default function App() {
-  const {data, loading, refreshing, error, refresh} = useCyberWatchData();
+  const {data, loading, error, refresh} = useCyberWatchData();
   const [activePage, setActivePage] = useState<PageId>('map');
   const [selectedIncident, setSelectedIncident] = useState<IncidentRecord | null>(null);
   const [selectedCountry, setSelectedCountry] = useState<CountrySummary | null>(null);
@@ -38,17 +37,11 @@ export default function App() {
     );
   }, [selectedIncident, qualified]);
 
-  const freshness = computeFreshnessStatus(data?.metadata);
-
   return (
     <div className="min-h-screen bg-[#080D18] text-[#F3F6FA] flex flex-col">
       <TopBar
         activePage={activePage}
         onSelectPage={setActivePage}
-        onRefresh={refresh}
-        refreshing={refreshing}
-        freshnessLabel={freshness.label}
-        freshnessColorClass={freshness.colorClass}
       />
 
       <main className="flex-1 px-4 sm:px-6 lg:px-8 py-5 max-w-[1680px] w-full mx-auto">

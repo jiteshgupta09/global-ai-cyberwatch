@@ -28,7 +28,7 @@ const KEYLESS_OSM_TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 export function GlobalThreatMap({
   incidents,
   countriesRef,
-  heightClass = 'h-[520px]',
+  heightClass = 'h-[360px] sm:h-[440px] lg:h-[520px]',
   showControls = true,
   externalMode,
   externalDays,
@@ -42,11 +42,24 @@ export function GlobalThreatMap({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const layerGroupRef = useRef<L.LayerGroup | null>(null);
+  const hintTimerRef = useRef<number | null>(null);
 
   const [daysFilter, setDaysFilter] = useState<number | 'all'>('all');
   const [industryFilter, setIndustryFilter] = useState<string>('all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [viewMode, setViewMode] = useState<'markers' | 'clusters' | 'heatmap'>('heatmap');
+  const [isTouchDevice, setIsTouchDevice] = useState(false);
+  const [touchPanUnlocked, setTouchPanUnlocked] = useState(false);
+  const [scrollHint, setScrollHint] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return;
+    const mq = window.matchMedia('(pointer: coarse)');
+    const update = () => setIsTouchDevice(mq.matches);
+    update();
+    mq.addEventListener?.('change', update);
+    return () => mq.removeEventListener?.('change', update);
+  }, []);
 
   useEffect(() => {
     if (externalMode) setViewMode(externalMode);
@@ -93,8 +106,12 @@ export function GlobalThreatMap({
   // Initialize Leaflet map once
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
+    const container = containerRef.current;
+    const coarse =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(pointer: coarse)').matches);
 
-    const map = L.map(containerRef.current, {
+    const map = L.map(container, {
       center: [20, 10],
       zoom: 2,
       minZoom: 2,
@@ -102,6 +119,8 @@ export function GlobalThreatMap({
       worldCopyJump: true,
       zoomControl: true,
       attributionControl: true,
+      scrollWheelZoom: false,
+      dragging: !coarse,
     });
 
     L.tileLayer(KEYLESS_OSM_TILE_URL, {
@@ -114,12 +133,49 @@ export function GlobalThreatMap({
     mapRef.current = map;
     layerGroupRef.current = group;
 
+    const isMac =
+      typeof navigator !== 'undefined' && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
+    const zoomHint = isMac ? 'Use ⌘ + scroll to zoom the map' : 'Use Ctrl + scroll to zoom the map';
+    let lastWheelZoomAt = 0;
+
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.metaKey) {
+        e.preventDefault();
+        const now = Date.now();
+        if (now - lastWheelZoomAt > 220) {
+          lastWheelZoomAt = now;
+          if (e.deltaY < 0) map.zoomIn(1);
+          else if (e.deltaY > 0) map.zoomOut(1);
+        }
+        setScrollHint(null);
+      } else {
+        setScrollHint(zoomHint);
+        if (hintTimerRef.current) window.clearTimeout(hintTimerRef.current);
+        hintTimerRef.current = window.setTimeout(() => setScrollHint(null), 1600);
+      }
+    };
+
+    container.addEventListener('wheel', onWheel, {passive: false});
+
     return () => {
+      container.removeEventListener('wheel', onWheel);
+      if (hintTimerRef.current) window.clearTimeout(hintTimerRef.current);
       map.remove();
       mapRef.current = null;
       layerGroupRef.current = null;
     };
   }, []);
+
+  // Sync dragging state so touch devices can scroll past the map naturally by default
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    if (isTouchDevice && !touchPanUnlocked) {
+      map.dragging.disable();
+    } else {
+      map.dragging.enable();
+    }
+  }, [isTouchDevice, touchPanUnlocked]);
 
   // Re-render markers, clusters, or heatmap whenever data/filters/mode change
   useEffect(() => {
@@ -299,8 +355,25 @@ export function GlobalThreatMap({
         </div>
       )}
 
-      <div className={`relative w-full ${heightClass}`}>
+      <div className={`relative w-full ${heightClass} ${isTouchDevice && !touchPanUnlocked ? 'cw-touch-scroll' : ''}`}>
         <div ref={containerRef} className="h-full w-full z-0" />
+        {isTouchDevice && (
+          <button
+            type="button"
+            onClick={() => setTouchPanUnlocked((v) => !v)}
+            className="absolute top-2.5 right-2.5 z-[400] px-2.5 py-1.5 rounded text-[11px] font-semibold bg-[#0E1726]/95 border border-[#26364B] text-[#F3F6FA] hover:border-[#36A3FF]/60 transition-colors"
+            aria-pressed={touchPanUnlocked}
+          >
+            {touchPanUnlocked ? 'Lock map' : 'Move map'}
+          </button>
+        )}
+        {scrollHint && (
+          <div className="pointer-events-none absolute inset-x-4 top-3 z-[400] flex justify-center">
+            <span className="bg-[#0E1726]/92 border border-[#26364B] rounded px-3 py-1 text-[11.5px] font-medium text-[#F3F6FA]">
+              {scrollHint}
+            </span>
+          </div>
+        )}
         {countrySummaries.length === 0 && (
           <div className="pointer-events-none absolute inset-x-4 bottom-4 z-[400] flex justify-center">
             <div className="bg-[#0E1726]/95 border border-[#26364B] rounded px-4 py-2.5 text-xs text-[#9AAABD] max-w-lg text-center">

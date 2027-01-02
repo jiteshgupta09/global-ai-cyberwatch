@@ -2,7 +2,7 @@ import {useMemo} from 'react';
 import {GlobalThreatMap} from '../maps/GlobalThreatMap';
 import type {CyberWatchBundle, IncidentRecord} from '../types/intelligence';
 import {computeCountrySummaries, type CountrySummary} from '../utils/analytics';
-import {formatUsd} from '../utils/formatters';
+import {formatDateTimeIst, formatUsd} from '../utils/formatters';
 
 interface GlobalMapPageProps {
   bundle: CyberWatchBundle;
@@ -24,10 +24,16 @@ export function GlobalMapPage({
 
   return (
     <div className="space-y-6">
-      <div>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 className="font-display text-xl font-semibold text-[#F3F6FA]">
           Global AI Cyberattack Map
         </h2>
+        <p className="text-xs text-[#AAB9CC] tabular-nums">
+          Last updated:{' '}
+          <strong className="font-semibold text-[#F3F6FA]">
+            {formatDateTimeIst(bundle.metadata.last_successful_ingestion)}
+          </strong>
+        </p>
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-4 gap-6 items-start">
@@ -35,7 +41,7 @@ export function GlobalMapPage({
           <GlobalThreatMap
             incidents={qualified}
             countriesRef={bundle.countries}
-            heightClass="h-[600px]"
+            heightClass="h-[360px] sm:h-[440px] lg:h-[520px] xl:h-[560px]"
             onSelectCountry={onSelectCountry}
             onSelectIncident={onSelectIncident}
           />
